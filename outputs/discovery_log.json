@@ -1,26 +1,6 @@
 {
   "entries": [
     {
-      "event_id": "sfc_environmental_technologies_limited_ipo_202610",
-      "docs_hash": "2128c5bd456600e8",
-      "at": "2026-11-15T08:00:08+00:00",
-      "status": "ok",
-      "reason": "",
-      "cost_usd": 0.016116,
-      "run_id": "discover-sfc_environmental_technologies_limited_ipo_202610-20261115T080008Z",
-      "seconds": 186.4
-    },
-    {
-      "event_id": "tonbo_imaging_india_limited_ipo_202610",
-      "docs_hash": "9a64e93dee7d7c2f",
-      "at": "2026-11-15T08:03:15+00:00",
-      "status": "ok",
-      "reason": "",
-      "cost_usd": 0.014535,
-      "run_id": "discover-tonbo_imaging_india_limited_ipo_202610-20261115T080315Z",
-      "seconds": 135.7
-    },
-    {
       "event_id": "jio_platforms_limited_ipo_202610",
       "docs_hash": "5a686ac4989df41c",
       "at": "2026-11-15T08:05:30+00:00",
@@ -6989,6 +6969,28 @@
       "run_id": "discover-mahanadi_coalfields_limited_ipo_202611-20261127T111651Z",
       "seconds": 6.1,
       "log": "cache/runs/discover-mahanadi_coalfields_limited_ipo_202611-20261127T111651Z.log"
+    },
+    {
+      "event_id": "monomark_engineering_india_limited_ipo_202611",
+      "docs_hash": "effc6e99d3c5cd11",
+      "at": "2026-11-29T10:53:16+00:00",
+      "status": "failed",
+      "reason": "tools.llm.LLMError: No model. Pass model= or set LLM_MODEL. No request was sent.",
+      "cost_usd": 0,
+      "run_id": "discover-monomark_engineering_india_limited_ipo_202611-20261129T105316Z",
+      "seconds": 4.9,
+      "log": "cache/runs/discover-monomark_engineering_india_limited_ipo_202611-20261129T105316Z.log"
+    },
+    {
+      "event_id": "mahanadi_coalfields_limited_ipo_202611",
+      "docs_hash": "a1377bed4177d876",
+      "at": "2026-11-29T10:53:21+00:00",
+      "status": "failed",
+      "reason": "tools.llm.LLMError: No model. Pass model= or set LLM_MODEL. No request was sent.",
+      "cost_usd": 0,
+      "run_id": "discover-mahanadi_coalfields_limited_ipo_202611-20261129T105321Z",
+      "seconds": 6.2,
+      "log": "cache/runs/discover-mahanadi_coalfields_limited_ipo_202611-20261129T105321Z.log"
     }
   ]
 }
