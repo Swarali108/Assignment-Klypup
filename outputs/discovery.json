@@ -1,7 +1,7 @@
 {
-  "refreshed_at": "2026-11-29T19:30:37+00:00",
+  "refreshed_at": "2026-11-30T12:07:44+00:00",
   "since_days": 7.0,
-  "window_start": "2026-11-22",
+  "window_start": "2026-11-23",
   "sources": [
     {
       "id": "sebi_rhp",
@@ -12,7 +12,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-11-29T19:30:37+00:00"
+      "checked_at": "2026-11-30T12:07:44+00:00"
     },
     {
       "id": "sebi_prospectus",
@@ -23,7 +23,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-11-29T19:30:37+00:00"
+      "checked_at": "2026-11-30T12:07:44+00:00"
     },
     {
       "id": "sebi_buyback_tender",
@@ -34,7 +34,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-11-29T19:30:37+00:00"
+      "checked_at": "2026-11-30T12:07:44+00:00"
     },
     {
       "id": "sebi_takeover_lof",
@@ -45,7 +45,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-11-29T19:30:37+00:00"
+      "checked_at": "2026-11-30T12:07:44+00:00"
     },
     {
       "id": "sebi_rss",
@@ -56,7 +56,7 @@
       "items": 30,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-11-29T19:30:37+00:00"
+      "checked_at": "2026-11-30T12:07:44+00:00"
     },
     {
       "id": "nse_rss",
@@ -66,7 +66,7 @@
       "reason": "Off by NSE's Terms of Use: \"User is prohibited to conduct any systematic or automated data collection activities (including scraping, data mining, data extraction and data harvesting) on or in relation to our Website\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-11-29T19:30:37+00:00"
+      "checked_at": "2026-11-30T12:07:44+00:00"
     },
     {
       "id": "bse_rss",
@@ -76,7 +76,7 @@
       "reason": "Off by BSE's disclaimer: \"Any reproduction, redistribution or transmission, for consideration or otherwise, of any such information contained in the Website is strictly prohibited\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-11-29T19:30:37+00:00"
+      "checked_at": "2026-11-30T12:07:44+00:00"
     },
     {
       "id": "sebi_drhp",
@@ -87,10 +87,86 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-11-29T19:30:37+00:00"
+      "checked_at": "2026-11-30T12:07:44+00:00"
     }
   ],
   "items": [
+    {
+      "id": "e9d9275f53fe",
+      "source": "sebi_rhp",
+      "source_name": "SEBI · Red herring documents filed with ROC",
+      "title": "TMC TRANSFORMERS (INDIA) LIMITED - RHP",
+      "published": "Nov 30, 2026",
+      "published_iso": "2026-11-30",
+      "link": "https://www.sebi.gov.in/filings/public-issues/nov-2026/tmc-transformers-india-limited-rhp_103902.html",
+      "company": "TMC TRANSFORMERS (INDIA) LIMITED",
+      "documents": [],
+      "class": "ipo_rhp",
+      "label": "IPO red herring prospectus",
+      "classified_by": "rule",
+      "event_type": "ipo",
+      "supported": true,
+      "event_id": "tmc_transformers_india_limited_ipo_202611",
+      "error": "item page not read: HTTP 404 for https://www.sebi.gov.in/filings/public-issues/nov-2026/tmc-transformers-india-limited-rhp_103902.html.",
+      "event_documents": []
+    },
+    {
+      "id": "ee041426cfd0",
+      "source": "sebi_rhp",
+      "source_name": "SEBI · Red herring documents filed with ROC",
+      "title": "Travelstack Tech Limited - RHP",
+      "published": "Nov 30, 2026",
+      "published_iso": "2026-11-30",
+      "link": "https://www.sebi.gov.in/filings/public-issues/nov-2026/travelstack-tech-limited-rhp_103325.html",
+      "company": "Travelstack Tech Limited",
+      "documents": [],
+      "class": "ipo_rhp",
+      "label": "IPO red herring prospectus",
+      "classified_by": "rule",
+      "event_type": "ipo",
+      "supported": true,
+      "event_id": "travelstack_tech_limited_ipo_202611",
+      "error": "item page not read: HTTP 404 for https://www.sebi.gov.in/filings/public-issues/nov-2026/travelstack-tech-limited-rhp_103325.html.",
+      "event_documents": []
+    },
+    {
+      "id": "20b1a420bcc0",
+      "source": "sebi_rhp",
+      "source_name": "SEBI · Red herring documents filed with ROC",
+      "title": "Swara Baby Products Limited - RHP",
+      "published": "Nov 29, 2026",
+      "published_iso": "2026-11-29",
+      "link": "https://www.sebi.gov.in/filings/public-issues/nov-2026/swara-baby-products-limited-rhp_103317.html",
+      "company": "Swara Baby Products Limited",
+      "documents": [],
+      "class": "ipo_rhp",
+      "label": "IPO red herring prospectus",
+      "classified_by": "rule",
+      "event_type": "ipo",
+      "supported": true,
+      "event_id": "swara_baby_products_limited_ipo_202611",
+      "error": "item page not read: HTTP 404 for https://www.sebi.gov.in/filings/public-issues/nov-2026/swara-baby-products-limited-rhp_103317.html.",
+      "event_documents": []
+    },
+    {
+      "id": "f50f0c4152b6",
+      "source": "sebi_rhp",
+      "source_name": "SEBI · Red herring documents filed with ROC",
+      "title": "Encube Ethicals Limited - RHP",
+      "published": "Nov 28, 2026",
+      "published_iso": "2026-11-28",
+      "link": "https://www.sebi.gov.in/filings/public-issues/nov-2026/encube-ethicals-limited-rhp_103861.html",
+      "company": "Encube Ethicals Limited",
+      "documents": [],
+      "class": "ipo_rhp",
+      "label": "IPO red herring prospectus",
+      "classified_by": "rule",
+      "event_type": "ipo",
+      "supported": true,
+      "event_id": "encube_ethicals_limited_ipo_202611",
+      "error": "item page not read: HTTP 404 for https://www.sebi.gov.in/filings/public-issues/nov-2026/encube-ethicals-limited-rhp_103861.html.",
+      "event_documents": []
+    },
     {
       "id": "731434bb803a",
       "source": "sebi_rhp",
@@ -481,76 +557,23 @@
       "error": null
     },
     {
-      "id": "ffebfe0f33ba",
-      "source": "sebi_rhp",
-      "source_name": "SEBI · Red herring documents filed with ROC",
-      "title": "Moneyview Limited - Corrigendum to RHP and Price Band",
-      "published": "Sep 23, 2026",
-      "published_iso": "2026-09-23",
-      "link": "https://www.sebi.gov.in/filings/public-issues/sep-2026/moneyview-limited-corrigendum-to-rhp-and-price-band_104667.html",
-      "company": "Moneyview Limited",
+      "id": "b4d7619d4275",
+      "source": "sebi_prospectus",
+      "source_name": "SEBI · Final offer documents filed with ROC",
+      "title": "HGS (INDIA) LIMITED - Prospectus",
+      "published": "Nov 30, 2026",
+      "published_iso": "2026-11-30",
+      "link": "https://www.sebi.gov.in/filings/public-issues/nov-2026/hgs-india-limited-prospectus_102572.html",
+      "company": "HGS (INDIA) LIMITED",
       "documents": [],
-      "class": "price_band_ad",
-      "label": "Price band",
+      "class": "ipo_prospectus",
+      "label": "IPO prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "39b30b62cb45",
-      "source": "sebi_rhp",
-      "source_name": "SEBI · Red herring documents filed with ROC",
-      "title": "Shah Investor's Home Limited - RHP",
-      "published": "Sep 23, 2026",
-      "published_iso": "2026-09-23",
-      "link": "https://www.sebi.gov.in/filings/public-issues/sep-2026/shah-investor-s-home-limited-rhp_104660.html",
-      "company": "Shah Investor's Home Limited",
-      "documents": [],
-      "class": "ipo_rhp",
-      "label": "IPO red herring prospectus",
-      "classified_by": "rule",
-      "event_type": "ipo",
-      "supported": true,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "f19111f1c866",
-      "source": "sebi_rhp",
-      "source_name": "SEBI · Red herring documents filed with ROC",
-      "title": "A One Steel Limited",
-      "published": "Sep 22, 2026",
-      "published_iso": "2026-09-22",
-      "link": "https://www.sebi.gov.in/filings/public-issues/sep-2026/a-one-steel-limited_104624.html",
-      "company": "A One Steel Limited",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "9d0d8bca60ca",
-      "source": "sebi_rhp",
-      "source_name": "SEBI · Red herring documents filed with ROC",
-      "title": "Orient Cables (India) Limited - RHP",
-      "published": "Sep 21, 2026",
-      "published_iso": "2026-09-21",
-      "link": "https://www.sebi.gov.in/filings/public-issues/sep-2026/orient-cables-india-limited-rhp_104663.html",
-      "company": "Orient Cables (India) Limited",
-      "documents": [],
-      "class": "ipo_rhp",
-      "label": "IPO red herring prospectus",
-      "classified_by": "rule",
-      "event_type": "ipo",
-      "supported": true,
-      "event_id": null,
-      "error": null
+      "event_id": "hgs_india_limited_ipo_202611",
+      "error": "item page not read: HTTP 404 for https://www.sebi.gov.in/filings/public-issues/nov-2026/hgs-india-limited-prospectus_102572.html.",
+      "event_documents": []
     },
     {
       "id": "aea9ffff8a89",
@@ -985,24 +1008,6 @@
       "published_iso": "2026-09-24",
       "link": "https://www.sebi.gov.in/filings/public-issues/sep-2026/karamtara-engineering-limited-prospectus_104682.html",
       "company": "Karamtara Engineering Limited",
-      "documents": [],
-      "class": "ipo_prospectus",
-      "label": "IPO prospectus",
-      "classified_by": "rule",
-      "event_type": "ipo",
-      "supported": true,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "7068fbad5345",
-      "source": "sebi_prospectus",
-      "source_name": "SEBI · Final offer documents filed with ROC",
-      "title": "Amtech Esters Limited - Prospectus",
-      "published": "Sep 22, 2026",
-      "published_iso": "2026-09-22",
-      "link": "https://www.sebi.gov.in/filings/public-issues/sep-2026/amtech-esters-limited-prospectus_104640.html",
-      "company": "Amtech Esters Limited",
       "documents": [],
       "class": "ipo_prospectus",
       "label": "IPO prospectus",
@@ -1520,6 +1525,25 @@
       "event_documents": []
     },
     {
+      "id": "72e63ee39b90",
+      "source": "sebi_takeover_lof",
+      "source_name": "SEBI · Takeovers: letters of offer",
+      "title": "Palm Jewels Limited",
+      "published": "Nov 23, 2026",
+      "published_iso": "2026-11-23",
+      "link": "https://www.sebi.gov.in/filings/takeovers/nov-2026/palm-jewels-limited_50036.html",
+      "company": "Palm Jewels Limited",
+      "documents": [],
+      "class": "other",
+      "label": "takeover open offer",
+      "classified_by": "source",
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null,
+      "event_documents": []
+    },
+    {
       "id": "db1707f4cfdf",
       "source": "sebi_takeover_lof",
       "source_name": "SEBI · Takeovers: letters of offer",
@@ -1888,24 +1912,6 @@
       "published_iso": "2026-09-28",
       "link": "https://www.sebi.gov.in/filings/takeovers/sep-2026/g-tec-jainx-education-limited_104783.html",
       "company": "G-Tec Jainx Education Limited",
-      "documents": [],
-      "class": "other",
-      "label": "takeover open offer",
-      "classified_by": "source",
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "91d72aee0f64",
-      "source": "sebi_takeover_lof",
-      "source_name": "SEBI · Takeovers: letters of offer",
-      "title": "Tusaldah Limited",
-      "published": "Sep 28, 2026",
-      "published_iso": "2026-09-28",
-      "link": "https://www.sebi.gov.in/filings/takeovers/sep-2026/tusaldah-limited_104741.html",
-      "company": "Tusaldah Limited",
       "documents": [],
       "class": "other",
       "label": "takeover open offer",
@@ -2950,6 +2956,71 @@
         "aea9ffff8a89"
       ],
       "status": "unchanged"
+    },
+    {
+      "event_id": "encube_ethicals_limited_ipo_202611",
+      "event_type": "ipo",
+      "company": "Encube Ethicals Limited",
+      "documents": [],
+      "processable": false,
+      "missing": "waiting for the prospectus or rhp",
+      "file": null,
+      "items": [
+        "f50f0c4152b6"
+      ],
+      "status": "no documents found on the items' pages"
+    },
+    {
+      "event_id": "swara_baby_products_limited_ipo_202611",
+      "event_type": "ipo",
+      "company": "Swara Baby Products Limited",
+      "documents": [],
+      "processable": false,
+      "missing": "waiting for the prospectus or rhp",
+      "file": null,
+      "items": [
+        "20b1a420bcc0"
+      ],
+      "status": "no documents found on the items' pages"
+    },
+    {
+      "event_id": "tmc_transformers_india_limited_ipo_202611",
+      "event_type": "ipo",
+      "company": "TMC TRANSFORMERS (INDIA) LIMITED",
+      "documents": [],
+      "processable": false,
+      "missing": "waiting for the prospectus or rhp",
+      "file": null,
+      "items": [
+        "e9d9275f53fe"
+      ],
+      "status": "no documents found on the items' pages"
+    },
+    {
+      "event_id": "travelstack_tech_limited_ipo_202611",
+      "event_type": "ipo",
+      "company": "Travelstack Tech Limited",
+      "documents": [],
+      "processable": false,
+      "missing": "waiting for the prospectus or rhp",
+      "file": null,
+      "items": [
+        "ee041426cfd0"
+      ],
+      "status": "no documents found on the items' pages"
+    },
+    {
+      "event_id": "hgs_india_limited_ipo_202611",
+      "event_type": "ipo",
+      "company": "HGS (INDIA) LIMITED",
+      "documents": [],
+      "processable": false,
+      "missing": "waiting for the prospectus or rhp",
+      "file": null,
+      "items": [
+        "b4d7619d4275"
+      ],
+      "status": "no documents found on the items' pages"
     }
   ],
   "counts": {
@@ -2963,16 +3034,17 @@
       "sebi_drhp": 25
     },
     "per_class": {
-      "ipo_rhp": 21,
+      "ipo_rhp": 23,
       "other": 29,
-      "price_band_ad": 2,
-      "outside the window": 53,
+      "price_band_ad": 1,
       "ipo_prospectus": 25,
+      "outside the window": 52,
       "ipo_coming": 25
     },
-    "events": 2,
+    "events": 7,
     "events_by_status": {
-      "unchanged": 2
+      "unchanged": 2,
+      "no documents found on the items' pages": 5
     },
     "sources_failed": []
   }
