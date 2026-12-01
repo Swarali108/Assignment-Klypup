@@ -3,46 +3,6 @@
     {
       "event_id": "jyothy_labs_limited_buyback_202611",
       "docs_hash": "ccaaf7c8af30db45",
-      "at": "2026-11-15T09:55:43+00:00",
-      "status": "waiting",
-      "cost_usd": 0.0,
-      "reason": "the public announcement does not show buyback_terms, promoter_intention"
-    },
-    {
-      "event_id": "automobile_corporation_of_goa_limited_buyback_202610",
-      "docs_hash": "40e58bda4f69eb1b",
-      "at": "2026-11-15T09:55:48+00:00",
-      "status": "waiting",
-      "cost_usd": 0.0,
-      "reason": "the public announcement does not show buyback_terms, promoter_intention"
-    },
-    {
-      "event_id": "fdc_limited_buyback_202610",
-      "docs_hash": "9060a2654afb7203",
-      "at": "2026-11-15T09:56:05+00:00",
-      "status": "waiting",
-      "cost_usd": 0.0,
-      "reason": "the public announcement does not show buyback_terms, promoter_intention"
-    },
-    {
-      "event_id": "genus_power_infrastructure_limited_buyback_202610",
-      "docs_hash": "a799b74e7271606e",
-      "at": "2026-11-15T09:56:09+00:00",
-      "status": "waiting",
-      "cost_usd": 0.0,
-      "reason": "the public announcement does not show buyback_terms, promoter_intention"
-    },
-    {
-      "event_id": "medi_assist_healthcare_services_limited_buyback_202611",
-      "docs_hash": "2f73932d2dfdee2e",
-      "at": "2026-11-15T09:57:47+00:00",
-      "status": "waiting",
-      "cost_usd": 0.0,
-      "reason": "the public announcement does not show buyback_terms, promoter_intention"
-    },
-    {
-      "event_id": "jyothy_labs_limited_buyback_202611",
-      "docs_hash": "ccaaf7c8af30db45",
       "at": "2026-11-15T09:57:48+00:00",
       "from": "public announcement",
       "status": "ok",
@@ -6995,6 +6955,61 @@
       "run_id": "discover-mahanadi_coalfields_limited_ipo_202611-20261130T120919Z",
       "seconds": 7.8,
       "log": "cache/runs/discover-mahanadi_coalfields_limited_ipo_202611-20261130T120919Z.log"
+    },
+    {
+      "event_id": "encube_ethicals_limited_ipo_202611",
+      "docs_hash": "35f91f3924e6274a",
+      "at": "2026-12-01T04:55:51+00:00",
+      "status": "failed",
+      "reason": "tools.llm.LLMError: No model. Pass model= or set LLM_MODEL. No request was sent.",
+      "cost_usd": 0,
+      "run_id": "discover-encube_ethicals_limited_ipo_202611-20261201T045551Z",
+      "seconds": 124.5,
+      "log": "cache/runs/discover-encube_ethicals_limited_ipo_202611-20261201T045551Z.log"
+    },
+    {
+      "event_id": "swara_baby_products_limited_ipo_202611",
+      "docs_hash": "e824403b48ab434c",
+      "at": "2026-12-01T04:57:55+00:00",
+      "status": "failed",
+      "reason": "tools.llm.LLMError: No model. Pass model= or set LLM_MODEL. No request was sent.",
+      "cost_usd": 0,
+      "run_id": "discover-swara_baby_products_limited_ipo_202611-20261201T045755Z",
+      "seconds": 127.9,
+      "log": "cache/runs/discover-swara_baby_products_limited_ipo_202611-20261201T045755Z.log"
+    },
+    {
+      "event_id": "tmc_transformers_india_limited_ipo_202611",
+      "docs_hash": "217767bd1d8b2aa5",
+      "at": "2026-12-01T05:00:03+00:00",
+      "status": "failed",
+      "reason": "tools.llm.LLMError: No model. Pass model= or set LLM_MODEL. No request was sent.",
+      "cost_usd": 0,
+      "run_id": "discover-tmc_transformers_india_limited_ipo_202611-20261201T050003Z",
+      "seconds": 108.1,
+      "log": "cache/runs/discover-tmc_transformers_india_limited_ipo_202611-20261201T050003Z.log"
+    },
+    {
+      "event_id": "travelstack_tech_limited_ipo_202611",
+      "docs_hash": "1182246c49a49ce3",
+      "at": "2026-12-01T05:01:51+00:00",
+      "status": "failed",
+      "reason": "tools.llm.LLMError: No model. Pass model= or set LLM_MODEL. No request was sent.",
+      "cost_usd": 0,
+      "run_id": "discover-travelstack_tech_limited_ipo_202611-20261201T050151Z",
+      "seconds": 113.8,
+      "log": "cache/runs/discover-travelstack_tech_limited_ipo_202611-20261201T050151Z.log"
+    },
+    {
+      "event_id": "hgs_india_limited_ipo_202611",
+      "docs_hash": "495f68f17f0ec43b",
+      "at": "2026-12-01T05:03:45+00:00",
+      "status": "failed",
+      "reason": "document not read: Download failed for https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1796034882053.pdf. peer closed connection without sending complete message body (received 3072943 bytes, expected 13229554)",
+      "cost_usd": 0,
+      "run_id": "discover-hgs_india_limited_ipo_202611-20261201T050345Z",
+      "seconds": 81.3,
+      "log": "cache/runs/discover-hgs_india_limited_ipo_202611-20261201T050345Z.log"
     }
   ]
 }

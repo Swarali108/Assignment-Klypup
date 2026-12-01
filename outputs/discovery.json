@@ -1,7 +1,7 @@
 {
-  "refreshed_at": "2026-11-30T12:07:44+00:00",
+  "refreshed_at": "2026-12-01T04:55:04+00:00",
   "since_days": 7.0,
-  "window_start": "2026-11-23",
+  "window_start": "2026-11-24",
   "sources": [
     {
       "id": "sebi_rhp",
@@ -12,7 +12,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-11-30T12:07:44+00:00"
+      "checked_at": "2026-12-01T04:55:04+00:00"
     },
     {
       "id": "sebi_prospectus",
@@ -23,7 +23,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-11-30T12:07:44+00:00"
+      "checked_at": "2026-12-01T04:55:04+00:00"
     },
     {
       "id": "sebi_buyback_tender",
@@ -34,7 +34,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-11-30T12:07:44+00:00"
+      "checked_at": "2026-12-01T04:55:04+00:00"
     },
     {
       "id": "sebi_takeover_lof",
@@ -45,7 +45,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-11-30T12:07:44+00:00"
+      "checked_at": "2026-12-01T04:55:04+00:00"
     },
     {
       "id": "sebi_rss",
@@ -56,7 +56,7 @@
       "items": 30,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-11-30T12:07:44+00:00"
+      "checked_at": "2026-12-01T04:55:04+00:00"
     },
     {
       "id": "nse_rss",
@@ -66,7 +66,7 @@
       "reason": "Off by NSE's Terms of Use: \"User is prohibited to conduct any systematic or automated data collection activities (including scraping, data mining, data extraction and data harvesting) on or in relation to our Website\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-11-30T12:07:44+00:00"
+      "checked_at": "2026-12-01T04:55:04+00:00"
     },
     {
       "id": "bse_rss",
@@ -76,7 +76,7 @@
       "reason": "Off by BSE's disclaimer: \"Any reproduction, redistribution or transmission, for consideration or otherwise, of any such information contained in the Website is strictly prohibited\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-11-30T12:07:44+00:00"
+      "checked_at": "2026-12-01T04:55:04+00:00"
     },
     {
       "id": "sebi_drhp",
@@ -87,7 +87,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-11-30T12:07:44+00:00"
+      "checked_at": "2026-12-01T04:55:04+00:00"
     }
   ],
   "items": [
@@ -100,15 +100,25 @@
       "published_iso": "2026-11-30",
       "link": "https://www.sebi.gov.in/filings/public-issues/nov-2026/tmc-transformers-india-limited-rhp_103902.html",
       "company": "TMC TRANSFORMERS (INDIA) LIMITED",
-      "documents": [],
+      "documents": [
+        "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1796015464544.pdf",
+        "https://www.sebi.gov.in/sebi_data/commondocs/nov-2026/TMC%20TRANSFORMERS%20(INDIA)%20LIMITED-p_p.pdf"
+      ],
       "class": "ipo_rhp",
       "label": "IPO red herring prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
       "event_id": "tmc_transformers_india_limited_ipo_202611",
-      "error": "item page not read: HTTP 404 for https://www.sebi.gov.in/filings/public-issues/nov-2026/tmc-transformers-india-limited-rhp_103902.html.",
-      "event_documents": []
+      "error": null,
+      "event_documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1796015464544.pdf",
+          "doc_type": "rhp",
+          "note": "TMC TRANSFORMERS (INDIA) LIMITED - RHP",
+          "from_class": "ipo_rhp"
+        }
+      ]
     },
     {
       "id": "ee041426cfd0",
@@ -119,15 +129,25 @@
       "published_iso": "2026-11-30",
       "link": "https://www.sebi.gov.in/filings/public-issues/nov-2026/travelstack-tech-limited-rhp_103325.html",
       "company": "Travelstack Tech Limited",
-      "documents": [],
+      "documents": [
+        "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1796022174989.pdf",
+        "https://www.sebi.gov.in/sebi_data/commondocs/nov-2026/Travelstack%20Tech%20Limited-p_p.pdf"
+      ],
       "class": "ipo_rhp",
       "label": "IPO red herring prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
       "event_id": "travelstack_tech_limited_ipo_202611",
-      "error": "item page not read: HTTP 404 for https://www.sebi.gov.in/filings/public-issues/nov-2026/travelstack-tech-limited-rhp_103325.html.",
-      "event_documents": []
+      "error": null,
+      "event_documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1796022174989.pdf",
+          "doc_type": "rhp",
+          "note": "Travelstack Tech Limited - RHP",
+          "from_class": "ipo_rhp"
+        }
+      ]
     },
     {
       "id": "20b1a420bcc0",
@@ -138,15 +158,25 @@
       "published_iso": "2026-11-29",
       "link": "https://www.sebi.gov.in/filings/public-issues/nov-2026/swara-baby-products-limited-rhp_103317.html",
       "company": "Swara Baby Products Limited",
-      "documents": [],
+      "documents": [
+        "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1796010336388.pdf",
+        "https://www.sebi.gov.in/sebi_data/commondocs/nov-2026/Swara%20Baby%20Products%20Limited-p_p.pdf"
+      ],
       "class": "ipo_rhp",
       "label": "IPO red herring prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
       "event_id": "swara_baby_products_limited_ipo_202611",
-      "error": "item page not read: HTTP 404 for https://www.sebi.gov.in/filings/public-issues/nov-2026/swara-baby-products-limited-rhp_103317.html.",
-      "event_documents": []
+      "error": null,
+      "event_documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1796010336388.pdf",
+          "doc_type": "rhp",
+          "note": "Swara Baby Products Limited - RHP",
+          "from_class": "ipo_rhp"
+        }
+      ]
     },
     {
       "id": "f50f0c4152b6",
@@ -157,15 +187,25 @@
       "published_iso": "2026-11-28",
       "link": "https://www.sebi.gov.in/filings/public-issues/nov-2026/encube-ethicals-limited-rhp_103861.html",
       "company": "Encube Ethicals Limited",
-      "documents": [],
+      "documents": [
+        "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1796012913005.pdf",
+        "https://www.sebi.gov.in/sebi_data/commondocs/nov-2026/Encube%20Ethicals%20Limited-Abridged%20Prospec_p.pdf"
+      ],
       "class": "ipo_rhp",
       "label": "IPO red herring prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
       "event_id": "encube_ethicals_limited_ipo_202611",
-      "error": "item page not read: HTTP 404 for https://www.sebi.gov.in/filings/public-issues/nov-2026/encube-ethicals-limited-rhp_103861.html.",
-      "event_documents": []
+      "error": null,
+      "event_documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1796012913005.pdf",
+          "doc_type": "rhp",
+          "note": "Encube Ethicals Limited - RHP",
+          "from_class": "ipo_rhp"
+        }
+      ]
     },
     {
       "id": "731434bb803a",
@@ -176,25 +216,14 @@
       "published_iso": "2026-11-23",
       "link": "https://www.sebi.gov.in/filings/public-issues/nov-2026/monomark-engineering-india-limited-rhp_105932.html",
       "company": "Monomark Engineering (India) Limited",
-      "documents": [
-        "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795410085057.pdf",
-        "https://www.sebi.gov.in/sebi_data/commondocs/nov-2026/Monomark%20Engineering%20(India)%20Limited-prospectus_p.pdf"
-      ],
+      "documents": [],
       "class": "ipo_rhp",
       "label": "IPO red herring prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
-      "event_id": "monomark_engineering_india_limited_ipo_202611",
-      "error": null,
-      "event_documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795410085057.pdf",
-          "doc_type": "rhp",
-          "note": "Monomark Engineering (India) Limited - RHP",
-          "from_class": "ipo_rhp"
-        }
-      ]
+      "event_id": null,
+      "error": null
     },
     {
       "id": "ea0ecc51e6da",
@@ -565,15 +594,24 @@
       "published_iso": "2026-11-30",
       "link": "https://www.sebi.gov.in/filings/public-issues/nov-2026/hgs-india-limited-prospectus_102572.html",
       "company": "HGS (INDIA) LIMITED",
-      "documents": [],
+      "documents": [
+        "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1796034882053.pdf"
+      ],
       "class": "ipo_prospectus",
       "label": "IPO prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
       "event_id": "hgs_india_limited_ipo_202611",
-      "error": "item page not read: HTTP 404 for https://www.sebi.gov.in/filings/public-issues/nov-2026/hgs-india-limited-prospectus_102572.html.",
-      "event_documents": []
+      "error": null,
+      "event_documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1796034882053.pdf",
+          "doc_type": "prospectus",
+          "note": "HGS (INDIA) LIMITED - Prospectus",
+          "from_class": "ipo_prospectus"
+        }
+      ]
     },
     {
       "id": "aea9ffff8a89",
@@ -584,24 +622,14 @@
       "published_iso": "2026-11-23",
       "link": "https://www.sebi.gov.in/filings/public-issues/nov-2026/mahanadi-coalfields-ltd-prospectus_105841.html",
       "company": "Mahanadi Coalfields Ltd",
-      "documents": [
-        "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795583808041.pdf"
-      ],
+      "documents": [],
       "class": "ipo_prospectus",
       "label": "IPO prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
-      "event_id": "mahanadi_coalfields_limited_ipo_202611",
-      "error": null,
-      "event_documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795583808041.pdf",
-          "doc_type": "prospectus",
-          "note": "Mahanadi Coalfields Ltd.- Prospectus",
-          "from_class": "ipo_prospectus"
-        }
-      ]
+      "event_id": null,
+      "error": null
     },
     {
       "id": "b798718a2ca4",
@@ -1502,8 +1530,7 @@
       "event_type": null,
       "supported": false,
       "event_id": null,
-      "error": null,
-      "event_documents": []
+      "error": null
     },
     {
       "id": "835e52bac567",
@@ -1521,8 +1548,7 @@
       "event_type": null,
       "supported": false,
       "event_id": null,
-      "error": null,
-      "event_documents": []
+      "error": null
     },
     {
       "id": "72e63ee39b90",
@@ -1540,8 +1566,7 @@
       "event_type": null,
       "supported": false,
       "event_id": null,
-      "error": null,
-      "event_documents": []
+      "error": null
     },
     {
       "id": "db1707f4cfdf",
@@ -1916,6 +1941,114 @@
       "class": "other",
       "label": "takeover open offer",
       "classified_by": "source",
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "550a5a24175f",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Order in the matter of GB Global Limited (earlier known as Mandhana Industries Limited)",
+      "published": "30 Nov, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/orders/nov-2026/order-in-the-matter-of-gb-global-limited-earlier-known-as-mandhana-industries-limited-_106006.html",
+      "company": "Order in the matter of GB Global Limited (earlier known as Mandhana Industries Limited)",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "ecfcf6dd64af",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Adjudication Order in the matter of Lyka Labs Limited",
+      "published": "30 Nov, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/orders/nov-2026/adjudication-order-in-the-matter-of-lyka-labs-limited_106002.html",
+      "company": "Adjudication Order in the matter of Lyka Labs Limited",
+      "documents": [],
+      "class": "other",
+      "label": "regulator's circular or order",
+      "classified_by": "rule",
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "0afbf03c9a99",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Notice of Demand under Recovery Certificate number 9328 of 2026 dated November 30, 2026, issued to Mr. Indrajeet Dey (Proprietor of Tradex Incorporation) (PAN: BATPD5150Q) [Defaulter] in the matter of Unregistered Investment Advisory by Mr. Indrajeet Dey (Proprietor of Tradex Incorporation): under Recovery Certificate No. 9328 of 2026.",
+      "published": "30 Nov, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notice-of-demand-under-recovery-certificate-number-9328-of-2026-dated-november-30-2026-issued-to-mr-indrajeet-dey-proprietor-of-tradex-incorporation-pan-batpd5150q-defaulter-in-the-matter-of-_106001.html",
+      "company": "Notice of Demand under Recovery Certificate number 9328 of 2026 dated November 30, 2026, issued to Mr. Indrajeet Dey (Proprietor of Tradex Incorporation) (PAN: BATPD5150Q) [Defaulter] in the matter of Unregistered Investment Advisory by Mr. Indrajeet Dey (Proprietor of Tradex Incorporation): under Recovery Certificate No. 9328 of 2026.",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "498d4b0c7f79",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Notice of Demand under Recovery Certificate number 9327 of 2026 dated November 30, 2026, issued to Mr. Indrajeet Dey (Proprietor of Tradex Incorporation) (PAN: BATPD5150Q) [Defaulter] in the matter of Unregistered Investment Advisory by Mr. Indrajeet Dey (Proprietor of Tradex Incorporation): under Recovery Certificate No. 9327 of 2026.",
+      "published": "30 Nov, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notice-of-demand-under-recovery-certificate-number-9327-of-2026-dated-november-30-2026-issued-to-mr-indrajeet-dey-proprietor-of-tradex-incorporation-pan-batpd5150q-defaulter-in-the-matter-of-_106000.html",
+      "company": "Notice of Demand under Recovery Certificate number 9327 of 2026 dated November 30, 2026, issued to Mr. Indrajeet Dey (Proprietor of Tradex Incorporation) (PAN: BATPD5150Q) [Defaulter] in the matter of Unregistered Investment Advisory by Mr. Indrajeet Dey (Proprietor of Tradex Incorporation): under Recovery Certificate No. 9327 of 2026.",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "7d2cd188e09a",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Order in respect of Mr. Anil Gurjar in the matter of Unregistered Investment Adviser - Insight Research",
+      "published": "30 Nov, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/orders/nov-2026/order-in-respect-of-mr-anil-gurjar-in-the-matter-of-unregistered-investment-adviser-insight-research_105999.html",
+      "company": "Order in respect of Mr. Anil Gurjar in the matter of Unregistered Investment Adviser",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "a98bcf77465c",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Adjudication Order in the matter of alleged front running by Kanodia Stock Broking Private Limited",
+      "published": "30 Nov, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/orders/nov-2026/adjudication-order-in-the-matter-of-alleged-front-running-by-kanodia-stock-broking-private-limited_105997.html",
+      "company": "Adjudication Order in the matter of alleged front running by Kanodia Stock Broking Private Limited",
+      "documents": [],
+      "class": "other",
+      "label": "regulator's circular or order",
+      "classified_by": "rule",
       "event_type": null,
       "supported": false,
       "event_id": null,
@@ -2354,114 +2487,6 @@
       "error": null
     },
     {
-      "id": "82f4e9a6e82f",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Completion of Recovery Certificate No. 3834 of 2021 dated June 16, 2021 issued to Unicon Securities Pvt. Ltd. [Defaulter] (PAN: AAPFS5325P) in the matter of Ashutosh Paper Mills Limited.",
-      "published": "20 Nov, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/completion-of-recovery-certificate-no-3834-of-2021-dated-june-16-2021-issued-to-unicon-securities-pvt-ltd-defaulter-pan-aapfs5325p-in-the-matter-of-ashutosh-paper-mills-limited-_105917.html",
-      "company": "Completion of Recovery Certificate No. 3834 of 2021 dated June 16, 2021 issued to Unicon Securities Pvt. Ltd. [Defaulter] (PAN: AAPFS5325P) in the matter of Ashutosh Paper Mills Limited.",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "03fda8202913",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Notices of Attachment of Demat Accounts and Mutual Fund Folios with AP No. 15894 of 2026 dated November 19, 2026 against Paresh Mulji Kariya (PAN – AAEPK0469M)  in the matter of Anugrah Stock and Broking Private Limited under RC No. 9295 of 2026",
-      "published": "19 Nov, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notices-of-attachment-of-demat-accounts-and-mutual-fund-folios-with-ap-no-15894-of-2026-dated-november-19-2026-against-paresh-mulji-kariya-pan-aaepk0469m-in-the-matter-of-anugrah-stock-and-brok-_105962.html",
-      "company": "Notices of Attachment of Demat Accounts and Mutual Fund Folios with AP No. 15894 of 2026 dated November 19, 2026 against Paresh Mulji Kariya (PAN",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "a079588f473d",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Notices of Attachment of Bank accounts with AP No. 15893 of 2026 dated November 19, 2026 against Paresh Mulji Kariya (PAN – AAEPK0469M) in the matter of Anugrah Stock and Broking Private Limited under RC No. 9295 of 2026",
-      "published": "19 Nov, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notices-of-attachment-of-bank-accounts-with-ap-no-15893-of-2026-dated-november-19-2026-against-paresh-mulji-kariya-pan-aaepk0469m-in-the-matter-of-anugrah-stock-and-broking-private-limited-under-_105960.html",
-      "company": "Notices of Attachment of Bank accounts with AP No. 15893 of 2026 dated November 19, 2026 against Paresh Mulji Kariya (PAN",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "8f105d1a1c93",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Notices of Attachment of Demat Accounts and Mutual Fund Folios with AP No. 15890 of 2026 dated November 19, 2026 against Om Sri Sai Investments (PAN – AADFO8242K) in the matter of Anugrah Stock and Broking Private Limited under RC No. 9293 of 2026",
-      "published": "19 Nov, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notices-of-attachment-of-demat-accounts-and-mutual-fund-folios-with-ap-no-15890-of-2026-dated-november-19-2026-against-om-sri-sai-investments-pan-aadfo8242k-in-the-matter-of-anugrah-stock-and-br-_105958.html",
-      "company": "Notices of Attachment of Demat Accounts and Mutual Fund Folios with AP No. 15890 of 2026 dated November 19, 2026 against Om Sri Sai Investments (PAN",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "103d150de845",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Notices of Attachment of Bank accounts with AP No. 15889 of 2026 dated November 19, 2026 against Om Sri Sai Investments (PAN – AADFO8242K) in the matter of Anugrah Stock and Broking Private Limited under RC No. 9293 of 2026",
-      "published": "19 Nov, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notices-of-attachment-of-bank-accounts-with-ap-no-15889-of-2026-dated-november-19-2026-against-om-sri-sai-investments-pan-aadfo8242k-in-the-matter-of-anugrah-stock-and-broking-private-limited-un-_105956.html",
-      "company": "Notices of Attachment of Bank accounts with AP No. 15889 of 2026 dated November 19, 2026 against Om Sri Sai Investments (PAN",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "814a10b9b6e4",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Notices of Attachment of Demat Accounts and Mutual Fund Folios with AP No. 15892 of 2026 dated November 19, 2026 against Anugrah Stock and Broking Private Limited (PAN – AAACW2920N) in the matter of Anugrah Stock and Broking Private Limited under RC No. 9292 of 2026",
-      "published": "19 Nov, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notices-of-attachment-of-demat-accounts-and-mutual-fund-folios-with-ap-no-15892-of-2026-dated-november-19-2026-against-anugrah-stock-and-broking-private-limited-pan-aaacw2920n-in-the-matter-of-a-_105954.html",
-      "company": "Notices of Attachment of Demat Accounts and Mutual Fund Folios with AP No. 15892 of 2026 dated November 19, 2026 against Anugrah Stock and Broking Private Limited (PAN",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
       "id": "51a6626a9602",
       "source": "sebi_drhp",
       "source_name": "SEBI · Draft offer documents filed with SEBI",
@@ -2534,8 +2559,7 @@
       "event_type": null,
       "supported": false,
       "event_id": null,
-      "error": null,
-      "event_documents": []
+      "error": null
     },
     {
       "id": "53bb93082aed",
@@ -2918,109 +2942,104 @@
   ],
   "events": [
     {
-      "event_id": "monomark_engineering_india_limited_ipo_202611",
+      "event_id": "encube_ethicals_limited_ipo_202611",
       "event_type": "ipo",
-      "company": "Monomark Engineering (India) Limited",
+      "company": "Encube Ethicals Limited",
       "documents": [
         {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795410085057.pdf",
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1796012913005.pdf",
           "doc_type": "rhp",
-          "note": "Monomark Engineering (India) Limited - RHP",
+          "note": "Encube Ethicals Limited - RHP",
           "from_class": "ipo_rhp"
         }
       ],
       "processable": true,
       "missing": "",
-      "file": "events/auto/monomark_engineering_india_limited_ipo_202611.json",
-      "items": [
-        "731434bb803a"
-      ],
-      "status": "unchanged"
-    },
-    {
-      "event_id": "mahanadi_coalfields_limited_ipo_202611",
-      "event_type": "ipo",
-      "company": "Mahanadi Coalfields Limited",
-      "documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795583808041.pdf",
-          "doc_type": "prospectus",
-          "note": "Mahanadi Coalfields Ltd.- Prospectus",
-          "from_class": "ipo_prospectus"
-        }
-      ],
-      "processable": true,
-      "missing": "",
-      "file": "events/auto/mahanadi_coalfields_limited_ipo_202611.json",
-      "items": [
-        "aea9ffff8a89"
-      ],
-      "status": "unchanged"
-    },
-    {
-      "event_id": "encube_ethicals_limited_ipo_202611",
-      "event_type": "ipo",
-      "company": "Encube Ethicals Limited",
-      "documents": [],
-      "processable": false,
-      "missing": "waiting for the prospectus or rhp",
-      "file": null,
+      "file": "events/auto/encube_ethicals_limited_ipo_202611.json",
       "items": [
         "f50f0c4152b6"
       ],
-      "status": "no documents found on the items' pages"
+      "status": "created"
     },
     {
       "event_id": "swara_baby_products_limited_ipo_202611",
       "event_type": "ipo",
       "company": "Swara Baby Products Limited",
-      "documents": [],
-      "processable": false,
-      "missing": "waiting for the prospectus or rhp",
-      "file": null,
+      "documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1796010336388.pdf",
+          "doc_type": "rhp",
+          "note": "Swara Baby Products Limited - RHP",
+          "from_class": "ipo_rhp"
+        }
+      ],
+      "processable": true,
+      "missing": "",
+      "file": "events/auto/swara_baby_products_limited_ipo_202611.json",
       "items": [
         "20b1a420bcc0"
       ],
-      "status": "no documents found on the items' pages"
+      "status": "created"
     },
     {
       "event_id": "tmc_transformers_india_limited_ipo_202611",
       "event_type": "ipo",
       "company": "TMC TRANSFORMERS (INDIA) LIMITED",
-      "documents": [],
-      "processable": false,
-      "missing": "waiting for the prospectus or rhp",
-      "file": null,
+      "documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1796015464544.pdf",
+          "doc_type": "rhp",
+          "note": "TMC TRANSFORMERS (INDIA) LIMITED - RHP",
+          "from_class": "ipo_rhp"
+        }
+      ],
+      "processable": true,
+      "missing": "",
+      "file": "events/auto/tmc_transformers_india_limited_ipo_202611.json",
       "items": [
         "e9d9275f53fe"
       ],
-      "status": "no documents found on the items' pages"
+      "status": "created"
     },
     {
       "event_id": "travelstack_tech_limited_ipo_202611",
       "event_type": "ipo",
       "company": "Travelstack Tech Limited",
-      "documents": [],
-      "processable": false,
-      "missing": "waiting for the prospectus or rhp",
-      "file": null,
+      "documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1796022174989.pdf",
+          "doc_type": "rhp",
+          "note": "Travelstack Tech Limited - RHP",
+          "from_class": "ipo_rhp"
+        }
+      ],
+      "processable": true,
+      "missing": "",
+      "file": "events/auto/travelstack_tech_limited_ipo_202611.json",
       "items": [
         "ee041426cfd0"
       ],
-      "status": "no documents found on the items' pages"
+      "status": "created"
     },
     {
       "event_id": "hgs_india_limited_ipo_202611",
       "event_type": "ipo",
       "company": "HGS (INDIA) LIMITED",
-      "documents": [],
-      "processable": false,
-      "missing": "waiting for the prospectus or rhp",
-      "file": null,
+      "documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1796034882053.pdf",
+          "doc_type": "prospectus",
+          "note": "HGS (INDIA) LIMITED - Prospectus",
+          "from_class": "ipo_prospectus"
+        }
+      ],
+      "processable": true,
+      "missing": "",
+      "file": "events/auto/hgs_india_limited_ipo_202611.json",
       "items": [
         "b4d7619d4275"
       ],
-      "status": "no documents found on the items' pages"
+      "status": "created"
     }
   ],
   "counts": {
@@ -3035,16 +3054,15 @@
     },
     "per_class": {
       "ipo_rhp": 23,
-      "other": 29,
+      "other": 31,
       "price_band_ad": 1,
       "ipo_prospectus": 25,
-      "outside the window": 52,
+      "outside the window": 50,
       "ipo_coming": 25
     },
-    "events": 7,
+    "events": 5,
     "events_by_status": {
-      "unchanged": 2,
-      "no documents found on the items' pages": 5
+      "created": 5
     },
     "sources_failed": []
   }
