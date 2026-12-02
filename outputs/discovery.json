@@ -1,7 +1,7 @@
 {
-  "refreshed_at": "2026-12-01T04:55:04+00:00",
+  "refreshed_at": "2026-12-02T00:12:34+00:00",
   "since_days": 7.0,
-  "window_start": "2026-11-24",
+  "window_start": "2026-11-25",
   "sources": [
     {
       "id": "sebi_rhp",
@@ -12,7 +12,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-01T04:55:04+00:00"
+      "checked_at": "2026-12-02T00:12:34+00:00"
     },
     {
       "id": "sebi_prospectus",
@@ -23,7 +23,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-01T04:55:04+00:00"
+      "checked_at": "2026-12-02T00:12:34+00:00"
     },
     {
       "id": "sebi_buyback_tender",
@@ -34,7 +34,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-01T04:55:04+00:00"
+      "checked_at": "2026-12-02T00:12:34+00:00"
     },
     {
       "id": "sebi_takeover_lof",
@@ -45,7 +45,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-01T04:55:04+00:00"
+      "checked_at": "2026-12-02T00:12:34+00:00"
     },
     {
       "id": "sebi_rss",
@@ -56,7 +56,7 @@
       "items": 30,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-01T04:55:04+00:00"
+      "checked_at": "2026-12-02T00:12:34+00:00"
     },
     {
       "id": "nse_rss",
@@ -66,7 +66,7 @@
       "reason": "Off by NSE's Terms of Use: \"User is prohibited to conduct any systematic or automated data collection activities (including scraping, data mining, data extraction and data harvesting) on or in relation to our Website\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-01T04:55:04+00:00"
+      "checked_at": "2026-12-02T00:12:34+00:00"
     },
     {
       "id": "bse_rss",
@@ -76,7 +76,7 @@
       "reason": "Off by BSE's disclaimer: \"Any reproduction, redistribution or transmission, for consideration or otherwise, of any such information contained in the Website is strictly prohibited\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-01T04:55:04+00:00"
+      "checked_at": "2026-12-02T00:12:34+00:00"
     },
     {
       "id": "sebi_drhp",
@@ -87,7 +87,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-01T04:55:04+00:00"
+      "checked_at": "2026-12-02T00:12:34+00:00"
     }
   ],
   "items": [
@@ -203,6 +203,34 @@
           "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1796012913005.pdf",
           "doc_type": "rhp",
           "note": "Encube Ethicals Limited - RHP",
+          "from_class": "ipo_rhp"
+        }
+      ]
+    },
+    {
+      "id": "5fdc1e55040c",
+      "source": "sebi_rhp",
+      "source_name": "SEBI · Red herring documents filed with ROC",
+      "title": "Integris Medtech Limited - RHP",
+      "published": "Nov 28, 2026",
+      "published_iso": "2026-11-28",
+      "link": "https://www.sebi.gov.in/filings/public-issues/nov-2026/integris-medtech-limited-rhp_98912.html",
+      "company": "Integris Medtech Limited",
+      "documents": [
+        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796106339237.PDF"
+      ],
+      "class": "ipo_rhp",
+      "label": "IPO red herring prospectus",
+      "classified_by": "rule",
+      "event_type": "ipo",
+      "supported": true,
+      "event_id": "integris_medtech_limited_ipo_202611",
+      "error": null,
+      "event_documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796106339237.PDF",
+          "doc_type": "rhp",
+          "note": "Integris Medtech Limited - RHP",
           "from_class": "ipo_rhp"
         }
       ]
@@ -558,24 +586,6 @@
       "published_iso": "2026-09-24",
       "link": "https://www.sebi.gov.in/filings/public-issues/sep-2026/runwal-enterprises-limited-rhp_104683.html",
       "company": "Runwal Enterprises Limited",
-      "documents": [],
-      "class": "ipo_rhp",
-      "label": "IPO red herring prospectus",
-      "classified_by": "rule",
-      "event_type": "ipo",
-      "supported": true,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "18cc9002a259",
-      "source": "sebi_rhp",
-      "source_name": "SEBI · Red herring documents filed with ROC",
-      "title": "SRIT India Limited - RHP",
-      "published": "Sep 23, 2026",
-      "published_iso": "2026-09-23",
-      "link": "https://www.sebi.gov.in/filings/public-issues/sep-2026/srit-india-limited-rhp_104744.html",
-      "company": "SRIT India Limited",
       "documents": [],
       "class": "ipo_rhp",
       "label": "IPO red herring prospectus",
@@ -1496,6 +1506,25 @@
       "error": null
     },
     {
+      "id": "f8d145f7a885",
+      "source": "sebi_takeover_lof",
+      "source_name": "SEBI · Takeovers: letters of offer",
+      "title": "Foseco India Limited",
+      "published": "Dec 01, 2026",
+      "published_iso": "2026-12-01",
+      "link": "https://www.sebi.gov.in/filings/takeovers/dec-2026/foseco-india-limited_100670.html",
+      "company": "Foseco India Limited",
+      "documents": [],
+      "class": "other",
+      "label": "takeover open offer",
+      "classified_by": "source",
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null,
+      "event_documents": []
+    },
+    {
       "id": "9135ae8edf4a",
       "source": "sebi_takeover_lof",
       "source_name": "SEBI · Takeovers: letters of offer",
@@ -1929,18 +1958,180 @@
       "error": null
     },
     {
-      "id": "0e91a069d73d",
-      "source": "sebi_takeover_lof",
-      "source_name": "SEBI · Takeovers: letters of offer",
-      "title": "G-Tec Jainx Education Limited",
-      "published": "Sep 28, 2026",
-      "published_iso": "2026-09-28",
-      "link": "https://www.sebi.gov.in/filings/takeovers/sep-2026/g-tec-jainx-education-limited_104783.html",
-      "company": "G-Tec Jainx Education Limited",
+      "id": "bcc44b5fd0d6",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Release Order – Raja P [Defaulter] (PAN: BKDPR6611L) in the matter of Arvind Remedies Limited under Certificate No. 7704 of 2024",
+      "published": "01 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-raja-p-defaulter-pan-bkdpr6611l-in-the-matter-of-arvind-remedies-limited-under-certificate-no-7704-of-2024_106029.html",
+      "company": "Release Order",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "7f7cd5528735",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Release Order – M Sasikala [Defaulter] (PAN: BSBPM8534R) in the matter of Arvind Remedies Limited under Certificate No. 7699 of 2024",
+      "published": "01 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-m-sasikala-defaulter-pan-bsbpm8534r-in-the-matter-of-arvind-remedies-limited-under-certificate-no-7699-of-2024_106027.html",
+      "company": "Release Order",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "e955f1ed2f66",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Completion of Recovery Certificate No. 7704 of 2024 issued to Raja P in the matter of Arvind Remedies Ltd.",
+      "published": "01 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/completion-of-recovery-certificate-no-7704-of-2024-issued-to-raja-p-in-the-matter-of-arvind-remedies-ltd-_106025.html",
+      "company": "Completion of Recovery Certificate No. 7704 of 2024 issued to Raja P in the matter of Arvind Remedies Ltd.",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "ada2b9d84db3",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Completion of Recovery Certificate No. 7699 of 2024 issued to M Sasikala in the matter of Arvind Remedies Ltd.",
+      "published": "01 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/completion-of-recovery-certificate-no-7699-of-2024-issued-to-m-sasikala-in-the-matter-of-arvind-remedies-ltd-_106023.html",
+      "company": "Completion of Recovery Certificate No. 7699 of 2024 issued to M Sasikala in the matter of Arvind Remedies Ltd.",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "f4234ef6a593",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Settlement Order in the matter of Augusta Investments I Pte.Ltd., Marina IV LP and Marina V Holdings LP",
+      "published": "01 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-augusta-investments-i-pte-ltd-marina-iv-lp-and-marina-v-holdings-lp_106021.html",
+      "company": "Settlement Order in the matter of Augusta Investments I Pte.Ltd., Marina IV LP and Marina V Holdings LP",
       "documents": [],
       "class": "other",
-      "label": "takeover open offer",
-      "classified_by": "source",
+      "label": "regulator's circular or order",
+      "classified_by": "rule",
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "642aaae7e65e",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Shri Santosh Kumar Shukla takes charge as Executive Director, SEBI",
+      "published": "01 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/shri-santosh-kumar-shukla-takes-charge-as-executive-director-sebi_106020.html",
+      "company": "Shri Santosh Kumar Shukla takes charge as Executive Director, SEBI",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "7ea71670caca",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Settlement Order in the matter of Varun Beverages Limited",
+      "published": "01 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-varun-beverages-limited_106017.html",
+      "company": "Settlement Order in the matter of Varun Beverages Limited",
+      "documents": [],
+      "class": "other",
+      "label": "regulator's circular or order",
+      "classified_by": "rule",
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "3689e8a73f88",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "SEBI Order for Compliance - General Remittance Order dated 01.12.2026 in Recovery Certificate No. 1521 of 2018 issued against Dipak Kumar Shah in the matter of Eltrol Ltd.",
+      "published": "01 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-general-remittance-order-dated-01-12-2026-in-recovery-certificate-no-1521-of-2018-issued-against-dipak-kumar-shah-in-the-matter-of-eltrol-ltd-_106009.html",
+      "company": "SEBI Order for Compliance",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "13a14b9b4790",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Adjudication Order in the matter of Examination in Apoorva Leasing Finance and Investment Company Limited",
+      "published": "01 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/adjudication-order-in-the-matter-of-examination-in-apoorva-leasing-finance-and-investment-company-limited_106007.html",
+      "company": "Adjudication Order in the matter of Examination in Apoorva Leasing Finance and Investment Company Limited",
+      "documents": [],
+      "class": "other",
+      "label": "regulator's circular or order",
+      "classified_by": "rule",
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "fc421b3972da",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Technology Governance framework of Subsidiaries of Market Infrastructure Institutions (MIIs)",
+      "published": "01 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/legal/circulars/dec-2026/technology-governance-framework-of-subsidiaries-of-market-infrastructure-institutions-miis-_99682.html",
+      "company": "Technology Governance framework of Subsidiaries of Market Infrastructure Institutions (MIIs)",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
       "event_type": null,
       "supported": false,
       "event_id": null,
@@ -2049,6 +2240,60 @@
       "class": "other",
       "label": "regulator's circular or order",
       "classified_by": "rule",
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "baaf4bd48d5e",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Notice of attachment dated November 27, 2026 issued under RC 3166 of 2020 drawn against Phool Chand Bisay ( AIQPB4211L), Vinayak Homes and Real Estate (AADCV4004B), Jitendra Bisay (AFZPB2659A) and Yogendra Bisay (AFQPB2353A) in the matter of Vinayak Homes and Real Estate Limited",
+      "published": "27 Nov, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notice-of-attachment-dated-november-27-2026-issued-under-rc-3166-of-2020-drawn-against-phool-chand-bisay-aiqpb4211l-vinayak-homes-and-real-estate-aadcv4004b-jitendra-bisay-afzpb2659a-and-yog-_106019.html",
+      "company": "Notice of attachment dated November 27, 2026 issued under RC 3166 of 2020 drawn against Phool Chand Bisay ( AIQPB4211L), Vinayak Homes and Real Estate (AADCV4004B), Jitendra Bisay (AFZPB2659A) and Yogendra Bisay (AFQPB2353A) in the matter of Vinayak Homes and Real Estate Limited",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "803c78cafda2",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Notice of attachment dated November 27, 2026 issued under RC 4759 of 2022 drawn against Active Rural Development India Limited (AAJCA8863D), Dilip Kumar Diwakar (ABGPD2004E), Polanki Umashankar Rao (ATYPR9064L), Ganesh Kumar Singh (BMSPS6948C) and Vandana Saha (DFDPS3198A) in the matter of Active Rural Development Limited",
+      "published": "27 Nov, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notice-of-attachment-dated-november-27-2026-issued-under-rc-4759-of-2022-drawn-against-active-rural-development-india-limited-aajca8863d-dilip-kumar-diwakar-abgpd2004e-polanki-umashankar-rao-a-_106015.html",
+      "company": "Notice of attachment dated November 27, 2026 issued under RC 4759 of 2022 drawn against Active Rural Development India Limited (AAJCA8863D), Dilip Kumar Diwakar (ABGPD2004E), Polanki Umashankar Rao (ATYPR9064L), Ganesh Kumar Singh (BMSPS6948C) and Vandana Saha (DFDPS3198A) in the matter of Active Rural Development Limited",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "ca670436f835",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Notice of attachment dated November 27, 2026 issued under RC 3488 of 2021 drawn against M.L. Nagda (AAOPN7420K), A.R.Shingewar (AABPS3329R) and Madangopal Murllidhar Mundhra (AKBPM2697N) in the matter of Liberty Phosphate Limited",
+      "published": "27 Nov, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notice-of-attachment-dated-november-27-2026-issued-under-rc-3488-of-2021-drawn-against-m-l-nagda-aaopn7420k-a-r-shingewar-aabps3329r-and-madangopal-murllidhar-mundhra-akbpm2697n-in-the-matter-_106013.html",
+      "company": "Notice of attachment dated November 27, 2026 issued under RC 3488 of 2021 drawn against M.L. Nagda (AAOPN7420K), A.R.Shingewar (AABPS3329R) and Madangopal Murllidhar Mundhra (AKBPM2697N) in the matter of Liberty Phosphate Limited",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
       "event_type": null,
       "supported": false,
       "event_id": null,
@@ -2243,240 +2488,6 @@
       "published_iso": null,
       "link": "https://www.sebi.gov.in/enforcement/orders/nov-2026/appeal-no-7167-of-2026-filed-by-ravi_103697.html",
       "company": "Appeal No. 7167 of 2026 filed by Ravi",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "42b0499e8544",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "SEBI Order for Compliance - General Remittance Order dated 26.11.2026 in Recovery Certificate No. 520 of 2014 issued against Suresh Hanswal in the matter of synchronized Trading by connected persons",
-      "published": "26 Nov, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/sebi-order-for-compliance-general-remittance-order-dated-26-11-2026-in-recovery-certificate-no-520-of-2014-issued-against-suresh-hanswal-in-the-matter-of-synchronized-trading-by-connected-persons_105991.html",
-      "company": "SEBI Order for Compliance",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "484bedbe2776",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Notices of Attachment of Bank and Post Office accounts and Demat Accounts and mutual Fund Folios with AP Nos. 15901 and 15902 of 2026 dated November 26, 2026 against Satyen Bhupendra Dalal (PAN: AACPD0426F) in the matter of Veerkrupa Jewellers Limited under RC No. 9320 of 2026",
-      "published": "26 Nov, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notices-of-attachment-of-bank-and-post-office-accounts-and-demat-accounts-and-mutual-fund-folios-with-ap-nos-15901-and-15902-of-2026-dated-november-26-2026-against-satyen-bhupendra-dalal-pan-aacpd-_105974.html",
-      "company": "Notices of Attachment of Bank and Post Office accounts and Demat Accounts and mutual Fund Folios with AP Nos. 15901 and 15902 of 2026 dated November 26, 2026 against Satyen Bhupendra Dalal (PAN: AACPD0426F) in the matter of Veerkrupa Jewellers Limited under RC No. 9320 of 2026",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "ed7688da3fe0",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Ex-Parte Interim Order in the matter of Le Lavoir Limited and Others",
-      "published": "26 Nov, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/orders/nov-2026/ex-parte-interim-order-in-the-matter-of-le-lavoir-limited-and-others_105966.html",
-      "company": "Ex-Parte Interim Order in the matter of Le Lavoir Limited and Others",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "75d5dbf8b851",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Adjudication Order in the matter of Vanita Krishnakant Gandhi",
-      "published": "25 Nov, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/orders/nov-2026/adjudication-order-in-the-matter-of-vanita-krishnakant-gandhi_105859.html",
-      "company": "Adjudication Order in the matter of Vanita Krishnakant Gandhi",
-      "documents": [],
-      "class": "other",
-      "label": "regulator's circular or order",
-      "classified_by": "rule",
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "7f8837db2364",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Adjudication Order in the matter of investigation in the Financial Statements of Lloyds Enterprises Limited",
-      "published": "25 Nov, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/orders/nov-2026/adjudication-order-in-the-matter-of-investigation-in-the-financial-statements-of-lloyds-enterprises-limited_105858.html",
-      "company": "Adjudication Order in the matter of investigation in the Financial Statements of Lloyds Enterprises Limited",
-      "documents": [],
-      "class": "other",
-      "label": "regulator's circular or order",
-      "classified_by": "rule",
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "0bec3e2c4c71",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Half-yearly review of -Significant Indices- under SEBI (Index Providers) Regulations, 2024",
-      "published": "25 Nov, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/legal/circulars/nov-2026/half-yearly-review-of-significant-indices-under-sebi-index-providers-regulations-2024_105853.html",
-      "company": "Half-yearly review of - Significant Indices",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "5596d51349f7",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Simplification of client on-boarding and rationalisation of risk management framework at KYC Registration Agencies",
-      "published": "25 Nov, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/legal/circulars/nov-2026/simplification-of-client-on-boarding-and-rationalisation-of-risk-management-framework-at-kyc-registration-agencies_105839.html",
-      "company": "Simplification of client on-boarding and rationalisation of risk management framework at KYC Registration Agencies",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "5843d16d736e",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Caution to investors regarding impersonation of SEBI registered intermediaries on closed user groups of social media platforms",
-      "published": "23 Nov, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/media-and-notifications/press-releases/nov-2026/caution-to-investors-regarding-impersonation-of-sebi-registered-intermediaries-on-closed-user-groups-of-social-media-platforms_105944.html",
-      "company": "Caution to investors regarding impersonation of SEBI registered intermediaries on closed user groups of social media platforms",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "630f12281328",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Advisory Regarding Unregulated Pre-listing Premium often called as Grey Market Premium (GMP) for Upcoming Initial Public Offers (IPOs)",
-      "published": "23 Nov, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/media-and-notifications/press-releases/nov-2026/advisory-regarding-unregulated-pre-listing-premium-often-called-as-grey-market-premium-gmp-for-upcoming-initial-public-offers-ipos-_105942.html",
-      "company": "Advisory Regarding Unregulated Pre-listing Premium often called as Grey Market Premium (GMP) for Upcoming Initial Public Offers (IPOs)",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "92f366ae7915",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Release Order – Unickon Securities Pvt. Ltd. [Defaulter] (PAN: AAPFS5325P) in the matter of Unickon Securities Pvt. Ltd.: under Certificate No. 5163 of 2022.",
-      "published": "20 Nov, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/release-order-unickon-securities-pvt-ltd-defaulter-pan-aapfs5325p-in-the-matter-of-unickon-securities-pvt-ltd-under-certificate-no-5163-of-2022-_105925.html",
-      "company": "Release Order",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "2bf8792ff6b2",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Release Order – Unicon Securities Pvt. Ltd. [Defaulter] (PAN: AAPFS5325P) in the matter of Ashutosh Paper Mills Limited: under Certificate No. 3834 of 2021.",
-      "published": "20 Nov, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/release-order-unicon-securities-pvt-ltd-defaulter-pan-aapfs5325p-in-the-matter-of-ashutosh-paper-mills-limited-under-certificate-no-3834-of-2021-_105923.html",
-      "company": "Release Order",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "a8d19a279cc6",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Notice of Demand under Recovery Certificate number 9326 of 2026 dated November 20, 2026, issued to Meenu Sharma [Defaulter] (PAN: KXYPS9957R) in the matter of Unregistered Investment Advisory Services by Meenu Sharma, Proprietor of Commodity Pandit.: under Recovery Certificate No. 9326 of 2026.",
-      "published": "20 Nov, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notice-of-demand-under-recovery-certificate-number-9326-of-2026-dated-november-20-2026-issued-to-meenu-sharma-defaulter-pan-kxyps9957r-in-the-matter-of-unregistered-investment-advisory-services-_105921.html",
-      "company": "Notice of Demand under Recovery Certificate number 9326 of 2026 dated November 20, 2026, issued to Meenu Sharma [Defaulter] (PAN: KXYPS9957R) in the matter of Unregistered Investment Advisory Services by Meenu Sharma, Proprietor of Commodity Pandit.: under Recovery Certificate No. 9326 of 2026.",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "75e629ac2ee7",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Completion of Recovery Certificate No. 5163 of 2022 dated July 15, 2022 issued to Unickon Securities Pvt. Ltd. [Defaulter] (PAN: AAPFS5325P) in the matter of Unickon Securities Pvt. Ltd.",
-      "published": "20 Nov, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/completion-of-recovery-certificate-no-5163-of-2022-dated-july-15-2022-issued-to-unickon-securities-pvt-ltd-defaulter-pan-aapfs5325p-in-the-matter-of-unickon-securities-pvt-ltd-_105919.html",
-      "company": "Completion of Recovery Certificate No. 5163 of 2022 dated July 15, 2022 issued to Unickon Securities Pvt. Ltd. [Defaulter] (PAN: AAPFS5325P) in the matter of Unickon Securities Pvt. Ltd.",
       "documents": [],
       "class": null,
       "label": null,
@@ -2959,6 +2970,26 @@
       "items": [
         "f50f0c4152b6"
       ],
+      "status": "unchanged"
+    },
+    {
+      "event_id": "integris_medtech_limited_ipo_202611",
+      "event_type": "ipo",
+      "company": "Integris Medtech Limited",
+      "documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796106339237.PDF",
+          "doc_type": "rhp",
+          "note": "Integris Medtech Limited - RHP",
+          "from_class": "ipo_rhp"
+        }
+      ],
+      "processable": true,
+      "missing": "",
+      "file": "events/auto/integris_medtech_limited_ipo_202611.json",
+      "items": [
+        "5fdc1e55040c"
+      ],
       "status": "created"
     },
     {
@@ -2979,7 +3010,7 @@
       "items": [
         "20b1a420bcc0"
       ],
-      "status": "created"
+      "status": "unchanged"
     },
     {
       "event_id": "tmc_transformers_india_limited_ipo_202611",
@@ -2999,7 +3030,7 @@
       "items": [
         "e9d9275f53fe"
       ],
-      "status": "created"
+      "status": "unchanged"
     },
     {
       "event_id": "travelstack_tech_limited_ipo_202611",
@@ -3019,7 +3050,7 @@
       "items": [
         "ee041426cfd0"
       ],
-      "status": "created"
+      "status": "unchanged"
     },
     {
       "event_id": "hgs_india_limited_ipo_202611",
@@ -3039,7 +3070,7 @@
       "items": [
         "b4d7619d4275"
       ],
-      "status": "created"
+      "status": "unchanged"
     }
   ],
   "counts": {
@@ -3054,15 +3085,16 @@
     },
     "per_class": {
       "ipo_rhp": 23,
-      "other": 31,
+      "other": 32,
       "price_band_ad": 1,
       "ipo_prospectus": 25,
-      "outside the window": 50,
+      "outside the window": 49,
       "ipo_coming": 25
     },
-    "events": 5,
+    "events": 6,
     "events_by_status": {
-      "created": 5
+      "unchanged": 5,
+      "created": 1
     },
     "sources_failed": []
   }

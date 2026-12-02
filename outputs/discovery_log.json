@@ -1,69 +1,6 @@
 {
   "entries": [
     {
-      "event_id": "jyothy_labs_limited_buyback_202611",
-      "docs_hash": "ccaaf7c8af30db45",
-      "at": "2026-11-15T09:57:48+00:00",
-      "from": "public announcement",
-      "status": "ok",
-      "reason": "",
-      "cost_usd": 0.011353,
-      "run_id": "discover-jyothy_labs_limited_buyback_202611-20261115T095749Z",
-      "seconds": 63.3,
-      "log": "cache\\runs\\discover-jyothy_labs_limited_buyback_202611-20261115T095749Z.log"
-    },
-    {
-      "event_id": "automobile_corporation_of_goa_limited_buyback_202610",
-      "docs_hash": "40e58bda4f69eb1b",
-      "at": "2026-11-15T09:58:52+00:00",
-      "from": "public announcement",
-      "status": "failed",
-      "reason": "the documents were read, but no holder was found in them",
-      "cost_usd": 0.002081,
-      "run_id": "discover-automobile_corporation_of_goa_limited_buyback_202610-20261115T095853Z",
-      "seconds": 10.6,
-      "log": "cache\\runs\\discover-automobile_corporation_of_goa_limited_buyback_202610-20261115T095853Z.log"
-    },
-    {
-      "event_id": "fdc_limited_buyback_202610",
-      "docs_hash": "9060a2654afb7203",
-      "at": "2026-11-15T09:59:04+00:00",
-      "from": "public announcement",
-      "status": "ok",
-      "reason": "",
-      "cost_usd": 0.007852,
-      "run_id": "discover-fdc_limited_buyback_202610-20261115T095905Z",
-      "seconds": 26.4,
-      "log": "cache\\runs\\discover-fdc_limited_buyback_202610-20261115T095905Z.log"
-    },
-    {
-      "event_id": "genus_power_infrastructure_limited_buyback_202610",
-      "docs_hash": "a799b74e7271606e",
-      "at": "2026-11-15T09:59:31+00:00",
-      "status": "waiting",
-      "cost_usd": 0.0,
-      "reason": "the public announcement does not show buyback_terms, promoter_intention"
-    },
-    {
-      "event_id": "medi_assist_healthcare_services_limited_buyback_202611",
-      "docs_hash": "2f73932d2dfdee2e",
-      "at": "2026-11-15T10:11:31+00:00",
-      "status": "waiting",
-      "cost_usd": 0.0,
-      "reason": "the public announcement does not show buyback_terms, promoter_intention"
-    },
-    {
-      "event_id": "crystal_crop_protection_limited_ipo_202611",
-      "docs_hash": "3b55aaf639952045",
-      "at": "2026-11-15T10:11:32+00:00",
-      "status": "ok",
-      "reason": "",
-      "cost_usd": 0.012609,
-      "run_id": "discover-crystal_crop_protection_limited_ipo_202611-20261115T101132Z",
-      "seconds": 153.2,
-      "log": "cache\\runs\\discover-crystal_crop_protection_limited_ipo_202611-20261115T101132Z.log"
-    },
-    {
       "event_id": "bombay_coated_and_special_steels_limited_ipo_202610",
       "docs_hash": "c807652e4f2d4873",
       "at": "2026-11-15T10:14:05+00:00",
@@ -7010,6 +6947,72 @@
       "run_id": "discover-hgs_india_limited_ipo_202611-20261201T050345Z",
       "seconds": 81.3,
       "log": "cache/runs/discover-hgs_india_limited_ipo_202611-20261201T050345Z.log"
+    },
+    {
+      "event_id": "encube_ethicals_limited_ipo_202611",
+      "docs_hash": "35f91f3924e6274a",
+      "at": "2026-12-02T00:13:05+00:00",
+      "status": "failed",
+      "reason": "tools.llm.LLMError: No model. Pass model= or set LLM_MODEL. No request was sent.",
+      "cost_usd": 0,
+      "run_id": "discover-encube_ethicals_limited_ipo_202611-20261202T001305Z",
+      "seconds": 7.9,
+      "log": "cache/runs/discover-encube_ethicals_limited_ipo_202611-20261202T001305Z.log"
+    },
+    {
+      "event_id": "integris_medtech_limited_ipo_202611",
+      "docs_hash": "975d275c1fa04dc5",
+      "at": "2026-12-02T00:13:12+00:00",
+      "status": "failed",
+      "reason": "tools.llm.LLMError: No model. Pass model= or set LLM_MODEL. No request was sent.",
+      "cost_usd": 0,
+      "run_id": "discover-integris_medtech_limited_ipo_202611-20261202T001312Z",
+      "seconds": 135.0,
+      "log": "cache/runs/discover-integris_medtech_limited_ipo_202611-20261202T001312Z.log"
+    },
+    {
+      "event_id": "swara_baby_products_limited_ipo_202611",
+      "docs_hash": "e824403b48ab434c",
+      "at": "2026-12-02T00:15:28+00:00",
+      "status": "failed",
+      "reason": "tools.llm.LLMError: No model. Pass model= or set LLM_MODEL. No request was sent.",
+      "cost_usd": 0,
+      "run_id": "discover-swara_baby_products_limited_ipo_202611-20261202T001528Z",
+      "seconds": 7.4,
+      "log": "cache/runs/discover-swara_baby_products_limited_ipo_202611-20261202T001528Z.log"
+    },
+    {
+      "event_id": "tmc_transformers_india_limited_ipo_202611",
+      "docs_hash": "217767bd1d8b2aa5",
+      "at": "2026-12-02T00:15:35+00:00",
+      "status": "failed",
+      "reason": "tools.llm.LLMError: No model. Pass model= or set LLM_MODEL. No request was sent.",
+      "cost_usd": 0,
+      "run_id": "discover-tmc_transformers_india_limited_ipo_202611-20261202T001535Z",
+      "seconds": 7.2,
+      "log": "cache/runs/discover-tmc_transformers_india_limited_ipo_202611-20261202T001535Z.log"
+    },
+    {
+      "event_id": "travelstack_tech_limited_ipo_202611",
+      "docs_hash": "1182246c49a49ce3",
+      "at": "2026-12-02T00:15:42+00:00",
+      "status": "failed",
+      "reason": "tools.llm.LLMError: No model. Pass model= or set LLM_MODEL. No request was sent.",
+      "cost_usd": 0,
+      "run_id": "discover-travelstack_tech_limited_ipo_202611-20261202T001542Z",
+      "seconds": 5.8,
+      "log": "cache/runs/discover-travelstack_tech_limited_ipo_202611-20261202T001542Z.log"
+    },
+    {
+      "event_id": "hgs_india_limited_ipo_202611",
+      "docs_hash": "495f68f17f0ec43b",
+      "at": "2026-12-02T00:15:48+00:00",
+      "status": "failed",
+      "reason": "tools.llm.LLMError: No model. Pass model= or set LLM_MODEL. No request was sent.",
+      "cost_usd": 0,
+      "run_id": "discover-hgs_india_limited_ipo_202611-20261202T001548Z",
+      "seconds": 80.1,
+      "log": "cache/runs/discover-hgs_india_limited_ipo_202611-20261202T001548Z.log"
     }
   ]
 }
