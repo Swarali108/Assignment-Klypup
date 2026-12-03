@@ -1,107 +1,6 @@
 {
   "entries": [
     {
-      "event_id": "bombay_coated_and_special_steels_limited_ipo_202610",
-      "docs_hash": "c807652e4f2d4873",
-      "at": "2026-11-15T10:14:05+00:00",
-      "status": "ok",
-      "reason": "",
-      "cost_usd": 0.008852,
-      "run_id": "discover-bombay_coated_and_special_steels_limited_ipo_202610-20261115T101405Z",
-      "seconds": 102.1,
-      "log": "cache\\runs\\discover-bombay_coated_and_special_steels_limited_ipo_202610-20261115T101405Z.log"
-    },
-    {
-      "event_id": "genus_power_infrastructure_limited_buyback_202610",
-      "docs_hash": "a799b74e7271606e",
-      "at": "2026-11-15T10:15:48+00:00",
-      "status": "waiting",
-      "cost_usd": 0.0,
-      "reason": "the public announcement does not show buyback_terms, promoter_intention"
-    },
-    {
-      "event_id": "automobile_corporation_of_goa_limited_buyback_202610",
-      "docs_hash": "40e58bda4f69eb1b",
-      "at": "2026-11-15T10:17:02+00:00",
-      "status": "failed",
-      "reason": "the documents were read, but no holder was found in them",
-      "cost_usd": 0.0,
-      "run_id": "discover-automobile_corporation_of_goa_limited_buyback_202610-20261115T101703Z",
-      "seconds": 1.4,
-      "log": "cache\\runs\\discover-automobile_corporation_of_goa_limited_buyback_202610-20261115T101703Z.log"
-    },
-    {
-      "event_id": "vrl_logistics_limited_buyback_202610",
-      "docs_hash": "d5c1e84b1eb32d41",
-      "at": "2026-11-15T18:50:43+00:00",
-      "trigger": "manual",
-      "auto": true,
-      "cycle": "manual-20261115T184841Z-9b15",
-      "status": "waiting",
-      "cost_usd": 0.0,
-      "reason": "the public announcement does not show promoter_intention"
-    },
-    {
-      "event_id": "euro_pratik_sales_bulk_deal_2026w43",
-      "docs_hash": "f0ba1605258504fd",
-      "at": "2026-11-15T18:50:54+00:00",
-      "trigger": "manual",
-      "auto": true,
-      "cycle": "manual-20261115T184841Z-9b15",
-      "estimate_usd": 0.033108,
-      "status": "ok",
-      "reason": "",
-      "cost_usd": 0,
-      "run_id": "auto-euro_pratik_sales_bulk_deal_2026w43-20261115T185054Z",
-      "seconds": 0.4,
-      "log": "cache/runs/auto-euro_pratik_sales_bulk_deal_2026w43-20261115T185054Z.log"
-    },
-    {
-      "event_id": "ganesh_consumer_product_l_bulk_deal_2026w43",
-      "docs_hash": "74846f189cd7e577",
-      "at": "2026-11-15T18:50:55+00:00",
-      "trigger": "manual",
-      "auto": true,
-      "cycle": "manual-20261115T184841Z-9b15",
-      "estimate_usd": 0.033108,
-      "status": "ok",
-      "reason": "",
-      "cost_usd": 0,
-      "run_id": "auto-ganesh_consumer_product_l_bulk_deal_2026w43-20261115T185055Z",
-      "seconds": 0.4,
-      "log": "cache/runs/auto-ganesh_consumer_product_l_bulk_deal_2026w43-20261115T185055Z.log"
-    },
-    {
-      "event_id": "ganon_products_insider_sale_2026w43",
-      "docs_hash": "bb7d81180770a14c",
-      "at": "2026-11-15T18:50:55+00:00",
-      "trigger": "manual",
-      "auto": true,
-      "cycle": "manual-20261115T184841Z-9b15",
-      "estimate_usd": 0.033108,
-      "status": "ok",
-      "reason": "",
-      "cost_usd": 0,
-      "run_id": "auto-ganon_products_insider_sale_2026w43-20261115T185055Z",
-      "seconds": 0.4,
-      "log": "cache/runs/auto-ganon_products_insider_sale_2026w43-20261115T185055Z.log"
-    },
-    {
-      "event_id": "gsm_foils_bulk_deal_2026w43",
-      "docs_hash": "034a45e514ce81a8",
-      "at": "2026-11-15T18:50:55+00:00",
-      "trigger": "manual",
-      "auto": true,
-      "cycle": "manual-20261115T184841Z-9b15",
-      "estimate_usd": 0.033108,
-      "status": "ok",
-      "reason": "",
-      "cost_usd": 0,
-      "run_id": "auto-gsm_foils_bulk_deal_2026w43-20261115T185055Z",
-      "seconds": 0.5,
-      "log": "cache/runs/auto-gsm_foils_bulk_deal_2026w43-20261115T185055Z.log"
-    },
-    {
       "event_id": "jai_corp_bulk_deal_2026w43",
       "docs_hash": "c0ceb9e797525539",
       "at": "2026-11-15T18:50:56+00:00",
@@ -7013,6 +6912,94 @@
       "run_id": "discover-hgs_india_limited_ipo_202611-20261202T001548Z",
       "seconds": 80.1,
       "log": "cache/runs/discover-hgs_india_limited_ipo_202611-20261202T001548Z.log"
+    },
+    {
+      "event_id": "mehta_hitech_industries_limited_ipo_202612",
+      "docs_hash": "2dc6f147be982b13",
+      "at": "2026-12-03T00:58:04+00:00",
+      "status": "failed",
+      "reason": "tools.llm.LLMError: No model. Pass model= or set LLM_MODEL. No request was sent.",
+      "cost_usd": 0,
+      "run_id": "discover-mehta_hitech_industries_limited_ipo_202612-20261203T005804Z",
+      "seconds": 107.2,
+      "log": "cache/runs/discover-mehta_hitech_industries_limited_ipo_202612-20261203T005804Z.log"
+    },
+    {
+      "event_id": "gujarat_victory_forgings_limited_ipo_202612",
+      "docs_hash": "214c6dfbaa740137",
+      "at": "2026-12-03T00:59:51+00:00",
+      "status": "failed",
+      "reason": "tools.llm.LLMError: No model. Pass model= or set LLM_MODEL. No request was sent.",
+      "cost_usd": 0,
+      "run_id": "discover-gujarat_victory_forgings_limited_ipo_202612-20261203T005951Z",
+      "seconds": 91.2,
+      "log": "cache/runs/discover-gujarat_victory_forgings_limited_ipo_202612-20261203T005951Z.log"
+    },
+    {
+      "event_id": "encube_ethicals_limited_ipo_202611",
+      "docs_hash": "35f91f3924e6274a",
+      "at": "2026-12-03T01:01:22+00:00",
+      "status": "failed",
+      "reason": "tools.llm.LLMError: No model. Pass model= or set LLM_MODEL. No request was sent.",
+      "cost_usd": 0,
+      "run_id": "discover-encube_ethicals_limited_ipo_202611-20261203T010122Z",
+      "seconds": 9.7,
+      "log": "cache/runs/discover-encube_ethicals_limited_ipo_202611-20261203T010122Z.log"
+    },
+    {
+      "event_id": "integris_medtech_limited_ipo_202611",
+      "docs_hash": "975d275c1fa04dc5",
+      "at": "2026-12-03T01:01:32+00:00",
+      "status": "failed",
+      "reason": "tools.llm.LLMError: No model. Pass model= or set LLM_MODEL. No request was sent.",
+      "cost_usd": 0,
+      "run_id": "discover-integris_medtech_limited_ipo_202611-20261203T010132Z",
+      "seconds": 12.4,
+      "log": "cache/runs/discover-integris_medtech_limited_ipo_202611-20261203T010132Z.log"
+    },
+    {
+      "event_id": "swara_baby_products_limited_ipo_202611",
+      "docs_hash": "e824403b48ab434c",
+      "at": "2026-12-03T01:01:44+00:00",
+      "status": "failed",
+      "reason": "tools.llm.LLMError: No model. Pass model= or set LLM_MODEL. No request was sent.",
+      "cost_usd": 0,
+      "run_id": "discover-swara_baby_products_limited_ipo_202611-20261203T010144Z",
+      "seconds": 9.4,
+      "log": "cache/runs/discover-swara_baby_products_limited_ipo_202611-20261203T010144Z.log"
+    },
+    {
+      "event_id": "tmc_transformers_india_limited_ipo_202611",
+      "docs_hash": "217767bd1d8b2aa5",
+      "at": "2026-12-03T01:01:54+00:00",
+      "status": "failed",
+      "reason": "tools.llm.LLMError: No model. Pass model= or set LLM_MODEL. No request was sent.",
+      "cost_usd": 0,
+      "run_id": "discover-tmc_transformers_india_limited_ipo_202611-20261203T010154Z",
+      "seconds": 9.0,
+      "log": "cache/runs/discover-tmc_transformers_india_limited_ipo_202611-20261203T010154Z.log"
+    },
+    {
+      "event_id": "travelstack_tech_limited_ipo_202611",
+      "docs_hash": "1182246c49a49ce3",
+      "at": "2026-12-03T01:02:03+00:00",
+      "status": "failed",
+      "reason": "tools.llm.LLMError: No model. Pass model= or set LLM_MODEL. No request was sent.",
+      "cost_usd": 0,
+      "run_id": "discover-travelstack_tech_limited_ipo_202611-20261203T010203Z",
+      "seconds": 7.3,
+      "log": "cache/runs/discover-travelstack_tech_limited_ipo_202611-20261203T010203Z.log"
+    },
+    {
+      "event_id": "hgs_india_limited_ipo_202611",
+      "docs_hash": "495f68f17f0ec43b",
+      "at": "2026-12-03T01:02:10+00:00",
+      "status": "failed",
+      "reason": "tools.llm.LLMError: No model. Pass model= or set LLM_MODEL. No request was sent.",
+      "cost_usd": 0,
+      "run_id": "discover-hgs_india_limited_ipo_202611-20261203T010210Z",
+      "seconds": 5.4,
+      "log": "cache/runs/discover-hgs_india_limited_ipo_202611-20261203T010210Z.log"
     }
   ]
 }

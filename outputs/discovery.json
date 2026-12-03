@@ -1,7 +1,7 @@
 {
-  "refreshed_at": "2026-12-02T00:12:34+00:00",
+  "refreshed_at": "2026-12-03T00:57:31+00:00",
   "since_days": 7.0,
-  "window_start": "2026-11-25",
+  "window_start": "2026-11-26",
   "sources": [
     {
       "id": "sebi_rhp",
@@ -12,7 +12,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-02T00:12:34+00:00"
+      "checked_at": "2026-12-03T00:57:31+00:00"
     },
     {
       "id": "sebi_prospectus",
@@ -23,7 +23,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-02T00:12:34+00:00"
+      "checked_at": "2026-12-03T00:57:31+00:00"
     },
     {
       "id": "sebi_buyback_tender",
@@ -34,7 +34,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-02T00:12:34+00:00"
+      "checked_at": "2026-12-03T00:57:31+00:00"
     },
     {
       "id": "sebi_takeover_lof",
@@ -45,7 +45,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-02T00:12:34+00:00"
+      "checked_at": "2026-12-03T00:57:31+00:00"
     },
     {
       "id": "sebi_rss",
@@ -56,7 +56,7 @@
       "items": 30,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-02T00:12:34+00:00"
+      "checked_at": "2026-12-03T00:57:31+00:00"
     },
     {
       "id": "nse_rss",
@@ -66,7 +66,7 @@
       "reason": "Off by NSE's Terms of Use: \"User is prohibited to conduct any systematic or automated data collection activities (including scraping, data mining, data extraction and data harvesting) on or in relation to our Website\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-02T00:12:34+00:00"
+      "checked_at": "2026-12-03T00:57:31+00:00"
     },
     {
       "id": "bse_rss",
@@ -76,7 +76,7 @@
       "reason": "Off by BSE's disclaimer: \"Any reproduction, redistribution or transmission, for consideration or otherwise, of any such information contained in the Website is strictly prohibited\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-02T00:12:34+00:00"
+      "checked_at": "2026-12-03T00:57:31+00:00"
     },
     {
       "id": "sebi_drhp",
@@ -87,10 +87,68 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-02T00:12:34+00:00"
+      "checked_at": "2026-12-03T00:57:31+00:00"
     }
   ],
   "items": [
+    {
+      "id": "089e3d4d80e8",
+      "source": "sebi_rhp",
+      "source_name": "SEBI · Red herring documents filed with ROC",
+      "title": "Gujarat Victory Forgings Limited – RHP",
+      "published": "Dec 02, 2026",
+      "published_iso": "2026-12-02",
+      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/gujarat-victory-forgings-limited-rhp_80600.html",
+      "company": "Gujarat Victory Forgings Limited",
+      "documents": [
+        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796200663505.pdf",
+        "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Gujarat%20Victory%20Forgings%20Limited%20AP_p.pdf"
+      ],
+      "class": "ipo_rhp",
+      "label": "IPO red herring prospectus",
+      "classified_by": "rule",
+      "event_type": "ipo",
+      "supported": true,
+      "event_id": "gujarat_victory_forgings_limited_ipo_202612",
+      "error": null,
+      "event_documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796200663505.pdf",
+          "doc_type": "rhp",
+          "note": "Gujarat Victory Forgings Limited – RHP",
+          "from_class": "ipo_rhp"
+        }
+      ]
+    },
+    {
+      "id": "0054be33d11a",
+      "source": "sebi_rhp",
+      "source_name": "SEBI · Red herring documents filed with ROC",
+      "title": "Mehta Hitech Industries Limited- RHP",
+      "published": "Dec 01, 2026",
+      "published_iso": "2026-12-01",
+      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/mehta-hitech-industries-limited-rhp_82713.html",
+      "company": "Mehta Hitech Industries Limited",
+      "documents": [
+        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796211671274.pdf",
+        "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Mehta%20Hitech%20Industries%20Limitd%20-%20Abridged%20Prospectus_p.pdf"
+      ],
+      "class": "ipo_rhp",
+      "label": "IPO red herring prospectus",
+      "classified_by": "rule",
+      "event_type": "ipo",
+      "supported": true,
+      "event_id": "mehta_hitech_industries_limited_ipo_202612",
+      "error": null,
+      "event_documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796211671274.pdf",
+          "doc_type": "rhp",
+          "note": "Mehta Hitech Industries Limited- RHP",
+          "from_class": "ipo_rhp"
+        }
+      ]
+    },
     {
       "id": "e9d9275f53fe",
       "source": "sebi_rhp",
@@ -550,42 +608,6 @@
       "published_iso": "2026-10-05",
       "link": "https://www.sebi.gov.in/filings/public-issues/oct-2026/hd-fire-protect-limited-rhp_105058.html",
       "company": "HD Fire Protect Limited",
-      "documents": [],
-      "class": "ipo_rhp",
-      "label": "IPO red herring prospectus",
-      "classified_by": "rule",
-      "event_type": "ipo",
-      "supported": true,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "10162057595f",
-      "source": "sebi_rhp",
-      "source_name": "SEBI · Red herring documents filed with ROC",
-      "title": "Nityas Gems and Jewellery Limited - RHP",
-      "published": "Sep 25, 2026",
-      "published_iso": "2026-09-25",
-      "link": "https://www.sebi.gov.in/filings/public-issues/sep-2026/nityas-gems-and-jewellery-limited-rhp_105033.html",
-      "company": "Nityas Gems and Jewellery Limited",
-      "documents": [],
-      "class": "ipo_rhp",
-      "label": "IPO red herring prospectus",
-      "classified_by": "rule",
-      "event_type": "ipo",
-      "supported": true,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "c4866366d4a5",
-      "source": "sebi_rhp",
-      "source_name": "SEBI · Red herring documents filed with ROC",
-      "title": "Runwal Enterprises Limited - RHP",
-      "published": "Sep 24, 2026",
-      "published_iso": "2026-09-24",
-      "link": "https://www.sebi.gov.in/filings/public-issues/sep-2026/runwal-enterprises-limited-rhp_104683.html",
-      "company": "Runwal Enterprises Limited",
       "documents": [],
       "class": "ipo_rhp",
       "label": "IPO red herring prospectus",
@@ -1525,6 +1547,44 @@
       "event_documents": []
     },
     {
+      "id": "fa6cb6d9eef8",
+      "source": "sebi_takeover_lof",
+      "source_name": "SEBI · Takeovers: letters of offer",
+      "title": "Foseco Crucible (India) Limited",
+      "published": "Dec 01, 2026",
+      "published_iso": "2026-12-01",
+      "link": "https://www.sebi.gov.in/filings/takeovers/dec-2026/foseco-crucible-india-limited_97399.html",
+      "company": "Foseco Crucible (India) Limited",
+      "documents": [],
+      "class": "other",
+      "label": "takeover open offer",
+      "classified_by": "source",
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null,
+      "event_documents": []
+    },
+    {
+      "id": "ec8169515b04",
+      "source": "sebi_takeover_lof",
+      "source_name": "SEBI · Takeovers: letters of offer",
+      "title": "Vesuvius India Limited",
+      "published": "Dec 01, 2026",
+      "published_iso": "2026-12-01",
+      "link": "https://www.sebi.gov.in/filings/takeovers/dec-2026/vesuvius-india-limited_83290.html",
+      "company": "Vesuvius India Limited",
+      "documents": [],
+      "class": "other",
+      "label": "takeover open offer",
+      "classified_by": "source",
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null,
+      "event_documents": []
+    },
+    {
       "id": "9135ae8edf4a",
       "source": "sebi_takeover_lof",
       "source_name": "SEBI · Takeovers: letters of offer",
@@ -1922,36 +1982,72 @@
       "error": null
     },
     {
-      "id": "2bd70f1825e2",
-      "source": "sebi_takeover_lof",
-      "source_name": "SEBI · Takeovers: letters of offer",
-      "title": "Shree Krishna Jute Products Limited",
-      "published": "Sep 29, 2026",
-      "published_iso": "2026-09-29",
-      "link": "https://www.sebi.gov.in/filings/takeovers/sep-2026/shree-krishna-jute-products-limited_104842.html",
-      "company": "Shree Krishna Jute Products Limited",
+      "id": "617ed732b026",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Advisory regarding Investment in Unregulated Products, including Foreign Securities",
+      "published": "02 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/advisory-regarding-investment-in-unregulated-products-including-foreign-securities_106036.html",
+      "company": "Advisory regarding Investment in Unregulated Products, including Foreign Securities",
       "documents": [],
-      "class": "other",
-      "label": "takeover open offer",
-      "classified_by": "source",
+      "class": null,
+      "label": null,
+      "classified_by": null,
       "event_type": null,
       "supported": false,
       "event_id": null,
       "error": null
     },
     {
-      "id": "db1090a958b8",
-      "source": "sebi_takeover_lof",
-      "source_name": "SEBI · Takeovers: letters of offer",
-      "title": "Technojet Consultants Limited",
-      "published": "Sep 29, 2026",
-      "published_iso": "2026-09-29",
-      "link": "https://www.sebi.gov.in/filings/takeovers/sep-2026/technojet-consultants-limited_104593.html",
-      "company": "Technojet Consultants Limited",
+      "id": "330a420d3191",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Notice of attachment of Demt account dated December 02, 2026 issued under RC 9324 of 2026 drawn against Rushabh Pradeep Shroff (PAN: ATZPS8741C)",
+      "published": "02 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-demt-account-dated-december-02-2026-issued-under-rc-9324-of-2026-drawn-against-rushabh-pradeep-shroff-pan-atzps8741c-_106033.html",
+      "company": "Notice of attachment of Demt account dated December 02, 2026 issued under RC 9324 of 2026 drawn against Rushabh Pradeep Shroff (PAN: ATZPS8741C)",
       "documents": [],
-      "class": "other",
-      "label": "takeover open offer",
-      "classified_by": "source",
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "c24678822a0e",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Notice of attachment of Bank account dated December 02, 2026 issued under RC 9324 of 2026 drawn against Rushabh Pradeep Shroff (PAN: ATZPS8741C)",
+      "published": "02 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-account-dated-december-02-2026-issued-under-rc-9324-of-2026-drawn-against-rushabh-pradeep-shroff-pan-atzps8741c-_106031.html",
+      "company": "Notice of attachment of Bank account dated December 02, 2026 issued under RC 9324 of 2026 drawn against Rushabh Pradeep Shroff (PAN: ATZPS8741C)",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "42521f0dab3f",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Appeal No. 7170 of 2026 filed by Ashok Kumar Jain",
+      "published": "02 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7170-of-2026-filed-by-ashok-kumar-jain_82621.html",
+      "company": "Appeal No. 7170 of 2026 filed by Ashok Kumar Jain",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
       "event_type": null,
       "supported": false,
       "event_id": null,
@@ -2128,6 +2224,24 @@
       "published_iso": null,
       "link": "https://www.sebi.gov.in/legal/circulars/dec-2026/technology-governance-framework-of-subsidiaries-of-market-infrastructure-institutions-miis-_99682.html",
       "company": "Technology Governance framework of Subsidiaries of Market Infrastructure Institutions (MIIs)",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "70ae000741e5",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Notice of Attachment dated November 30, 2026 issued under RC No. 9319 of 2026 drawn against Investowryght Research Analytics Private Limited in the matter of Investowryght Research Analytics Private Limited",
+      "published": "30 Nov, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notice-of-attachment-dated-november-30-2026-issued-under-rc-no-9319-of-2026-drawn-against-investowryght-research-analytics-private-limited-in-the-matter-of-investowryght-research-analytics-private-l-_106035.html",
+      "company": "Notice of Attachment dated November 30, 2026 issued under RC No. 9319 of 2026 drawn against Investowryght Research Analytics Private Limited in the matter of Investowryght Research Analytics Private Limited",
       "documents": [],
       "class": null,
       "label": null,
@@ -2408,94 +2522,23 @@
       "error": null
     },
     {
-      "id": "51bb91188d11",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Release Order dated November 27, 2026 issued under RC No. 9320 of 2026 drawn against Satyen Bhupendra Dalal (PAN: AACPD0426F) in the matter of Veerkrupa Jewellers Limited.",
-      "published": "27 Nov, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/release-order-dated-november-27-2026-issued-under-rc-no-9320-of-2026-drawn-against-satyen-bhupendra-dalal-pan-aacpd0426f-in-the-matter-of-veerkrupa-jewellers-limited-_105976.html",
-      "company": "Release Order dated November 27, 2026 issued under RC No. 9320 of 2026 drawn against Satyen Bhupendra Dalal (PAN: AACPD0426F) in the matter of Veerkrupa Jewellers Limited.",
+      "id": "51c1158b03fe",
+      "source": "sebi_drhp",
+      "source_name": "SEBI · Draft offer documents filed with SEBI",
+      "title": "Meganet Technologies Global Limited – DRHP",
+      "published": "Dec 02, 2026",
+      "published_iso": "2026-12-02",
+      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/meganet-technologies-global-limited-drhp_82612.html",
+      "company": "Meganet Technologies Global Limited",
       "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
+      "class": "ipo_coming",
+      "label": "IPO coming (draft filed)",
+      "classified_by": "source",
       "event_type": null,
       "supported": false,
       "event_id": null,
-      "error": null
-    },
-    {
-      "id": "04b693195378",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Order in respect of Raj Kumar Yadav in the matter of M/s Real Sunshine Corp Limited",
-      "published": "27 Nov, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/orders/nov-2026/order-in-respect-of-raj-kumar-yadav-in-the-matter-of-m-s-real-sunshine-corp-limited_105972.html",
-      "company": "Order in respect of Raj Kumar Yadav in the matter of M/s Real Sunshine Corp Limited",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "d5bbf1d88977",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "SEBI Order for Compliance – General Remittance Order dated 27.11.2026 in Recovery Certificate No. 2862 of 2020 issued against Rohini Popatlal Parikh in the matter of Kushal Tradelink Ltd.",
-      "published": "27 Nov, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/sebi-order-for-compliance-general-remittance-order-dated-27-11-2026-in-recovery-certificate-no-2862-of-2020-issued-against-rohini-popatlal-parikh-in-the-matter-of-kushal-tradelink-ltd-_105970.html",
-      "company": "SEBI Order for Compliance",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "042ded1911e9",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Completion Order dated November 27, 2026 against Satyen Bhupendra Dalal (PAN: AACPD0426F) in the matter of Veerkrupa Jewellers Limited under RC No. 9320 of 2026",
-      "published": "27 Nov, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/completion-order-dated-november-27-2026-against-satyen-bhupendra-dalal-pan-aacpd0426f-in-the-matter-of-veerkrupa-jewellers-limited-under-rc-no-9320-of-2026_105968.html",
-      "company": "Completion Order dated November 27, 2026 against Satyen Bhupendra Dalal (PAN: AACPD0426F) in the matter of Veerkrupa Jewellers Limited under RC No. 9320 of 2026",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "f7b55d5cf3f7",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Appeal No. 7167 of 2026 filed by Ravi",
-      "published": "27 Nov, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/orders/nov-2026/appeal-no-7167-of-2026-filed-by-ravi_103697.html",
-      "company": "Appeal No. 7167 of 2026 filed by Ravi",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
+      "error": null,
+      "event_documents": []
     },
     {
       "id": "51a6626a9602",
@@ -2551,8 +2594,7 @@
       "event_type": null,
       "supported": false,
       "event_id": null,
-      "error": null,
-      "event_documents": []
+      "error": null
     },
     {
       "id": "36c8e768a0c1",
@@ -2931,24 +2973,6 @@
       "supported": false,
       "event_id": null,
       "error": null
-    },
-    {
-      "id": "f5bb3091ea6e",
-      "source": "sebi_drhp",
-      "source_name": "SEBI · Draft offer documents filed with SEBI",
-      "title": "OSWAL CABLES LIMITED - Addendum to DRHP",
-      "published": "Oct 12, 2026",
-      "published_iso": "2026-10-12",
-      "link": "https://www.sebi.gov.in/filings/public-issues/oct-2026/oswal-cables-limited-addendum-to-drhp_105234.html",
-      "company": "OSWAL CABLES LIMITED",
-      "documents": [],
-      "class": "ipo_coming",
-      "label": "IPO coming (draft filed)",
-      "classified_by": "source",
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
     }
   ],
   "events": [
@@ -2990,7 +3014,7 @@
       "items": [
         "5fdc1e55040c"
       ],
-      "status": "created"
+      "status": "unchanged"
     },
     {
       "event_id": "swara_baby_products_limited_ipo_202611",
@@ -3071,6 +3095,46 @@
         "b4d7619d4275"
       ],
       "status": "unchanged"
+    },
+    {
+      "event_id": "mehta_hitech_industries_limited_ipo_202612",
+      "event_type": "ipo",
+      "company": "Mehta Hitech Industries Limited",
+      "documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796211671274.pdf",
+          "doc_type": "rhp",
+          "note": "Mehta Hitech Industries Limited- RHP",
+          "from_class": "ipo_rhp"
+        }
+      ],
+      "processable": true,
+      "missing": "",
+      "file": "events/auto/mehta_hitech_industries_limited_ipo_202612.json",
+      "items": [
+        "0054be33d11a"
+      ],
+      "status": "created"
+    },
+    {
+      "event_id": "gujarat_victory_forgings_limited_ipo_202612",
+      "event_type": "ipo",
+      "company": "Gujarat Victory Forgings Limited",
+      "documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796200663505.pdf",
+          "doc_type": "rhp",
+          "note": "Gujarat Victory Forgings Limited – RHP",
+          "from_class": "ipo_rhp"
+        }
+      ],
+      "processable": true,
+      "missing": "",
+      "file": "events/auto/gujarat_victory_forgings_limited_ipo_202612.json",
+      "items": [
+        "089e3d4d80e8"
+      ],
+      "status": "created"
     }
   ],
   "counts": {
@@ -3091,10 +3155,10 @@
       "outside the window": 49,
       "ipo_coming": 25
     },
-    "events": 6,
+    "events": 8,
     "events_by_status": {
-      "unchanged": 5,
-      "created": 1
+      "unchanged": 6,
+      "created": 2
     },
     "sources_failed": []
   }
