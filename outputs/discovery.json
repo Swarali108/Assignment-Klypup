@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-04T14:04:18+00:00",
+  "refreshed_at": "2026-12-04T22:08:26+00:00",
   "since_days": 7.0,
   "window_start": "2026-11-27",
   "sources": [
@@ -12,7 +12,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-04T14:04:18+00:00"
+      "checked_at": "2026-12-04T22:08:26+00:00"
     },
     {
       "id": "sebi_prospectus",
@@ -23,7 +23,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-04T14:04:18+00:00"
+      "checked_at": "2026-12-04T22:08:26+00:00"
     },
     {
       "id": "sebi_buyback_tender",
@@ -34,7 +34,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-04T14:04:18+00:00"
+      "checked_at": "2026-12-04T22:08:26+00:00"
     },
     {
       "id": "sebi_takeover_lof",
@@ -45,7 +45,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-04T14:04:18+00:00"
+      "checked_at": "2026-12-04T22:08:26+00:00"
     },
     {
       "id": "sebi_rss",
@@ -56,7 +56,7 @@
       "items": 30,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-04T14:04:18+00:00"
+      "checked_at": "2026-12-04T22:08:26+00:00"
     },
     {
       "id": "nse_rss",
@@ -66,7 +66,7 @@
       "reason": "Off by NSE's Terms of Use: \"User is prohibited to conduct any systematic or automated data collection activities (including scraping, data mining, data extraction and data harvesting) on or in relation to our Website\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-04T14:04:18+00:00"
+      "checked_at": "2026-12-04T22:08:26+00:00"
     },
     {
       "id": "bse_rss",
@@ -76,7 +76,7 @@
       "reason": "Off by BSE's disclaimer: \"Any reproduction, redistribution or transmission, for consideration or otherwise, of any such information contained in the Website is strictly prohibited\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-04T14:04:18+00:00"
+      "checked_at": "2026-12-04T22:08:26+00:00"
     },
     {
       "id": "sebi_drhp",
@@ -87,7 +87,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-04T14:04:18+00:00"
+      "checked_at": "2026-12-04T22:08:26+00:00"
     }
   ],
   "items": [
@@ -1558,6 +1558,25 @@
       "event_documents": []
     },
     {
+      "id": "f36c82885c6f",
+      "source": "sebi_takeover_lof",
+      "source_name": "SEBI · Takeovers: letters of offer",
+      "title": "G D Trading and Agencies Limited",
+      "published": "Dec 02, 2026",
+      "published_iso": "2026-12-02",
+      "link": "https://www.sebi.gov.in/filings/takeovers/dec-2026/g-d-trading-and-agencies-limited_89216.html",
+      "company": "G D Trading and Agencies Limited",
+      "documents": [],
+      "class": "other",
+      "label": "takeover open offer",
+      "classified_by": "source",
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null,
+      "event_documents": []
+    },
+    {
       "id": "aa1617042ee4",
       "source": "sebi_takeover_lof",
       "source_name": "SEBI · Takeovers: letters of offer",
@@ -1970,114 +1989,6 @@
       "class": "other",
       "label": "takeover open offer",
       "classified_by": "source",
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "275a92f6e1e6",
-      "source": "sebi_takeover_lof",
-      "source_name": "SEBI · Takeovers: letters of offer",
-      "title": "Hiliks Technologies Limited",
-      "published": "Oct 05, 2026",
-      "published_iso": "2026-10-05",
-      "link": "https://www.sebi.gov.in/filings/takeovers/oct-2026/hiliks-technologies-limited_105043.html",
-      "company": "Hiliks Technologies Limited",
-      "documents": [],
-      "class": "other",
-      "label": "takeover open offer",
-      "classified_by": "source",
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "9efcaf5c7db3",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Appeal No. 7174 of 2026 filed by Jyoti  Purbey",
-      "published": "04 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7174-of-2026-filed-by-jyoti-purbey_106072.html",
-      "company": "Appeal No. 7174 of 2026 filed by Jyoti  Purbey",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "1afcc43b7225",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Appeal No. 7175 of 2026 filed by Narendran  K",
-      "published": "04 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7175-of-2026-filed-by-narendran-k_106070.html",
-      "company": "Appeal No. 7175 of 2026 filed by Narendran  K",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "45a01ed3a6b1",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Appeal No. 7173 of 2026 filed by Amit  Jain",
-      "published": "04 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7173-of-2026-filed-by-amit-jain_106068.html",
-      "company": "Appeal No. 7173 of 2026 filed by Amit  Jain",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "e108b4c7fcdc",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Appeal No. 7172 of 2026 filed by Chander  Mohan Mehra",
-      "published": "04 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7172-of-2026-filed-by-chander-mohan-mehra_106066.html",
-      "company": "Appeal No. 7172 of 2026 filed by Chander  Mohan Mehra",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "552ccc9f3a04",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Appeal No. 7171 of 2026 filed by Varun  Chikhale",
-      "published": "04 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7171-of-2026-filed-by-varun-chikhale_106064.html",
-      "company": "Appeal No. 7171 of 2026 filed by Varun  Chikhale",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
       "event_type": null,
       "supported": false,
       "event_id": null,
@@ -2524,6 +2435,96 @@
       "published_iso": null,
       "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/completion-of-recovery-certificate-no-7704-of-2024-issued-to-raja-p-in-the-matter-of-arvind-remedies-ltd-_106025.html",
       "company": "Completion of Recovery Certificate No. 7704 of 2024 issued to Raja P in the matter of Arvind Remedies Ltd.",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "ada2b9d84db3",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Completion of Recovery Certificate No. 7699 of 2024 issued to M Sasikala in the matter of Arvind Remedies Ltd.",
+      "published": "01 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/completion-of-recovery-certificate-no-7699-of-2024-issued-to-m-sasikala-in-the-matter-of-arvind-remedies-ltd-_106023.html",
+      "company": "Completion of Recovery Certificate No. 7699 of 2024 issued to M Sasikala in the matter of Arvind Remedies Ltd.",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "f4234ef6a593",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Settlement Order in the matter of Augusta Investments I Pte.Ltd., Marina IV LP and Marina V Holdings LP",
+      "published": "01 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-augusta-investments-i-pte-ltd-marina-iv-lp-and-marina-v-holdings-lp_106021.html",
+      "company": "Settlement Order in the matter of Augusta Investments I Pte.Ltd., Marina IV LP and Marina V Holdings LP",
+      "documents": [],
+      "class": "other",
+      "label": "regulator's circular or order",
+      "classified_by": "rule",
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "642aaae7e65e",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Shri Santosh Kumar Shukla takes charge as Executive Director, SEBI",
+      "published": "01 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/shri-santosh-kumar-shukla-takes-charge-as-executive-director-sebi_106020.html",
+      "company": "Shri Santosh Kumar Shukla takes charge as Executive Director, SEBI",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "7ea71670caca",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Settlement Order in the matter of Varun Beverages Limited",
+      "published": "01 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-varun-beverages-limited_106017.html",
+      "company": "Settlement Order in the matter of Varun Beverages Limited",
+      "documents": [],
+      "class": "other",
+      "label": "regulator's circular or order",
+      "classified_by": "rule",
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "3689e8a73f88",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "SEBI Order for Compliance - General Remittance Order dated 01.12.2026 in Recovery Certificate No. 1521 of 2018 issued against Dipak Kumar Shah in the matter of Eltrol Ltd.",
+      "published": "01 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-general-remittance-order-dated-01-12-2026-in-recovery-certificate-no-1521-of-2018-issued-against-dipak-kumar-shah-in-the-matter-of-eltrol-ltd-_106009.html",
+      "company": "SEBI Order for Compliance",
       "documents": [],
       "class": null,
       "label": null,
@@ -3128,7 +3129,7 @@
       "items": [
         "9798b9a28655"
       ],
-      "status": "updated"
+      "status": "unchanged"
     },
     {
       "event_id": "mehta_hitech_industries_limited_ipo_202612",
@@ -3182,17 +3183,16 @@
       "sebi_drhp": 25
     },
     "per_class": {
-      "other": 29,
+      "other": 31,
       "ipo_rhp": 21,
       "price_band_ad": 1,
       "ipo_prospectus": 25,
-      "outside the window": 54,
+      "outside the window": 52,
       "ipo_coming": 25
     },
     "events": 9,
     "events_by_status": {
-      "unchanged": 8,
-      "updated": 1
+      "unchanged": 9
     },
     "sources_failed": []
   }
