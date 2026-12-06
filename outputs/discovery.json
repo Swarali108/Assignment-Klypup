@@ -1,7 +1,7 @@
 {
-  "refreshed_at": "2026-12-05T19:28:09+00:00",
+  "refreshed_at": "2026-12-06T10:45:20+00:00",
   "since_days": 7.0,
-  "window_start": "2026-11-28",
+  "window_start": "2026-11-29",
   "sources": [
     {
       "id": "sebi_rhp",
@@ -12,7 +12,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-05T19:28:09+00:00"
+      "checked_at": "2026-12-06T10:45:20+00:00"
     },
     {
       "id": "sebi_prospectus",
@@ -23,7 +23,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-05T19:28:09+00:00"
+      "checked_at": "2026-12-06T10:45:20+00:00"
     },
     {
       "id": "sebi_buyback_tender",
@@ -34,7 +34,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-05T19:28:09+00:00"
+      "checked_at": "2026-12-06T10:45:20+00:00"
     },
     {
       "id": "sebi_takeover_lof",
@@ -45,7 +45,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-05T19:28:09+00:00"
+      "checked_at": "2026-12-06T10:45:20+00:00"
     },
     {
       "id": "sebi_rss",
@@ -56,7 +56,7 @@
       "items": 30,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-05T19:28:09+00:00"
+      "checked_at": "2026-12-06T10:45:20+00:00"
     },
     {
       "id": "nse_rss",
@@ -66,7 +66,7 @@
       "reason": "Off by NSE's Terms of Use: \"User is prohibited to conduct any systematic or automated data collection activities (including scraping, data mining, data extraction and data harvesting) on or in relation to our Website\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-05T19:28:09+00:00"
+      "checked_at": "2026-12-06T10:45:20+00:00"
     },
     {
       "id": "bse_rss",
@@ -76,7 +76,7 @@
       "reason": "Off by BSE's disclaimer: \"Any reproduction, redistribution or transmission, for consideration or otherwise, of any such information contained in the Website is strictly prohibited\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-05T19:28:09+00:00"
+      "checked_at": "2026-12-06T10:45:20+00:00"
     },
     {
       "id": "sebi_drhp",
@@ -87,7 +87,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-05T19:28:09+00:00"
+      "checked_at": "2026-12-06T10:45:20+00:00"
     }
   ],
   "items": [
@@ -264,25 +264,14 @@
       "published_iso": "2026-11-28",
       "link": "https://www.sebi.gov.in/filings/public-issues/nov-2026/encube-ethicals-limited-rhp_103861.html",
       "company": "Encube Ethicals Limited",
-      "documents": [
-        "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1796012913005.pdf",
-        "https://www.sebi.gov.in/sebi_data/commondocs/nov-2026/Encube%20Ethicals%20Limited-Abridged%20Prospec_p.pdf"
-      ],
+      "documents": [],
       "class": "ipo_rhp",
       "label": "IPO red herring prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
-      "event_id": "encube_ethicals_limited_ipo_202611",
-      "error": null,
-      "event_documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1796012913005.pdf",
-          "doc_type": "rhp",
-          "note": "Encube Ethicals Limited - RHP",
-          "from_class": "ipo_rhp"
-        }
-      ]
+      "event_id": null,
+      "error": null
     },
     {
       "id": "5fdc1e55040c",
@@ -293,24 +282,14 @@
       "published_iso": "2026-11-28",
       "link": "https://www.sebi.gov.in/filings/public-issues/nov-2026/integris-medtech-limited-rhp_98912.html",
       "company": "Integris Medtech Limited",
-      "documents": [
-        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796106339237.PDF"
-      ],
+      "documents": [],
       "class": "ipo_rhp",
       "label": "IPO red herring prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
-      "event_id": "integris_medtech_limited_ipo_202611",
-      "error": null,
-      "event_documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796106339237.PDF",
-          "doc_type": "rhp",
-          "note": "Integris Medtech Limited - RHP",
-          "from_class": "ipo_rhp"
-        }
-      ]
+      "event_id": null,
+      "error": null
     },
     {
       "id": "731434bb803a",
@@ -2990,46 +2969,6 @@
   ],
   "events": [
     {
-      "event_id": "encube_ethicals_limited_ipo_202611",
-      "event_type": "ipo",
-      "company": "Encube Ethicals Limited",
-      "documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1796012913005.pdf",
-          "doc_type": "rhp",
-          "note": "Encube Ethicals Limited - RHP",
-          "from_class": "ipo_rhp"
-        }
-      ],
-      "processable": true,
-      "missing": "",
-      "file": "events/auto/encube_ethicals_limited_ipo_202611.json",
-      "items": [
-        "f50f0c4152b6"
-      ],
-      "status": "unchanged"
-    },
-    {
-      "event_id": "integris_medtech_limited_ipo_202611",
-      "event_type": "ipo",
-      "company": "Integris Medtech Limited",
-      "documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796106339237.PDF",
-          "doc_type": "rhp",
-          "note": "Integris Medtech Limited - RHP",
-          "from_class": "ipo_rhp"
-        }
-      ],
-      "processable": true,
-      "missing": "",
-      "file": "events/auto/integris_medtech_limited_ipo_202611.json",
-      "items": [
-        "5fdc1e55040c"
-      ],
-      "status": "unchanged"
-    },
-    {
       "event_id": "swara_baby_products_limited_ipo_202611",
       "event_type": "ipo",
       "company": "Swara Baby Products Limited",
@@ -3188,9 +3127,9 @@
       "outside the window": 52,
       "ipo_coming": 25
     },
-    "events": 9,
+    "events": 7,
     "events_by_status": {
-      "unchanged": 9
+      "unchanged": 7
     },
     "sources_failed": []
   }
