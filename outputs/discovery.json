@@ -1,7 +1,7 @@
 {
-  "refreshed_at": "2026-12-06T19:28:32+00:00",
+  "refreshed_at": "2026-12-07T11:58:12+00:00",
   "since_days": 7.0,
-  "window_start": "2026-11-29",
+  "window_start": "2026-11-30",
   "sources": [
     {
       "id": "sebi_rhp",
@@ -12,7 +12,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-06T19:28:32+00:00"
+      "checked_at": "2026-12-07T11:58:12+00:00"
     },
     {
       "id": "sebi_prospectus",
@@ -23,7 +23,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-06T19:28:32+00:00"
+      "checked_at": "2026-12-07T11:58:12+00:00"
     },
     {
       "id": "sebi_buyback_tender",
@@ -34,7 +34,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-06T19:28:32+00:00"
+      "checked_at": "2026-12-07T11:58:12+00:00"
     },
     {
       "id": "sebi_takeover_lof",
@@ -45,7 +45,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-06T19:28:32+00:00"
+      "checked_at": "2026-12-07T11:58:12+00:00"
     },
     {
       "id": "sebi_rss",
@@ -56,7 +56,7 @@
       "items": 30,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-06T19:28:32+00:00"
+      "checked_at": "2026-12-07T11:58:12+00:00"
     },
     {
       "id": "nse_rss",
@@ -66,7 +66,7 @@
       "reason": "Off by NSE's Terms of Use: \"User is prohibited to conduct any systematic or automated data collection activities (including scraping, data mining, data extraction and data harvesting) on or in relation to our Website\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-06T19:28:32+00:00"
+      "checked_at": "2026-12-07T11:58:12+00:00"
     },
     {
       "id": "bse_rss",
@@ -76,7 +76,7 @@
       "reason": "Off by BSE's disclaimer: \"Any reproduction, redistribution or transmission, for consideration or otherwise, of any such information contained in the Website is strictly prohibited\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-06T19:28:32+00:00"
+      "checked_at": "2026-12-07T11:58:12+00:00"
     },
     {
       "id": "sebi_drhp",
@@ -87,10 +87,68 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-06T19:28:32+00:00"
+      "checked_at": "2026-12-07T11:58:12+00:00"
     }
   ],
   "items": [
+    {
+      "id": "7fcfb7b20f26",
+      "source": "sebi_rhp",
+      "source_name": "SEBI · Red herring documents filed with ROC",
+      "title": "Atomberg Technologies Limited – RHP",
+      "published": "Dec 07, 2026",
+      "published_iso": "2026-12-07",
+      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/atomberg-technologies-limited-rhp_91873.html",
+      "company": "Atomberg Technologies Limited",
+      "documents": [
+        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796617177892.pdf",
+        "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Atomberg%20Technologies%20Limited-p_p.pdf"
+      ],
+      "class": "ipo_rhp",
+      "label": "IPO red herring prospectus",
+      "classified_by": "rule",
+      "event_type": "ipo",
+      "supported": true,
+      "event_id": "atomberg_technologies_limited_ipo_202612",
+      "error": null,
+      "event_documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796617177892.pdf",
+          "doc_type": "rhp",
+          "note": "Atomberg Technologies Limited – RHP",
+          "from_class": "ipo_rhp"
+        }
+      ]
+    },
+    {
+      "id": "3483f602d86c",
+      "source": "sebi_rhp",
+      "source_name": "SEBI · Red herring documents filed with ROC",
+      "title": "Oravel Stays Limited - RHP",
+      "published": "Dec 06, 2026",
+      "published_iso": "2026-12-06",
+      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/oravel-stays-limited-rhp_106105.html",
+      "company": "Oravel Stays Limited",
+      "documents": [
+        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796628228140.PDF",
+        "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Oravel%20Stays%20Limited%20-%20Abridged%20Prospectus_p.pdf"
+      ],
+      "class": "ipo_rhp",
+      "label": "IPO red herring prospectus",
+      "classified_by": "rule",
+      "event_type": "ipo",
+      "supported": true,
+      "event_id": "oravel_stays_limited_ipo_202612",
+      "error": null,
+      "event_documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796628228140.PDF",
+          "doc_type": "rhp",
+          "note": "Oravel Stays Limited - RHP",
+          "from_class": "ipo_rhp"
+        }
+      ]
+    },
     {
       "id": "208208deb8b7",
       "source": "sebi_rhp",
@@ -235,25 +293,14 @@
       "published_iso": "2026-11-29",
       "link": "https://www.sebi.gov.in/filings/public-issues/nov-2026/swara-baby-products-limited-rhp_103317.html",
       "company": "Swara Baby Products Limited",
-      "documents": [
-        "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1796010336388.pdf",
-        "https://www.sebi.gov.in/sebi_data/commondocs/nov-2026/Swara%20Baby%20Products%20Limited-p_p.pdf"
-      ],
+      "documents": [],
       "class": "ipo_rhp",
       "label": "IPO red herring prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
-      "event_id": "swara_baby_products_limited_ipo_202611",
-      "error": null,
-      "event_documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1796010336388.pdf",
-          "doc_type": "rhp",
-          "note": "Swara Baby Products Limited - RHP",
-          "from_class": "ipo_rhp"
-        }
-      ]
+      "event_id": null,
+      "error": null
     },
     {
       "id": "f50f0c4152b6",
@@ -562,40 +609,60 @@
       "error": null
     },
     {
-      "id": "95bc20313566",
-      "source": "sebi_rhp",
-      "source_name": "SEBI · Red herring documents filed with ROC",
-      "title": "Sahajanand Medical technologies Limited – RHP",
-      "published": "Oct 10, 2026",
-      "published_iso": "2026-10-10",
-      "link": "https://www.sebi.gov.in/filings/public-issues/oct-2026/sahajanand-medical-technologies-limited-rhp_105149.html",
-      "company": "Sahajanand Medical technologies Limited",
-      "documents": [],
-      "class": "ipo_rhp",
-      "label": "IPO red herring prospectus",
+      "id": "38635f5deb2f",
+      "source": "sebi_prospectus",
+      "source_name": "SEBI · Final offer documents filed with ROC",
+      "title": "SWARA BABY PRODUCTS LIMITED - Prospectus",
+      "published": "Dec 07, 2026",
+      "published_iso": "2026-12-07",
+      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/swara-baby-products-limited-prospectus_91083.html",
+      "company": "SWARA BABY PRODUCTS LIMITED",
+      "documents": [
+        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796616919432.pdf"
+      ],
+      "class": "ipo_prospectus",
+      "label": "IPO prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
-      "event_id": null,
-      "error": null
+      "event_id": "swara_baby_products_limited_ipo_202612",
+      "error": null,
+      "event_documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796616919432.pdf",
+          "doc_type": "prospectus",
+          "note": "SWARA BABY PRODUCTS LIMITED - Prospectus",
+          "from_class": "ipo_prospectus"
+        }
+      ]
     },
     {
-      "id": "ab019acc9dd2",
-      "source": "sebi_rhp",
-      "source_name": "SEBI · Red herring documents filed with ROC",
-      "title": "Fusion CX Limited – RHP",
-      "published": "Oct 09, 2026",
-      "published_iso": "2026-10-09",
-      "link": "https://www.sebi.gov.in/filings/public-issues/oct-2026/fusion-cx-limited-rhp_105257.html",
-      "company": "Fusion CX Limited",
-      "documents": [],
-      "class": "ipo_rhp",
-      "label": "IPO red herring prospectus",
+      "id": "97d024b16d07",
+      "source": "sebi_prospectus",
+      "source_name": "SEBI · Final offer documents filed with ROC",
+      "title": "Monomark Engineering (India) Limited - Prospectus",
+      "published": "Dec 05, 2026",
+      "published_iso": "2026-12-05",
+      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/monomark-engineering-india-limited-prospectus_80149.html",
+      "company": "Monomark Engineering (India) Limited",
+      "documents": [
+        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796640060247.pdf"
+      ],
+      "class": "ipo_prospectus",
+      "label": "IPO prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
-      "event_id": null,
-      "error": null
+      "event_id": "monomark_engineering_india_limited_ipo_202612",
+      "error": null,
+      "event_documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796640060247.pdf",
+          "doc_type": "prospectus",
+          "note": "Monomark Engineering (India) Limited - Prospectus",
+          "from_class": "ipo_prospectus"
+        }
+      ]
     },
     {
       "id": "b4d7619d4275",
@@ -1032,40 +1099,32 @@
       "error": null
     },
     {
-      "id": "3956f591660c",
-      "source": "sebi_prospectus",
-      "source_name": "SEBI · Final offer documents filed with ROC",
-      "title": "Swastika Infra Limited - Prospectus",
-      "published": "Sep 26, 2026",
-      "published_iso": "2026-09-26",
-      "link": "https://www.sebi.gov.in/filings/public-issues/sep-2026/swastika-infra-limited-prospectus_104762.html",
-      "company": "Swastika Infra Limited",
-      "documents": [],
-      "class": "ipo_prospectus",
-      "label": "IPO prospectus",
-      "classified_by": "rule",
-      "event_type": "ipo",
+      "id": "da0438f04508",
+      "source": "sebi_buyback_tender",
+      "source_name": "SEBI · Buybacks: tender offers",
+      "title": "Panama Petrochem Limited",
+      "published": "Dec 07, 2026",
+      "published_iso": "2026-12-07",
+      "link": "https://www.sebi.gov.in/filings/buybacks/dec-2026/panama-petrochem-limited_95070.html",
+      "company": "Panama Petrochem Limited",
+      "documents": [
+        "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Panama%20Petrochem%20Limited-pa_p.pdf"
+      ],
+      "class": "buyback_public_announcement",
+      "label": "Buyback public announcement",
+      "classified_by": "documents",
+      "event_type": "buyback",
       "supported": true,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "2e5374a2d881",
-      "source": "sebi_prospectus",
-      "source_name": "SEBI · Final offer documents filed with ROC",
-      "title": "Varmora Granito Limited - Prospectus",
-      "published": "Sep 25, 2026",
-      "published_iso": "2026-09-25",
-      "link": "https://www.sebi.gov.in/filings/public-issues/sep-2026/varmora-granito-limited-prospectus_105055.html",
-      "company": "Varmora Granito Limited",
-      "documents": [],
-      "class": "ipo_prospectus",
-      "label": "IPO prospectus",
-      "classified_by": "rule",
-      "event_type": "ipo",
-      "supported": true,
-      "event_id": null,
-      "error": null
+      "event_id": "panama_petrochem_limited_buyback_202612",
+      "error": null,
+      "event_documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Panama%20Petrochem%20Limited-pa_p.pdf",
+          "doc_type": "public_announcement",
+          "note": "Panama Petrochem Limited",
+          "from_class": "buyback_public_announcement"
+        }
+      ]
     },
     {
       "id": "2cd9489d95cb",
@@ -1490,24 +1549,6 @@
       "published_iso": "2026-05-21",
       "link": "https://www.sebi.gov.in/filings/buybacks/may-2026/dhanuka-agritech-limited_101541.html",
       "company": "Dhanuka Agritech Limited",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": "pending documents",
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "4ffcb450f3fa",
-      "source": "sebi_buyback_tender",
-      "source_name": "SEBI · Buybacks: tender offers",
-      "title": "Zydus Lifesciences Limited",
-      "published": "May 20, 2026",
-      "published_iso": "2026-05-20",
-      "link": "https://www.sebi.gov.in/filings/buybacks/may-2026/zydus-lifesciences-limited_101673.html",
-      "company": "Zydus Lifesciences Limited",
       "documents": [],
       "class": null,
       "label": null,
@@ -1974,6 +2015,96 @@
       "error": null
     },
     {
+      "id": "c66dc8b47fa7",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Appeal No. 7172 of 2026 filed by Chander  Mohan  Mehra",
+      "published": "04 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207172%20of%202026_p.pdf",
+      "company": "Appeal No. 7172 of 2026 filed by Chander  Mohan  Mehra",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "3e8b9dcc15e7",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Appeal No. 7173 of 2026 filed by  Amit Jain",
+      "published": "04 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207173%20of%202026_p.pdf",
+      "company": "Appeal No. 7173 of 2026 filed by  Amit Jain",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "a4ab3a6ca20f",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Appeal No. 7175 of 2026 filed by  Narendran K",
+      "published": "04 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207175%20of%202026_p.pdf",
+      "company": "Appeal No. 7175 of 2026 filed by  Narendran K",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "5514954d3c7b",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Appeal  No. 7171 of 2026 filed by Varun Chikhale",
+      "published": "04 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207171%20of%202026_p.pdf",
+      "company": "Appeal  No. 7171 of 2026 filed by Varun Chikhale",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "226cacb7b083",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Appeal No. 7174 of 2026 filed by Jyoti  Purbey",
+      "published": "04 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/order%20Appeal%20No.%207174%20of%202026_p.pdf",
+      "company": "Appeal No. 7174 of 2026 filed by Jyoti  Purbey",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
       "id": "7b7588eef6b2",
       "source": "sebi_rss",
       "source_name": "SEBI · RSS",
@@ -2414,96 +2545,6 @@
       "published_iso": null,
       "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/completion-of-recovery-certificate-no-7704-of-2024-issued-to-raja-p-in-the-matter-of-arvind-remedies-ltd-_106025.html",
       "company": "Completion of Recovery Certificate No. 7704 of 2024 issued to Raja P in the matter of Arvind Remedies Ltd.",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "ada2b9d84db3",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Completion of Recovery Certificate No. 7699 of 2024 issued to M Sasikala in the matter of Arvind Remedies Ltd.",
-      "published": "01 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/completion-of-recovery-certificate-no-7699-of-2024-issued-to-m-sasikala-in-the-matter-of-arvind-remedies-ltd-_106023.html",
-      "company": "Completion of Recovery Certificate No. 7699 of 2024 issued to M Sasikala in the matter of Arvind Remedies Ltd.",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "f4234ef6a593",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Settlement Order in the matter of Augusta Investments I Pte.Ltd., Marina IV LP and Marina V Holdings LP",
-      "published": "01 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-augusta-investments-i-pte-ltd-marina-iv-lp-and-marina-v-holdings-lp_106021.html",
-      "company": "Settlement Order in the matter of Augusta Investments I Pte.Ltd., Marina IV LP and Marina V Holdings LP",
-      "documents": [],
-      "class": "other",
-      "label": "regulator's circular or order",
-      "classified_by": "rule",
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "642aaae7e65e",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Shri Santosh Kumar Shukla takes charge as Executive Director, SEBI",
-      "published": "01 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/shri-santosh-kumar-shukla-takes-charge-as-executive-director-sebi_106020.html",
-      "company": "Shri Santosh Kumar Shukla takes charge as Executive Director, SEBI",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "7ea71670caca",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Settlement Order in the matter of Varun Beverages Limited",
-      "published": "01 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-varun-beverages-limited_106017.html",
-      "company": "Settlement Order in the matter of Varun Beverages Limited",
-      "documents": [],
-      "class": "other",
-      "label": "regulator's circular or order",
-      "classified_by": "rule",
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "3689e8a73f88",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "SEBI Order for Compliance - General Remittance Order dated 01.12.2026 in Recovery Certificate No. 1521 of 2018 issued against Dipak Kumar Shah in the matter of Eltrol Ltd.",
-      "published": "01 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-general-remittance-order-dated-01-12-2026-in-recovery-certificate-no-1521-of-2018-issued-against-dipak-kumar-shah-in-the-matter-of-eltrol-ltd-_106009.html",
-      "company": "SEBI Order for Compliance",
       "documents": [],
       "class": null,
       "label": null,
@@ -2969,26 +3010,6 @@
   ],
   "events": [
     {
-      "event_id": "swara_baby_products_limited_ipo_202611",
-      "event_type": "ipo",
-      "company": "Swara Baby Products Limited",
-      "documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1796010336388.pdf",
-          "doc_type": "rhp",
-          "note": "Swara Baby Products Limited - RHP",
-          "from_class": "ipo_rhp"
-        }
-      ],
-      "processable": true,
-      "missing": "",
-      "file": "events/auto/swara_baby_products_limited_ipo_202611.json",
-      "items": [
-        "20b1a420bcc0"
-      ],
-      "status": "unchanged"
-    },
-    {
       "event_id": "tmc_transformers_india_limited_ipo_202611",
       "event_type": "ipo",
       "company": "TMC TRANSFORMERS (INDIA) LIMITED",
@@ -3107,6 +3128,106 @@
         "089e3d4d80e8"
       ],
       "status": "unchanged"
+    },
+    {
+      "event_id": "monomark_engineering_india_limited_ipo_202612",
+      "event_type": "ipo",
+      "company": "Monomark Engineering (India) Limited",
+      "documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796640060247.pdf",
+          "doc_type": "prospectus",
+          "note": "Monomark Engineering (India) Limited - Prospectus",
+          "from_class": "ipo_prospectus"
+        }
+      ],
+      "processable": true,
+      "missing": "",
+      "file": "events/auto/monomark_engineering_india_limited_ipo_202612.json",
+      "items": [
+        "97d024b16d07"
+      ],
+      "status": "created"
+    },
+    {
+      "event_id": "oravel_stays_limited_ipo_202612",
+      "event_type": "ipo",
+      "company": "Oravel Stays Limited",
+      "documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796628228140.PDF",
+          "doc_type": "rhp",
+          "note": "Oravel Stays Limited - RHP",
+          "from_class": "ipo_rhp"
+        }
+      ],
+      "processable": true,
+      "missing": "",
+      "file": "events/auto/oravel_stays_limited_ipo_202612.json",
+      "items": [
+        "3483f602d86c"
+      ],
+      "status": "created"
+    },
+    {
+      "event_id": "atomberg_technologies_limited_ipo_202612",
+      "event_type": "ipo",
+      "company": "Atomberg Technologies Limited",
+      "documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796617177892.pdf",
+          "doc_type": "rhp",
+          "note": "Atomberg Technologies Limited – RHP",
+          "from_class": "ipo_rhp"
+        }
+      ],
+      "processable": true,
+      "missing": "",
+      "file": "events/auto/atomberg_technologies_limited_ipo_202612.json",
+      "items": [
+        "7fcfb7b20f26"
+      ],
+      "status": "created"
+    },
+    {
+      "event_id": "swara_baby_products_limited_ipo_202612",
+      "event_type": "ipo",
+      "company": "SWARA BABY PRODUCTS LIMITED",
+      "documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796616919432.pdf",
+          "doc_type": "prospectus",
+          "note": "SWARA BABY PRODUCTS LIMITED - Prospectus",
+          "from_class": "ipo_prospectus"
+        }
+      ],
+      "processable": true,
+      "missing": "",
+      "file": "events/auto/swara_baby_products_limited_ipo_202612.json",
+      "items": [
+        "38635f5deb2f"
+      ],
+      "status": "created"
+    },
+    {
+      "event_id": "panama_petrochem_limited_buyback_202612",
+      "event_type": "buyback",
+      "company": "Panama Petrochem Limited",
+      "documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Panama%20Petrochem%20Limited-pa_p.pdf",
+          "doc_type": "public_announcement",
+          "note": "Panama Petrochem Limited",
+          "from_class": "buyback_public_announcement"
+        }
+      ],
+      "processable": true,
+      "missing": "from the public announcement until the letter of offer arrives, if it prints buyback_terms, promoter_intention",
+      "file": "events/auto/panama_petrochem_limited_buyback_202612.json",
+      "items": [
+        "da0438f04508"
+      ],
+      "status": "created"
     }
   ],
   "counts": {
@@ -3120,16 +3241,18 @@
       "sebi_drhp": 25
     },
     "per_class": {
-      "other": 31,
       "ipo_rhp": 21,
+      "other": 29,
       "price_band_ad": 1,
       "ipo_prospectus": 25,
-      "outside the window": 52,
+      "buyback_public_announcement": 1,
+      "outside the window": 53,
       "ipo_coming": 25
     },
-    "events": 7,
+    "events": 11,
     "events_by_status": {
-      "unchanged": 7
+      "unchanged": 6,
+      "created": 5
     },
     "sources_failed": []
   }
