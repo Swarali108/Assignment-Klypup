@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-08T03:43:41+00:00",
+  "refreshed_at": "2026-12-08T17:02:51+00:00",
   "since_days": 7.0,
   "window_start": "2026-12-01",
   "sources": [
@@ -12,7 +12,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-08T03:43:41+00:00"
+      "checked_at": "2026-12-08T17:02:51+00:00"
     },
     {
       "id": "sebi_prospectus",
@@ -23,7 +23,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-08T03:43:41+00:00"
+      "checked_at": "2026-12-08T17:02:51+00:00"
     },
     {
       "id": "sebi_buyback_tender",
@@ -34,7 +34,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-08T03:43:41+00:00"
+      "checked_at": "2026-12-08T17:02:51+00:00"
     },
     {
       "id": "sebi_takeover_lof",
@@ -45,7 +45,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-08T03:43:41+00:00"
+      "checked_at": "2026-12-08T17:02:51+00:00"
     },
     {
       "id": "sebi_rss",
@@ -56,7 +56,7 @@
       "items": 30,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-08T03:43:41+00:00"
+      "checked_at": "2026-12-08T17:02:51+00:00"
     },
     {
       "id": "nse_rss",
@@ -66,7 +66,7 @@
       "reason": "Off by NSE's Terms of Use: \"User is prohibited to conduct any systematic or automated data collection activities (including scraping, data mining, data extraction and data harvesting) on or in relation to our Website\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-08T03:43:41+00:00"
+      "checked_at": "2026-12-08T17:02:51+00:00"
     },
     {
       "id": "bse_rss",
@@ -76,7 +76,7 @@
       "reason": "Off by BSE's disclaimer: \"Any reproduction, redistribution or transmission, for consideration or otherwise, of any such information contained in the Website is strictly prohibited\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-08T03:43:41+00:00"
+      "checked_at": "2026-12-08T17:02:51+00:00"
     },
     {
       "id": "sebi_drhp",
@@ -87,10 +87,39 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-08T03:43:41+00:00"
+      "checked_at": "2026-12-08T17:02:51+00:00"
     }
   ],
   "items": [
+    {
+      "id": "2b712fdf553b",
+      "source": "sebi_rhp",
+      "source_name": "SEBI · Red herring documents filed with ROC",
+      "title": "Social Worth Technologies Limited - RHP",
+      "published": "Dec 08, 2026",
+      "published_iso": "2026-12-08",
+      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/social-worth-technologies-limited-rhp_106126.html",
+      "company": "Social Worth Technologies Limited",
+      "documents": [
+        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796704805689.pdf",
+        "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/SOCIAL%20WORTH%20TECHNOLOGIES%20LIMITED-p_p.pdf"
+      ],
+      "class": "ipo_rhp",
+      "label": "IPO red herring prospectus",
+      "classified_by": "rule",
+      "event_type": "ipo",
+      "supported": true,
+      "event_id": "social_worth_technologies_limited_ipo_202612",
+      "error": null,
+      "event_documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796704805689.pdf",
+          "doc_type": "rhp",
+          "note": "Social Worth Technologies Limited - RHP",
+          "from_class": "ipo_rhp"
+        }
+      ]
+    },
     {
       "id": "7fcfb7b20f26",
       "source": "sebi_rhp",
@@ -569,22 +598,32 @@
       "error": null
     },
     {
-      "id": "20caee57378f",
-      "source": "sebi_rhp",
-      "source_name": "SEBI · Red herring documents filed with ROC",
-      "title": "Tonbo Imaging India Limited- RHP",
-      "published": "Oct 12, 2026",
-      "published_iso": "2026-10-12",
-      "link": "https://www.sebi.gov.in/filings/public-issues/oct-2026/tonbo-imaging-india-limited-rhp_105141.html",
-      "company": "Tonbo Imaging India Limited",
-      "documents": [],
-      "class": "ipo_rhp",
-      "label": "IPO red herring prospectus",
+      "id": "12628f4e58fd",
+      "source": "sebi_prospectus",
+      "source_name": "SEBI · Final offer documents filed with ROC",
+      "title": "Encube Ethicals Limited– Prospectus",
+      "published": "Dec 07, 2026",
+      "published_iso": "2026-12-07",
+      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/encube-ethicals-limited-prospectus_106128.html",
+      "company": "Encube Ethicals Limited",
+      "documents": [
+        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796710017720.pdf"
+      ],
+      "class": "ipo_prospectus",
+      "label": "IPO prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
-      "event_id": null,
-      "error": null
+      "event_id": "encube_ethicals_limited_ipo_202612",
+      "error": null,
+      "event_documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796710017720.pdf",
+          "doc_type": "prospectus",
+          "note": "Encube Ethicals Limited– Prospectus",
+          "from_class": "ipo_prospectus"
+        }
+      ]
     },
     {
       "id": "38635f5deb2f",
@@ -638,6 +677,34 @@
           "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796640060247.pdf",
           "doc_type": "prospectus",
           "note": "Monomark Engineering (India) Limited - Prospectus",
+          "from_class": "ipo_prospectus"
+        }
+      ]
+    },
+    {
+      "id": "3a05c56b7b92",
+      "source": "sebi_prospectus",
+      "source_name": "SEBI · Final offer documents filed with ROC",
+      "title": "Matangi Rubber Limited - Prospectus",
+      "published": "Dec 04, 2026",
+      "published_iso": "2026-12-04",
+      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/matangi-rubber-limited-prospectus_105976.html",
+      "company": "Matangi Rubber Limited",
+      "documents": [
+        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796714004462.pdf"
+      ],
+      "class": "ipo_prospectus",
+      "label": "IPO prospectus",
+      "classified_by": "rule",
+      "event_type": "ipo",
+      "supported": true,
+      "event_id": "matangi_rubber_limited_ipo_202612",
+      "error": null,
+      "event_documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796714004462.pdf",
+          "doc_type": "prospectus",
+          "note": "Matangi Rubber Limited - Prospectus",
           "from_class": "ipo_prospectus"
         }
       ]
@@ -1021,40 +1088,60 @@
       "error": null
     },
     {
-      "id": "40b39f83c6f2",
-      "source": "sebi_prospectus",
-      "source_name": "SEBI · Final offer documents filed with ROC",
-      "title": "Acevector Limited - Prospectus",
-      "published": "Sep 29, 2026",
-      "published_iso": "2026-09-29",
-      "link": "https://www.sebi.gov.in/filings/public-issues/sep-2026/acevector-limited-prospectus_104868.html",
-      "company": "Acevector Limited",
-      "documents": [],
-      "class": "ipo_prospectus",
-      "label": "IPO prospectus",
-      "classified_by": "rule",
-      "event_type": "ipo",
+      "id": "b8ecc295602a",
+      "source": "sebi_buyback_tender",
+      "source_name": "SEBI · Buybacks: tender offers",
+      "title": "Alldigi Tech Limited",
+      "published": "Dec 08, 2026",
+      "published_iso": "2026-12-08",
+      "link": "https://www.sebi.gov.in/filings/buybacks/dec-2026/alldigi-tech-limited_106140.html",
+      "company": "Alldigi Tech Limited",
+      "documents": [
+        "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Alldigi%20Tech%20Limited_PA_p.pdf"
+      ],
+      "class": "buyback_public_announcement",
+      "label": "Buyback public announcement",
+      "classified_by": "documents",
+      "event_type": "buyback",
       "supported": true,
-      "event_id": null,
-      "error": null
+      "event_id": "alldigi_tech_limited_buyback_202612",
+      "error": null,
+      "event_documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Alldigi%20Tech%20Limited_PA_p.pdf",
+          "doc_type": "public_announcement",
+          "note": "Alldigi Tech Limited",
+          "from_class": "buyback_public_announcement"
+        }
+      ]
     },
     {
-      "id": "64f25d1239c3",
-      "source": "sebi_prospectus",
-      "source_name": "SEBI · Final offer documents filed with ROC",
-      "title": "Moneyview Limited - Prospectus",
-      "published": "Sep 29, 2026",
-      "published_iso": "2026-09-29",
-      "link": "https://www.sebi.gov.in/filings/public-issues/sep-2026/moneyview-limited-prospectus_104787.html",
-      "company": "Moneyview Limited",
-      "documents": [],
-      "class": "ipo_prospectus",
-      "label": "IPO prospectus",
-      "classified_by": "rule",
-      "event_type": "ipo",
+      "id": "63fede8ae402",
+      "source": "sebi_buyback_tender",
+      "source_name": "SEBI · Buybacks: tender offers",
+      "title": "Bluechip Tex Industries Limited",
+      "published": "Dec 07, 2026",
+      "published_iso": "2026-12-07",
+      "link": "https://www.sebi.gov.in/filings/buybacks/dec-2026/bluechip-tex-industries-limited_106134.html",
+      "company": "Bluechip Tex Industries Limited",
+      "documents": [
+        "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Bluechip%20Tex%20Industries%20Limited-pa_p.pdf"
+      ],
+      "class": "buyback_public_announcement",
+      "label": "Buyback public announcement",
+      "classified_by": "documents",
+      "event_type": "buyback",
       "supported": true,
-      "event_id": null,
-      "error": null
+      "event_id": "bluechip_tex_industries_limited_buyback_202612",
+      "error": null,
+      "event_documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Bluechip%20Tex%20Industries%20Limited-pa_p.pdf",
+          "doc_type": "public_announcement",
+          "note": "Bluechip Tex Industries Limited",
+          "from_class": "buyback_public_announcement"
+        }
+      ]
     },
     {
       "id": "da0438f04508",
@@ -1481,40 +1568,42 @@
       "error": null
     },
     {
-      "id": "335ead714cc1",
-      "source": "sebi_buyback_tender",
-      "source_name": "SEBI · Buybacks: tender offers",
-      "title": "Wipro Limited",
-      "published": "May 26, 2026",
-      "published_iso": "2026-05-26",
-      "link": "https://www.sebi.gov.in/filings/buybacks/may-2026/wipro-limited_101677.html",
-      "company": "Wipro Limited",
+      "id": "6d0e44d716ac",
+      "source": "sebi_takeover_lof",
+      "source_name": "SEBI · Takeovers: letters of offer",
+      "title": "Advance Multitech Limited",
+      "published": "Dec 07, 2026",
+      "published_iso": "2026-12-07",
+      "link": "https://www.sebi.gov.in/filings/takeovers/dec-2026/advance-multitech-limited_106132.html",
+      "company": "Advance Multitech Limited",
       "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": "pending documents",
+      "class": "other",
+      "label": "takeover open offer",
+      "classified_by": "source",
       "event_type": null,
       "supported": false,
       "event_id": null,
-      "error": null
+      "error": null,
+      "event_documents": []
     },
     {
-      "id": "31e5df0b7364",
-      "source": "sebi_buyback_tender",
-      "source_name": "SEBI · Buybacks: tender offers",
-      "title": "Dhanuka Agritech Limited",
-      "published": "May 21, 2026",
-      "published_iso": "2026-05-21",
-      "link": "https://www.sebi.gov.in/filings/buybacks/may-2026/dhanuka-agritech-limited_101541.html",
-      "company": "Dhanuka Agritech Limited",
+      "id": "80f11a3160ec",
+      "source": "sebi_takeover_lof",
+      "source_name": "SEBI · Takeovers: letters of offer",
+      "title": "SK International Export Limited",
+      "published": "Dec 07, 2026",
+      "published_iso": "2026-12-07",
+      "link": "https://www.sebi.gov.in/filings/takeovers/dec-2026/sk-international-export-limited_106127.html",
+      "company": "SK International Export Limited",
       "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": "pending documents",
+      "class": "other",
+      "label": "takeover open offer",
+      "classified_by": "source",
       "event_type": null,
       "supported": false,
       "event_id": null,
-      "error": null
+      "error": null,
+      "event_documents": []
     },
     {
       "id": "d0c609bcf1a3",
@@ -1937,36 +2026,72 @@
       "error": null
     },
     {
-      "id": "ad255f3e45ec",
-      "source": "sebi_takeover_lof",
-      "source_name": "SEBI · Takeovers: letters of offer",
-      "title": "Frontier Capital Limited",
-      "published": "Oct 13, 2026",
-      "published_iso": "2026-10-13",
-      "link": "https://www.sebi.gov.in/filings/takeovers/oct-2026/frontier-capital-limited_105219.html",
-      "company": "Frontier Capital Limited",
+      "id": "cac87747e813",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "SEBI and WhatsApp strengthen collaboration on investment scams awareness; WhatsApp launches Scam Alert",
+      "published": "08 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-and-whatsapp-strengthen-collaboration-on-investment-scams-awareness-whatsapp-launches-scam-alert_106149.html",
+      "company": "SEBI and WhatsApp strengthen collaboration on investment scams awareness; WhatsApp launches Scam Alert",
       "documents": [],
-      "class": "other",
-      "label": "takeover open offer",
-      "classified_by": "source",
+      "class": null,
+      "label": null,
+      "classified_by": null,
       "event_type": null,
       "supported": false,
       "event_id": null,
       "error": null
     },
     {
-      "id": "2727a9420051",
-      "source": "sebi_takeover_lof",
-      "source_name": "SEBI · Takeovers: letters of offer",
-      "title": "Inani Securities Limited",
-      "published": "Oct 12, 2026",
-      "published_iso": "2026-10-12",
-      "link": "https://www.sebi.gov.in/filings/takeovers/oct-2026/inani-securities-limited_105194.html",
-      "company": "Inani Securities Limited",
+      "id": "4ff428181253",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "SEBI holds interaction with CSR Heads to promote participation in the SSE Framework",
+      "published": "08 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-holds-interaction-with-csr-heads-to-promote-participation-in-the-sse-framework_106147.html",
+      "company": "SEBI holds interaction with CSR Heads to promote participation in the SSE Framework",
       "documents": [],
-      "class": "other",
-      "label": "takeover open offer",
-      "classified_by": "source",
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "9cf26d388c6f",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Completion of Recovery Certificate No. 8963 of 2025 dated December 01, 2025 issued to Nitin Kumar Garg [Defaulter] (PAN: AIXPG1991K) in the matter of suspected insider trading activity of certain entities in the scrip of M/s Nucleus Software Exports Limited.",
+      "published": "08 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/completion-of-recovery-certificate-no-8963-of-2025-dated-december-01-2025-issued-to-nitin-kumar-garg-defaulter-pan-aixpg1991k-in-the-matter-of-suspected-insider-trading-activity-of-certain-enti-_106145.html",
+      "company": "Completion of Recovery Certificate No. 8963 of 2025 dated December 01, 2025 issued to Nitin Kumar Garg [Defaulter] (PAN: AIXPG1991K) in the matter of suspected insider trading activity of certain entities in the scrip of M/s Nucleus Software Exports Limited.",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "472285375422",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Notice of Demand under Recovery Certificate number 9333 of 2026 dated December 08, 2026, issued to Madhukar Dubey its proprietorship firm viz Alliance Traders N V Sales Corporation A One Furniture Magnum Industrial (PAN: AIJPD7329J) [Defaulter] in the matter of IPO of Channel Nine Entertainment Ltd: under Recovery Certificate No. 9333 of 2026.",
+      "published": "08 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-under-recovery-certificate-number-9333-of-2026-dated-december-08-2026-issued-to-madhukar-dubey-its-proprietorship-firm-viz-alliance-traders-n-v-sales-corporation-a-one-furniture-mag-_106143.html",
+      "company": "Notice of Demand under Recovery Certificate number 9333 of 2026 dated December 08, 2026, issued to Madhukar Dubey its proprietorship firm viz Alliance Traders N V Sales Corporation A One Furniture Magnum Industrial (PAN: AIJPD7329J) [Defaulter] in the matter of IPO of Channel Nine Entertainment Ltd: under Recovery Certificate No. 9333 of 2026.",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
       "event_type": null,
       "supported": false,
       "event_id": null,
@@ -2129,6 +2254,24 @@
       "class": null,
       "label": null,
       "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "01a1cdfd4fef",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Settlement Order in the matter of Trafiksol ITS Technologies Limited",
+      "published": "04 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-trafiksol-its-technologies-limited_106138.html",
+      "company": "Settlement Order in the matter of Trafiksol ITS Technologies Limited",
+      "documents": [],
+      "class": "other",
+      "label": "regulator's circular or order",
+      "classified_by": "rule",
       "event_type": null,
       "supported": false,
       "event_id": null,
@@ -2413,96 +2556,6 @@
       "published_iso": null,
       "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/order-in-respect-of-ms-manju-shivkrishna-damani-in-the-matter-of-brightcom-group-limited_106050.html",
       "company": "Order in respect of Ms. Manju Shivkrishna Damani in the matter of Brightcom Group Limited",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "18cc45b7d2ca",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Exemption Order in the matter of Kirloskar Oil Engines Limited",
-      "published": "03 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_koel.pdf",
-      "company": "Exemption Order in the matter of Kirloskar Oil Engines Limited",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "e8154b4eab41",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "General Remittance Order dated December 03, 2026 against Jalaj Agrawal (PAN: AUDPA0226H) in the matter of market manipulation using social media in the scrip of Moksh Ornaments Limited under RC No. 9304 of 2026",
-      "published": "03 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-03-2026-against-jalaj-agrawal-pan-audpa0226h-in-the-matter-of-market-manipulation-using-social-media-in-the-scrip-of-moksh-ornaments-limited-under-rc-no-93-_106046.html",
-      "company": "General Remittance Order dated December 03, 2026 against Jalaj Agrawal (PAN: AUDPA0226H) in the matter of market manipulation using social media in the scrip of Moksh Ornaments Limited under RC No. 9304 of 2026",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "d74ff6918d9a",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "General Remittance Order dated December 03, 2026 against Manish Mishra (PAN: AMPPM6823L) and Aahuti Rasik Mistry (PAN: AMPPM6823L) jointly and severally in the matter of Sadhna Broadcast Limited under RC No. 9300 of 2026",
-      "published": "03 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-03-2026-against-manish-mishra-pan-amppm6823l-and-aahuti-rasik-mistry-pan-amppm6823l-jointly-and-severally-in-the-matter-of-sadhna-broadcast-limited-under-_106044.html",
-      "company": "General Remittance Order dated December 03, 2026 against Manish Mishra (PAN: AMPPM6823L) and Aahuti Rasik Mistry (PAN: AMPPM6823L) jointly and severally in the matter of Sadhna Broadcast Limited under RC No. 9300 of 2026",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "9a0a2a8ad5db",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Settlement Order in the matter of irregularities in the IPO of V-Marc India Limited",
-      "published": "03 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-irregularities-in-the-ipo-of-v-marc-india-limited_106043.html",
-      "company": "Settlement Order in the matter of irregularities in the IPO of V-Marc India Limited",
-      "documents": [],
-      "class": "other",
-      "label": "regulator's circular or order",
-      "classified_by": "rule",
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "3c2fd90a58e0",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Review of Framework related to exit offer in case of change in sponsor for REITs​",
-      "published": "03 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-framework-related-to-exit-offer-in-case-of-change-in-sponsor-for-reits-_84390.html",
-      "company": "Review of Framework related to exit offer in case of change in sponsor for REITs​",
       "documents": [],
       "class": null,
       "label": null,
@@ -3008,6 +3061,26 @@
       "status": "unchanged"
     },
     {
+      "event_id": "matangi_rubber_limited_ipo_202612",
+      "event_type": "ipo",
+      "company": "Matangi Rubber Limited",
+      "documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796714004462.pdf",
+          "doc_type": "prospectus",
+          "note": "Matangi Rubber Limited - Prospectus",
+          "from_class": "ipo_prospectus"
+        }
+      ],
+      "processable": true,
+      "missing": "",
+      "file": "events/auto/matangi_rubber_limited_ipo_202612.json",
+      "items": [
+        "3a05c56b7b92"
+      ],
+      "status": "created"
+    },
+    {
       "event_id": "monomark_engineering_india_limited_ipo_202612",
       "event_type": "ipo",
       "company": "Monomark Engineering (India) Limited",
@@ -3068,6 +3141,26 @@
       "status": "unchanged"
     },
     {
+      "event_id": "encube_ethicals_limited_ipo_202612",
+      "event_type": "ipo",
+      "company": "Encube Ethicals Limited",
+      "documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796710017720.pdf",
+          "doc_type": "prospectus",
+          "note": "Encube Ethicals Limited– Prospectus",
+          "from_class": "ipo_prospectus"
+        }
+      ],
+      "processable": true,
+      "missing": "",
+      "file": "events/auto/encube_ethicals_limited_ipo_202612.json",
+      "items": [
+        "12628f4e58fd"
+      ],
+      "status": "created"
+    },
+    {
       "event_id": "swara_baby_products_limited_ipo_202612",
       "event_type": "ipo",
       "company": "SWARA BABY PRODUCTS LIMITED",
@@ -3088,6 +3181,26 @@
       "status": "unchanged"
     },
     {
+      "event_id": "bluechip_tex_industries_limited_buyback_202612",
+      "event_type": "buyback",
+      "company": "Bluechip Tex Industries Limited",
+      "documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Bluechip%20Tex%20Industries%20Limited-pa_p.pdf",
+          "doc_type": "public_announcement",
+          "note": "Bluechip Tex Industries Limited",
+          "from_class": "buyback_public_announcement"
+        }
+      ],
+      "processable": true,
+      "missing": "from the public announcement until the letter of offer arrives, if it prints buyback_terms, promoter_intention",
+      "file": "events/auto/bluechip_tex_industries_limited_buyback_202612.json",
+      "items": [
+        "63fede8ae402"
+      ],
+      "status": "created"
+    },
+    {
       "event_id": "panama_petrochem_limited_buyback_202612",
       "event_type": "buyback",
       "company": "Panama Petrochem Limited",
@@ -3106,6 +3219,46 @@
         "da0438f04508"
       ],
       "status": "unchanged"
+    },
+    {
+      "event_id": "social_worth_technologies_limited_ipo_202612",
+      "event_type": "ipo",
+      "company": "Social Worth Technologies Limited",
+      "documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796704805689.pdf",
+          "doc_type": "rhp",
+          "note": "Social Worth Technologies Limited - RHP",
+          "from_class": "ipo_rhp"
+        }
+      ],
+      "processable": true,
+      "missing": "",
+      "file": "events/auto/social_worth_technologies_limited_ipo_202612.json",
+      "items": [
+        "2b712fdf553b"
+      ],
+      "status": "created"
+    },
+    {
+      "event_id": "alldigi_tech_limited_buyback_202612",
+      "event_type": "buyback",
+      "company": "Alldigi Tech Limited",
+      "documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Alldigi%20Tech%20Limited_PA_p.pdf",
+          "doc_type": "public_announcement",
+          "note": "Alldigi Tech Limited",
+          "from_class": "buyback_public_announcement"
+        }
+      ],
+      "processable": true,
+      "missing": "from the public announcement until the letter of offer arrives, if it prints buyback_terms, promoter_intention",
+      "file": "events/auto/alldigi_tech_limited_buyback_202612.json",
+      "items": [
+        "b8ecc295602a"
+      ],
+      "status": "created"
     }
   ],
   "counts": {
@@ -3123,13 +3276,14 @@
       "other": 30,
       "price_band_ad": 1,
       "ipo_prospectus": 25,
-      "buyback_public_announcement": 1,
-      "outside the window": 52,
+      "buyback_public_announcement": 3,
+      "outside the window": 50,
       "ipo_coming": 25
     },
-    "events": 7,
+    "events": 12,
     "events_by_status": {
-      "unchanged": 7
+      "unchanged": 7,
+      "created": 5
     },
     "sources_failed": []
   }
