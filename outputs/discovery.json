@@ -1,7 +1,7 @@
 {
-  "refreshed_at": "2026-12-08T17:02:51+00:00",
+  "refreshed_at": "2026-12-09T15:21:09+00:00",
   "since_days": 7.0,
-  "window_start": "2026-12-01",
+  "window_start": "2026-12-02",
   "sources": [
     {
       "id": "sebi_rhp",
@@ -12,7 +12,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-08T17:02:51+00:00"
+      "checked_at": "2026-12-09T15:21:09+00:00"
     },
     {
       "id": "sebi_prospectus",
@@ -23,7 +23,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-08T17:02:51+00:00"
+      "checked_at": "2026-12-09T15:21:09+00:00"
     },
     {
       "id": "sebi_buyback_tender",
@@ -34,7 +34,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-08T17:02:51+00:00"
+      "checked_at": "2026-12-09T15:21:09+00:00"
     },
     {
       "id": "sebi_takeover_lof",
@@ -45,7 +45,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-08T17:02:51+00:00"
+      "checked_at": "2026-12-09T15:21:09+00:00"
     },
     {
       "id": "sebi_rss",
@@ -56,7 +56,7 @@
       "items": 30,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-08T17:02:51+00:00"
+      "checked_at": "2026-12-09T15:21:09+00:00"
     },
     {
       "id": "nse_rss",
@@ -66,7 +66,7 @@
       "reason": "Off by NSE's Terms of Use: \"User is prohibited to conduct any systematic or automated data collection activities (including scraping, data mining, data extraction and data harvesting) on or in relation to our Website\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-08T17:02:51+00:00"
+      "checked_at": "2026-12-09T15:21:09+00:00"
     },
     {
       "id": "bse_rss",
@@ -76,7 +76,7 @@
       "reason": "Off by BSE's disclaimer: \"Any reproduction, redistribution or transmission, for consideration or otherwise, of any such information contained in the Website is strictly prohibited\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-08T17:02:51+00:00"
+      "checked_at": "2026-12-09T15:21:09+00:00"
     },
     {
       "id": "sebi_drhp",
@@ -87,7 +87,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-08T17:02:51+00:00"
+      "checked_at": "2026-12-09T15:21:09+00:00"
     }
   ],
   "items": [
@@ -235,25 +235,14 @@
       "published_iso": "2026-12-01",
       "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/mehta-hitech-industries-limited-rhp_82713.html",
       "company": "Mehta Hitech Industries Limited",
-      "documents": [
-        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796211671274.pdf",
-        "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Mehta%20Hitech%20Industries%20Limitd%20-%20Abridged%20Prospectus_p.pdf"
-      ],
+      "documents": [],
       "class": "ipo_rhp",
       "label": "IPO red herring prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
-      "event_id": "mehta_hitech_industries_limited_ipo_202612",
-      "error": null,
-      "event_documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796211671274.pdf",
-          "doc_type": "rhp",
-          "note": "Mehta Hitech Industries Limited- RHP",
-          "from_class": "ipo_rhp"
-        }
-      ]
+      "event_id": null,
+      "error": null
     },
     {
       "id": "e9d9275f53fe",
@@ -596,6 +585,34 @@
       "supported": true,
       "event_id": null,
       "error": null
+    },
+    {
+      "id": "bb509708b368",
+      "source": "sebi_prospectus",
+      "source_name": "SEBI · Final offer documents filed with ROC",
+      "title": "Integris Medtech Limited- Prospectus",
+      "published": "Dec 09, 2026",
+      "published_iso": "2026-12-09",
+      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/integris-medtech-limited-prospectus_106166.html",
+      "company": "Integris Medtech Limited",
+      "documents": [
+        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796811919748.pdf"
+      ],
+      "class": "ipo_prospectus",
+      "label": "IPO prospectus",
+      "classified_by": "rule",
+      "event_type": "ipo",
+      "supported": true,
+      "event_id": "integris_medtech_limited_ipo_202612",
+      "error": null,
+      "event_documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796811919748.pdf",
+          "doc_type": "prospectus",
+          "note": "Integris Medtech Limited- Prospectus",
+          "from_class": "ipo_prospectus"
+        }
+      ]
     },
     {
       "id": "12628f4e58fd",
@@ -1060,24 +1077,6 @@
       "published_iso": "2026-09-30",
       "link": "https://www.sebi.gov.in/filings/public-issues/sep-2026/german-green-steel-and-power-limited-prospectus_104824.html",
       "company": "German Green Steel and Power Limited",
-      "documents": [],
-      "class": "ipo_prospectus",
-      "label": "IPO prospectus",
-      "classified_by": "rule",
-      "event_type": "ipo",
-      "supported": true,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "2a2aa26a97bc",
-      "source": "sebi_prospectus",
-      "source_name": "SEBI · Final offer documents filed with ROC",
-      "title": "Rays of Belief Limited - Prospectus",
-      "published": "Sep 30, 2026",
-      "published_iso": "2026-09-30",
-      "link": "https://www.sebi.gov.in/filings/public-issues/sep-2026/rays-of-belief-limited-prospectus_104816.html",
-      "company": "Rays of Belief Limited",
       "documents": [],
       "class": "ipo_prospectus",
       "label": "IPO prospectus",
@@ -1678,8 +1677,7 @@
       "event_type": null,
       "supported": false,
       "event_id": null,
-      "error": null,
-      "event_documents": []
+      "error": null
     },
     {
       "id": "fa6cb6d9eef8",
@@ -1697,8 +1695,7 @@
       "event_type": null,
       "supported": false,
       "event_id": null,
-      "error": null,
-      "event_documents": []
+      "error": null
     },
     {
       "id": "ec8169515b04",
@@ -1716,8 +1713,7 @@
       "event_type": null,
       "supported": false,
       "event_id": null,
-      "error": null,
-      "event_documents": []
+      "error": null
     },
     {
       "id": "9135ae8edf4a",
@@ -2026,6 +2022,60 @@
       "error": null
     },
     {
+      "id": "9b8ccfa3e89e",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Extension of timelines for compliance with the implementation of Separate Business Unit and the revised Half Yearly Report submission.",
+      "published": "09 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Extension%20of%20timelines%20for%20compliance_p.pdf",
+      "company": "Extension of timelines for compliance with the implementation of Separate Business Unit and the revised Half Yearly Report submission.",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "80e990170425",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Appeal No. 7176 of 2026 filed by Amit Jain",
+      "published": "09 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207176%20of%202026%20filed%20by%20Amit%20Jain%20-420_p.pdf",
+      "company": "Appeal No. 7176 of 2026 filed by Amit Jain",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "d7f5caec6110",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Settlement Order In the matter of PL Capital Markets Private Limited",
+      "published": "09 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-pl-capital-markets-private-limited_106160.html",
+      "company": "Settlement Order In the matter of PL Capital Markets Private Limited",
+      "documents": [],
+      "class": "other",
+      "label": "regulator's circular or order",
+      "classified_by": "rule",
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
       "id": "cac87747e813",
       "source": "sebi_rss",
       "source_name": "SEBI · RSS",
@@ -2254,6 +2304,24 @@
       "class": null,
       "label": null,
       "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "bf956f677357",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "SETTLEMENT ORDER In respect of Summary Settlement Applications In the matter of Karnataka Information Technology Venture Capital Fund",
+      "published": "04 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-respect-of-summary-settlement-applications-in-the-matter-of-karnataka-information-technology-venture-capital-fund_106158.html",
+      "company": "SETTLEMENT ORDER In respect of Summary Settlement Applications In the matter of Karnataka Information Technology Venture Capital Fund",
+      "documents": [],
+      "class": "other",
+      "label": "regulator's circular or order",
+      "classified_by": "rule",
       "event_type": null,
       "supported": false,
       "event_id": null,
@@ -2494,76 +2562,23 @@
       "error": null
     },
     {
-      "id": "55542b366c3f",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Exemption Order in the matter of Kirloskar Industries Limited",
-      "published": "03 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_kil.pdf",
-      "company": "Exemption Order in the matter of Kirloskar Industries Limited",
+      "id": "ad23d83cb167",
+      "source": "sebi_drhp",
+      "source_name": "SEBI · Draft offer documents filed with SEBI",
+      "title": "PhonePe Limited - Addendum cum Corrigendum to the UDRHP- I",
+      "published": "Dec 08, 2026",
+      "published_iso": "2026-12-08",
+      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/phonepe-limited-addendum-cum-corrigendum-to-the-udrhp-i_106151.html",
+      "company": "PhonePe Limited - Addendum cum Corrigendum to the UDRHP",
       "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
+      "class": "ipo_coming",
+      "label": "IPO coming (draft filed)",
+      "classified_by": "source",
       "event_type": null,
       "supported": false,
       "event_id": null,
-      "error": null
-    },
-    {
-      "id": "35fcea875fc5",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Exemption Order in the matter of Kirloskar Pneumatic Company Limited",
-      "published": "03 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_kpcl.pdf",
-      "company": "Exemption Order in the matter of Kirloskar Pneumatic Company Limited",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "bfcf9f1fd808",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Exemption Order in the matter of Kirloskar Ferrous Industries Limited",
-      "published": "03 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_kfil.pdf",
-      "company": "Exemption Order in the matter of Kirloskar Ferrous Industries Limited",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "e66eb989c17d",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Order in respect of Ms. Manju Shivkrishna Damani in the matter of Brightcom Group Limited",
-      "published": "03 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/order-in-respect-of-ms-manju-shivkrishna-damani-in-the-matter-of-brightcom-group-limited_106050.html",
-      "company": "Order in respect of Ms. Manju Shivkrishna Damani in the matter of Brightcom Group Limited",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
+      "error": null,
+      "event_documents": []
     },
     {
       "id": "68f6281c4717",
@@ -2999,47 +3014,9 @@
       "supported": false,
       "event_id": null,
       "error": null
-    },
-    {
-      "id": "7d96236e7f23",
-      "source": "sebi_drhp",
-      "source_name": "SEBI · Draft offer documents filed with SEBI",
-      "title": "Tablespace Technologies Limited - Addendum to DRHP",
-      "published": "Oct 21, 2026",
-      "published_iso": "2026-10-21",
-      "link": "https://www.sebi.gov.in/filings/public-issues/oct-2026/tablespace-technologies-limited-addendum-to-drhp_105343.html",
-      "company": "Tablespace Technologies Limited",
-      "documents": [],
-      "class": "ipo_coming",
-      "label": "IPO coming (draft filed)",
-      "classified_by": "source",
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
     }
   ],
   "events": [
-    {
-      "event_id": "mehta_hitech_industries_limited_ipo_202612",
-      "event_type": "ipo",
-      "company": "Mehta Hitech Industries Limited",
-      "documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796211671274.pdf",
-          "doc_type": "rhp",
-          "note": "Mehta Hitech Industries Limited- RHP",
-          "from_class": "ipo_rhp"
-        }
-      ],
-      "processable": true,
-      "missing": "",
-      "file": "events/auto/mehta_hitech_industries_limited_ipo_202612.json",
-      "items": [
-        "0054be33d11a"
-      ],
-      "status": "unchanged"
-    },
     {
       "event_id": "gujarat_victory_forgings_limited_ipo_202612",
       "event_type": "ipo",
@@ -3078,7 +3055,7 @@
       "items": [
         "3a05c56b7b92"
       ],
-      "status": "created"
+      "status": "unchanged"
     },
     {
       "event_id": "monomark_engineering_india_limited_ipo_202612",
@@ -3158,7 +3135,7 @@
       "items": [
         "12628f4e58fd"
       ],
-      "status": "created"
+      "status": "unchanged"
     },
     {
       "event_id": "swara_baby_products_limited_ipo_202612",
@@ -3198,7 +3175,7 @@
       "items": [
         "63fede8ae402"
       ],
-      "status": "created"
+      "status": "unchanged"
     },
     {
       "event_id": "panama_petrochem_limited_buyback_202612",
@@ -3238,7 +3215,7 @@
       "items": [
         "2b712fdf553b"
       ],
-      "status": "created"
+      "status": "unchanged"
     },
     {
       "event_id": "alldigi_tech_limited_buyback_202612",
@@ -3258,6 +3235,26 @@
       "items": [
         "b8ecc295602a"
       ],
+      "status": "unchanged"
+    },
+    {
+      "event_id": "integris_medtech_limited_ipo_202612",
+      "event_type": "ipo",
+      "company": "Integris Medtech Limited",
+      "documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796811919748.pdf",
+          "doc_type": "prospectus",
+          "note": "Integris Medtech Limited- Prospectus",
+          "from_class": "ipo_prospectus"
+        }
+      ],
+      "processable": true,
+      "missing": "",
+      "file": "events/auto/integris_medtech_limited_ipo_202612.json",
+      "items": [
+        "bb509708b368"
+      ],
       "status": "created"
     }
   ],
@@ -3273,17 +3270,17 @@
     },
     "per_class": {
       "ipo_rhp": 21,
-      "other": 30,
+      "other": 32,
       "price_band_ad": 1,
       "ipo_prospectus": 25,
       "buyback_public_announcement": 3,
-      "outside the window": 50,
+      "outside the window": 48,
       "ipo_coming": 25
     },
     "events": 12,
     "events_by_status": {
-      "unchanged": 7,
-      "created": 5
+      "unchanged": 11,
+      "created": 1
     },
     "sources_failed": []
   }
