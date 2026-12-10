@@ -1,7 +1,7 @@
 {
-  "refreshed_at": "2026-12-09T15:21:09+00:00",
+  "refreshed_at": "2026-12-10T17:11:11+00:00",
   "since_days": 7.0,
-  "window_start": "2026-12-02",
+  "window_start": "2026-12-03",
   "sources": [
     {
       "id": "sebi_rhp",
@@ -9,10 +9,10 @@
       "url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=3&ssid=15&smid=11",
       "terms_url": "https://www.sebi.gov.in/website-policy.html",
       "reason": "SEBI website policy: linking needs no permission; robots.txt allows the page. Titles, dates and links only.",
-      "items": 25,
+      "items": 24,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-09T15:21:09+00:00"
+      "checked_at": "2026-12-10T17:11:11+00:00"
     },
     {
       "id": "sebi_prospectus",
@@ -23,7 +23,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-09T15:21:09+00:00"
+      "checked_at": "2026-12-10T17:11:11+00:00"
     },
     {
       "id": "sebi_buyback_tender",
@@ -34,7 +34,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-09T15:21:09+00:00"
+      "checked_at": "2026-12-10T17:11:11+00:00"
     },
     {
       "id": "sebi_takeover_lof",
@@ -45,7 +45,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-09T15:21:09+00:00"
+      "checked_at": "2026-12-10T17:11:11+00:00"
     },
     {
       "id": "sebi_rss",
@@ -56,7 +56,7 @@
       "items": 30,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-09T15:21:09+00:00"
+      "checked_at": "2026-12-10T17:11:11+00:00"
     },
     {
       "id": "nse_rss",
@@ -66,7 +66,7 @@
       "reason": "Off by NSE's Terms of Use: \"User is prohibited to conduct any systematic or automated data collection activities (including scraping, data mining, data extraction and data harvesting) on or in relation to our Website\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-09T15:21:09+00:00"
+      "checked_at": "2026-12-10T17:11:11+00:00"
     },
     {
       "id": "bse_rss",
@@ -76,7 +76,7 @@
       "reason": "Off by BSE's disclaimer: \"Any reproduction, redistribution or transmission, for consideration or otherwise, of any such information contained in the Website is strictly prohibited\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-09T15:21:09+00:00"
+      "checked_at": "2026-12-10T17:11:11+00:00"
     },
     {
       "id": "sebi_drhp",
@@ -87,7 +87,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-09T15:21:09+00:00"
+      "checked_at": "2026-12-10T17:11:11+00:00"
     }
   ],
   "items": [
@@ -206,25 +206,14 @@
       "published_iso": "2026-12-02",
       "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/gujarat-victory-forgings-limited-rhp_80600.html",
       "company": "Gujarat Victory Forgings Limited",
-      "documents": [
-        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796200663505.pdf",
-        "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Gujarat%20Victory%20Forgings%20Limited%20AP_p.pdf"
-      ],
+      "documents": [],
       "class": "ipo_rhp",
       "label": "IPO red herring prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
-      "event_id": "gujarat_victory_forgings_limited_ipo_202612",
-      "error": null,
-      "event_documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796200663505.pdf",
-          "doc_type": "rhp",
-          "note": "Gujarat Victory Forgings Limited – RHP",
-          "from_class": "ipo_rhp"
-        }
-      ]
+      "event_id": null,
+      "error": null
     },
     {
       "id": "0054be33d11a",
@@ -569,22 +558,32 @@
       "error": null
     },
     {
-      "id": "b562f893a179",
-      "source": "sebi_rhp",
-      "source_name": "SEBI · Red herring documents filed with ROC",
-      "title": "Zetwerk Manufacturing Businesses Limited – RHP",
-      "published": "Oct 13, 2026",
-      "published_iso": "2026-10-13",
-      "link": "https://www.sebi.gov.in/filings/public-issues/oct-2026/zetwerk-manufacturing-businesses-limited-rhp_105195.html",
-      "company": "Zetwerk Manufacturing Businesses Limited",
-      "documents": [],
-      "class": "ipo_rhp",
-      "label": "IPO red herring prospectus",
+      "id": "c594acd420a2",
+      "source": "sebi_prospectus",
+      "source_name": "SEBI · Final offer documents filed with ROC",
+      "title": "Gujarat Victory Forgings Limited - Prospectus",
+      "published": "Dec 10, 2026",
+      "published_iso": "2026-12-10",
+      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/gujarat-victory-forgings-limited-prospectus_106154.html",
+      "company": "Gujarat Victory Forgings Limited",
+      "documents": [
+        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796878102364.pdf"
+      ],
+      "class": "ipo_prospectus",
+      "label": "IPO prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
-      "event_id": null,
-      "error": null
+      "event_id": "gujarat_victory_forgings_limited_ipo_202612",
+      "error": null,
+      "event_documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796878102364.pdf",
+          "doc_type": "prospectus",
+          "note": "Gujarat Victory Forgings Limited - Prospectus",
+          "from_class": "ipo_prospectus"
+        }
+      ]
     },
     {
       "id": "bb509708b368",
@@ -1069,24 +1068,6 @@
       "error": null
     },
     {
-      "id": "437fe004ecac",
-      "source": "sebi_prospectus",
-      "source_name": "SEBI · Final offer documents filed with ROC",
-      "title": "German Green Steel and Power Limited - Prospectus",
-      "published": "Sep 30, 2026",
-      "published_iso": "2026-09-30",
-      "link": "https://www.sebi.gov.in/filings/public-issues/sep-2026/german-green-steel-and-power-limited-prospectus_104824.html",
-      "company": "German Green Steel and Power Limited",
-      "documents": [],
-      "class": "ipo_prospectus",
-      "label": "IPO prospectus",
-      "classified_by": "rule",
-      "event_type": "ipo",
-      "supported": true,
-      "event_id": null,
-      "error": null
-    },
-    {
       "id": "b8ecc295602a",
       "source": "sebi_buyback_tender",
       "source_name": "SEBI · Buybacks: tender offers",
@@ -1138,34 +1119,6 @@
           "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Bluechip%20Tex%20Industries%20Limited-pa_p.pdf",
           "doc_type": "public_announcement",
           "note": "Bluechip Tex Industries Limited",
-          "from_class": "buyback_public_announcement"
-        }
-      ]
-    },
-    {
-      "id": "da0438f04508",
-      "source": "sebi_buyback_tender",
-      "source_name": "SEBI · Buybacks: tender offers",
-      "title": "Panama Petrochem Limited",
-      "published": "Dec 07, 2026",
-      "published_iso": "2026-12-07",
-      "link": "https://www.sebi.gov.in/filings/buybacks/dec-2026/panama-petrochem-limited_95070.html",
-      "company": "Panama Petrochem Limited",
-      "documents": [
-        "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Panama%20Petrochem%20Limited-pa_p.pdf"
-      ],
-      "class": "buyback_public_announcement",
-      "label": "Buyback public announcement",
-      "classified_by": "documents",
-      "event_type": "buyback",
-      "supported": true,
-      "event_id": "panama_petrochem_limited_buyback_202612",
-      "error": null,
-      "event_documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Panama%20Petrochem%20Limited-pa_p.pdf",
-          "doc_type": "public_announcement",
-          "note": "Panama Petrochem Limited",
           "from_class": "buyback_public_announcement"
         }
       ]
@@ -1567,6 +1520,24 @@
       "error": null
     },
     {
+      "id": "335ead714cc1",
+      "source": "sebi_buyback_tender",
+      "source_name": "SEBI · Buybacks: tender offers",
+      "title": "Wipro Limited",
+      "published": "May 26, 2026",
+      "published_iso": "2026-05-26",
+      "link": "https://www.sebi.gov.in/filings/buybacks/may-2026/wipro-limited_101677.html",
+      "company": "Wipro Limited",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": "pending documents",
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
       "id": "6d0e44d716ac",
       "source": "sebi_takeover_lof",
       "source_name": "SEBI · Takeovers: letters of offer",
@@ -1639,8 +1610,7 @@
       "event_type": null,
       "supported": false,
       "event_id": null,
-      "error": null,
-      "event_documents": []
+      "error": null
     },
     {
       "id": "aa1617042ee4",
@@ -1658,8 +1628,7 @@
       "event_type": null,
       "supported": false,
       "event_id": null,
-      "error": null,
-      "event_documents": []
+      "error": null
     },
     {
       "id": "f8d145f7a885",
@@ -2022,6 +1991,168 @@
       "error": null
     },
     {
+      "id": "588ccdf48969",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Release Order – Priyanka Jain [Defaulter] PAN: BAZPJ9596E in the matter of Vedic Ayurveda Ltd (formerly known as KD Leisures Ltd.): under Certificate No. 9318 of 2026.",
+      "published": "10 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-priyanka-jain-defaulter-pan-bazpj9596e-in-the-matter-of-vedic-ayurveda-ltd-formerly-known-as-kd-leisures-ltd-under-certificate-no-9318-of-2026-_106207.html",
+      "company": "Release Order",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "ced31f45c44e",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Completion of Recovery Certificate No. 9318 of 2026 dated November 05, 2026 issued to Priyanka Jain [Defaulter] PAN: BAZPJ9596E in the matter of Vedic Ayurveda Ltd (formerly known as KD Leisures Ltd.).",
+      "published": "10 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/completion-of-recovery-certificate-no-9318-of-2026-dated-november-05-2026-issued-to-priyanka-jain-defaulter-pan-bazpj9596e-in-the-matter-of-vedic-ayurveda-ltd-formerly-known-as-kd-leisures-ltd-_106205.html",
+      "company": "Completion of Recovery Certificate No. 9318 of 2026 dated November 05, 2026 issued to Priyanka Jain [Defaulter] PAN: BAZPJ9596E in the matter of Vedic Ayurveda Ltd (formerly known as KD Leisures Ltd.).",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "11d452f7b713",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Appeal No. 7178 of 2026 filed by Babulal Sahu",
+      "published": "10 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207178%20of%202026%20filed%20by%20Babulal%20Sahu%20-80%20(1)_p.pdf",
+      "company": "Appeal No. 7178 of 2026 filed by Babulal Sahu",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "c983b54ba292",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Appeal No. 7177 of 2026 filed by Noushad Ali",
+      "published": "10 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207177%20of%202026%20filed%20by%20NOUSHAD%20ALI-421_p.pdf",
+      "company": "Appeal No. 7177 of 2026 filed by Noushad Ali",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "0fbcccba7d46",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Notice of Demand issued under RC No. 9335 of 2026 drawn against- Shares Bazaar Private Limited (ABECS9026N) [Defaulter] in the matter of- Shares Bazaar Pvt. Ltd.- Research Analyst",
+      "published": "10 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9335-of-2026-drawn-against-shares-bazaar-private-limited-abecs9026n-defaulter-in-the-matter-of-shares-bazaar-pvt-ltd-research-analyst_106198.html",
+      "company": "Notice of Demand issued under RC No. 9335 of 2026 drawn against - Shares Bazaar Private Limited (ABECS9026N) [Defaulter] in the matter of - Shares Bazaar Pvt. Ltd",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "a7bd0864b9c3",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "List of Properties of Pancard Clubs Limited group",
+      "published": "10 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/list%20of%20properties%20of%20Pancard_p.pdf",
+      "company": "List of Properties of Pancard Clubs Limited group",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "385dc3f819a8",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Release Order dated December 10, 2026 issued under RC No. 9219 of 2026 drawn against Jitendra Surendra Gupta (PAN: AEJPG1171R) in the matter of Oriental Trimex Limited",
+      "published": "10 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-10-2026-issued-under-rc-no-9219-of-2026-drawn-against-jitendra-surendra-gupta-pan-aejpg1171r-in-the-matter-of-oriental-trimex-limited_106187.html",
+      "company": "Release Order dated December 10, 2026 issued under RC No. 9219 of 2026 drawn against Jitendra Surendra Gupta (PAN: AEJPG1171R) in the matter of Oriental Trimex Limited",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "2fccbf91b917",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Completion of Recovery Certificate No. 9219 of 2026 issued against Jitendra Surendra Gupta (PAN – AEJPG1171R) in the matter of Oriental Trimex Limited",
+      "published": "10 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/completion-of-recovery-certificate-no-9219-of-2026-issued-against-jitendra-surendra-gupta-pan-aejpg1171r-in-the-matter-of-oriental-trimex-limited_106185.html",
+      "company": "Completion of Recovery Certificate No. 9219 of 2026 issued against Jitendra Surendra Gupta (PAN",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "7ed6c7ea795b",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Notice of Demand under Recovery certificate number 9336 of 2026 dated December 10, 2026 issued to Ms. Prasanna Lakshmi Atluri (BUTPA3403M) [Defaulter] in the matter of Shares Bazaar Pvt. Ltd. – Research Analyst",
+      "published": "10 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-under-recovery-certificate-number-9336-of-2026-dated-december-10-2026-issued-to-ms-prasanna-lakshmi-atluri-butpa3403m-defaulter-in-the-matter-of-shares-bazaar-pvt-ltd-resear-_106183.html",
+      "company": "Notice of Demand under Recovery certificate number 9336 of 2026 dated December 10, 2026 issued to Ms. Prasanna Lakshmi Atluri (BUTPA3403M) [Defaulter] in the matter of Shares Bazaar Pvt. Ltd",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
       "id": "9b8ccfa3e89e",
       "source": "sebi_rss",
       "source_name": "SEBI · RSS",
@@ -2138,6 +2269,42 @@
       "published_iso": null,
       "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-under-recovery-certificate-number-9333-of-2026-dated-december-08-2026-issued-to-madhukar-dubey-its-proprietorship-firm-viz-alliance-traders-n-v-sales-corporation-a-one-furniture-mag-_106143.html",
       "company": "Notice of Demand under Recovery Certificate number 9333 of 2026 dated December 08, 2026, issued to Madhukar Dubey its proprietorship firm viz Alliance Traders N V Sales Corporation A One Furniture Magnum Industrial (PAN: AIJPD7329J) [Defaulter] in the matter of IPO of Channel Nine Entertainment Ltd: under Recovery Certificate No. 9333 of 2026.",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "9c6a2446a29c",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Notice of Attachment of Bank and Post Office Accounts 15925 of 2026 dated December 07, 2026, against Priyanka Jain [Defaulter] (PAN: BAZPJ9596E) in the matter of Vedic Ayurveda Ltd (formerly known as KD Leisures Ltd.): under Recovery Certificate No. 9318 of 2026.",
+      "published": "07 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-and-post-office-accounts-15925-of-2026-dated-december-07-2026-against-priyanka-jain-defaulter-pan-bazpj9596e-in-the-matter-of-vedic-ayurveda-ltd-formerly-known-as-_106181.html",
+      "company": "Notice of Attachment of Bank and Post Office Accounts 15925 of 2026 dated December 07, 2026, against Priyanka Jain [Defaulter] (PAN: BAZPJ9596E) in the matter of Vedic Ayurveda Ltd (formerly known as KD Leisures Ltd.): under Recovery Certificate No. 9318 of 2026.",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "b6447d160fc0",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Notice of Attachment of Demat Accounts 15926 of 2026 dated December 07, 2026, against Priyanka Jain [Defaulter] (PAN: BAZPJ9596E) in the matter of Vedic Ayurveda Ltd (formerly known as KD Leisures Ltd.): under Recovery Certificate No. 9318 of 2026.",
+      "published": "07 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-demat-accounts-15926-of-2026-dated-december-07-2026-against-priyanka-jain-defaulter-pan-bazpj9596e-in-the-matter-of-vedic-ayurveda-ltd-formerly-known-as-kd-leisures-ltd-_106179.html",
+      "company": "Notice of Attachment of Demat Accounts 15926 of 2026 dated December 07, 2026, against Priyanka Jain [Defaulter] (PAN: BAZPJ9596E) in the matter of Vedic Ayurveda Ltd (formerly known as KD Leisures Ltd.): under Recovery Certificate No. 9318 of 2026.",
       "documents": [],
       "class": null,
       "label": null,
@@ -2364,204 +2531,6 @@
       "error": null
     },
     {
-      "id": "3e8b9dcc15e7",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Appeal No. 7173 of 2026 filed by  Amit Jain",
-      "published": "04 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207173%20of%202026_p.pdf",
-      "company": "Appeal No. 7173 of 2026 filed by  Amit Jain",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "a4ab3a6ca20f",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Appeal No. 7175 of 2026 filed by  Narendran K",
-      "published": "04 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207175%20of%202026_p.pdf",
-      "company": "Appeal No. 7175 of 2026 filed by  Narendran K",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "5514954d3c7b",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Appeal  No. 7171 of 2026 filed by Varun Chikhale",
-      "published": "04 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207171%20of%202026_p.pdf",
-      "company": "Appeal  No. 7171 of 2026 filed by Varun Chikhale",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "226cacb7b083",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Appeal No. 7174 of 2026 filed by Jyoti  Purbey",
-      "published": "04 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/order%20Appeal%20No.%207174%20of%202026_p.pdf",
-      "company": "Appeal No. 7174 of 2026 filed by Jyoti  Purbey",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "7b7588eef6b2",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Conviction by the Special Court in the prosecution case  SEBI vs. Four Season Farms Ltd. and Others  (SEBI Spl Case No. 428/ 2014)",
-      "published": "04 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/conviction-by-the-special-court-in-the-prosecution-case-sebi-vs-four-season-farms-ltd-and-others-sebi-spl-case-no-428-2014-_106061.html",
-      "company": "Conviction by the Special Court in the prosecution case  SEBI vs. Four Season Farms Ltd. and Others  (SEBI Spl Case No. 428/ 2014)",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "5a760334e754",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Initiation of prosecution and cognizance of offence punishable under Section  24(2) of the SEBI Act, 1992 by the Special Court, Mumbai in the matter of SEBI  v. Avadhut Sathe Trading Academy Pvt. Ltd. & Anr. (Special Case 1376/2026)",
-      "published": "04 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/initiation-of-prosecution-and-cognizance-of-offence-punishable-under-section-24-2-of-the-sebi-act-1992-by-the-special-court-mumbai-in-the-matter-of-sebi-v-avadhut-sathe-trading-academy-pvt-ltd-_106060.html",
-      "company": "Initiation of prosecution and cognizance of offence punishable under Section  24(2) of the SEBI Act, 1992 by the Special Court, Mumbai in the matter of SEBI  v. Avadhut Sathe Trading Academy Pvt. Ltd. & Anr. (Special Case 1376/2026)",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "e387beb8e168",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Notice of Demand issued under RC No. 9330 of 2026 drawn against Tirumala Lakshmi Venkata Ramesh  (PAN – ADMPT9962D) in the matter of Shares Bazaar Pvt Ltd.- Research Analyst",
-      "published": "04 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9330-of-2026-drawn-against-tirumala-lakshmi-venkata-ramesh-pan-admpt9962d-in-the-matter-of-shares-bazaar-pvt-ltd-research-analyst_106059.html",
-      "company": "Notice of Demand issued under RC No. 9330 of 2026 drawn against Tirumala Lakshmi Venkata Ramesh  (PAN - ADMPT9962D) in the matter of Shares Bazaar Pvt Ltd",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "f60ced557535",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "SEBI Order for Compliance - Notice of Attachment of Demat Account and Mutual Fund Folios for Recovery Certificate No.5455 of 2022 against Mr. Ravikumar Parmar in the matter of Gala Global Products Ltd.",
-      "published": "03 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-notice-of-attachment-of-demat-account-and-mutual-fund-folios-for-recovery-certificate-no-5455-of-2022-against-mr-ravikumar-parmar-in-the-matter-of-gala-global-products-ltd-_106110.html",
-      "company": "SEBI Order for Compliance",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "096a66b7c4cc",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "SEBI Order for Compliance - Notice of Attachment of Bank/Post office Account for Recovery Certificate No.5455 of 2022 against Mr. Ravikumar Parmar in the matter of Gala Global Products Ltd.",
-      "published": "03 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-notice-of-attachment-of-bank-post-office-account-for-recovery-certificate-no-5455-of-2022-against-mr-ravikumar-parmar-in-the-matter-of-gala-global-products-ltd-_106108.html",
-      "company": "SEBI Order for Compliance",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "6ef265e95cda",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Exemption Order in the matter of Centum Electronics Limited",
-      "published": "03 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_centrum.pdf",
-      "company": "Exemption Order in the matter of Centum Electronics Limited",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "b9a7a39a2298",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Notice of Demand dated December 03, 2026 issued under RC No. 9329 of 2026 drawn against Saket Jalan (PAN: ABSPJ5836A)  in the matter of Orange Rich Financials and its proprietor Mr. Saket Jalan",
-      "published": "03 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-dated-december-03-2026-issued-under-rc-no-9329-of-2026-drawn-against-saket-jalan-pan-abspj5836a-in-the-matter-of-orange-rich-financials-and-its-proprietor-mr-saket-jalan_106057.html",
-      "company": "Notice of Demand dated December 03, 2026 issued under RC No. 9329 of 2026 drawn against Saket Jalan (PAN: ABSPJ5836A)  in the matter of Orange Rich Financials and its proprietor Mr. Saket Jalan",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
       "id": "ad23d83cb167",
       "source": "sebi_drhp",
       "source_name": "SEBI · Draft offer documents filed with SEBI",
@@ -2615,8 +2584,7 @@
       "event_type": null,
       "supported": false,
       "event_id": null,
-      "error": null,
-      "event_documents": []
+      "error": null
     },
     {
       "id": "51c1158b03fe",
@@ -2634,8 +2602,7 @@
       "event_type": null,
       "supported": false,
       "event_id": null,
-      "error": null,
-      "event_documents": []
+      "error": null
     },
     {
       "id": "51a6626a9602",
@@ -3018,26 +2985,6 @@
   ],
   "events": [
     {
-      "event_id": "gujarat_victory_forgings_limited_ipo_202612",
-      "event_type": "ipo",
-      "company": "Gujarat Victory Forgings Limited",
-      "documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796200663505.pdf",
-          "doc_type": "rhp",
-          "note": "Gujarat Victory Forgings Limited – RHP",
-          "from_class": "ipo_rhp"
-        }
-      ],
-      "processable": true,
-      "missing": "",
-      "file": "events/auto/gujarat_victory_forgings_limited_ipo_202612.json",
-      "items": [
-        "089e3d4d80e8"
-      ],
-      "status": "unchanged"
-    },
-    {
       "event_id": "matangi_rubber_limited_ipo_202612",
       "event_type": "ipo",
       "company": "Matangi Rubber Limited",
@@ -3178,26 +3125,6 @@
       "status": "unchanged"
     },
     {
-      "event_id": "panama_petrochem_limited_buyback_202612",
-      "event_type": "buyback",
-      "company": "Panama Petrochem Limited",
-      "documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Panama%20Petrochem%20Limited-pa_p.pdf",
-          "doc_type": "public_announcement",
-          "note": "Panama Petrochem Limited",
-          "from_class": "buyback_public_announcement"
-        }
-      ],
-      "processable": true,
-      "missing": "from the public announcement until the letter of offer arrives, if it prints buyback_terms, promoter_intention",
-      "file": "events/auto/panama_petrochem_limited_buyback_202612.json",
-      "items": [
-        "da0438f04508"
-      ],
-      "status": "unchanged"
-    },
-    {
       "event_id": "social_worth_technologies_limited_ipo_202612",
       "event_type": "ipo",
       "company": "Social Worth Technologies Limited",
@@ -3255,13 +3182,33 @@
       "items": [
         "bb509708b368"
       ],
-      "status": "created"
+      "status": "unchanged"
+    },
+    {
+      "event_id": "gujarat_victory_forgings_limited_ipo_202612",
+      "event_type": "ipo",
+      "company": "Gujarat Victory Forgings Limited",
+      "documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796878102364.pdf",
+          "doc_type": "prospectus",
+          "note": "Gujarat Victory Forgings Limited - Prospectus",
+          "from_class": "ipo_prospectus"
+        }
+      ],
+      "processable": true,
+      "missing": "",
+      "file": "events/auto/gujarat_victory_forgings_limited_ipo_202612.json",
+      "items": [
+        "c594acd420a2"
+      ],
+      "status": "updated"
     }
   ],
   "counts": {
-    "items": 155,
+    "items": 154,
     "per_source": {
-      "sebi_rhp": 25,
+      "sebi_rhp": 24,
       "sebi_prospectus": 25,
       "sebi_buyback_tender": 25,
       "sebi_takeover_lof": 25,
@@ -3269,18 +3216,18 @@
       "sebi_drhp": 25
     },
     "per_class": {
-      "ipo_rhp": 21,
+      "ipo_rhp": 20,
       "other": 32,
       "price_band_ad": 1,
       "ipo_prospectus": 25,
-      "buyback_public_announcement": 3,
-      "outside the window": 48,
+      "buyback_public_announcement": 2,
+      "outside the window": 49,
       "ipo_coming": 25
     },
-    "events": 12,
+    "events": 11,
     "events_by_status": {
-      "unchanged": 11,
-      "created": 1
+      "unchanged": 10,
+      "updated": 1
     },
     "sources_failed": []
   }
