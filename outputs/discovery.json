@@ -1,7 +1,7 @@
 {
-  "refreshed_at": "2026-12-10T17:11:11+00:00",
+  "refreshed_at": "2026-12-11T18:34:51+00:00",
   "since_days": 7.0,
-  "window_start": "2026-12-03",
+  "window_start": "2026-12-04",
   "sources": [
     {
       "id": "sebi_rhp",
@@ -12,7 +12,7 @@
       "items": 24,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-10T17:11:11+00:00"
+      "checked_at": "2026-12-11T18:34:51+00:00"
     },
     {
       "id": "sebi_prospectus",
@@ -23,7 +23,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-10T17:11:11+00:00"
+      "checked_at": "2026-12-11T18:34:51+00:00"
     },
     {
       "id": "sebi_buyback_tender",
@@ -34,7 +34,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-10T17:11:11+00:00"
+      "checked_at": "2026-12-11T18:34:51+00:00"
     },
     {
       "id": "sebi_takeover_lof",
@@ -45,7 +45,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-10T17:11:11+00:00"
+      "checked_at": "2026-12-11T18:34:51+00:00"
     },
     {
       "id": "sebi_rss",
@@ -56,7 +56,7 @@
       "items": 30,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-10T17:11:11+00:00"
+      "checked_at": "2026-12-11T18:34:51+00:00"
     },
     {
       "id": "nse_rss",
@@ -66,7 +66,7 @@
       "reason": "Off by NSE's Terms of Use: \"User is prohibited to conduct any systematic or automated data collection activities (including scraping, data mining, data extraction and data harvesting) on or in relation to our Website\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-10T17:11:11+00:00"
+      "checked_at": "2026-12-11T18:34:51+00:00"
     },
     {
       "id": "bse_rss",
@@ -76,7 +76,7 @@
       "reason": "Off by BSE's disclaimer: \"Any reproduction, redistribution or transmission, for consideration or otherwise, of any such information contained in the Website is strictly prohibited\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-10T17:11:11+00:00"
+      "checked_at": "2026-12-11T18:34:51+00:00"
     },
     {
       "id": "sebi_drhp",
@@ -87,10 +87,125 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-10T17:11:11+00:00"
+      "checked_at": "2026-12-11T18:34:51+00:00"
     }
   ],
   "items": [
+    {
+      "id": "f03524651666",
+      "source": "sebi_rhp",
+      "source_name": "SEBI · Red herring documents filed with ROC",
+      "title": "Sillverton Industries Limited - RHP",
+      "published": "Dec 11, 2026",
+      "published_iso": "2026-12-11",
+      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/sillverton-industries-limited-rhp_106247.html",
+      "company": "Sillverton Industries Limited",
+      "documents": [
+        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796988474377.pdf",
+        "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Sillverton%20Industries%20Limited-p_p.pdf"
+      ],
+      "class": "ipo_rhp",
+      "label": "IPO red herring prospectus",
+      "classified_by": "rule",
+      "event_type": "ipo",
+      "supported": true,
+      "event_id": "sillverton_industries_limited_ipo_202612",
+      "error": null,
+      "event_documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796988474377.pdf",
+          "doc_type": "rhp",
+          "note": "Sillverton Industries Limited - RHP",
+          "from_class": "ipo_rhp"
+        }
+      ]
+    },
+    {
+      "id": "7f97c7d381c5",
+      "source": "sebi_rhp",
+      "source_name": "SEBI · Red herring documents filed with ROC",
+      "title": "APPL Containers Limited - RHP",
+      "published": "Dec 11, 2026",
+      "published_iso": "2026-12-11",
+      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/appl-containers-limited-rhp_106220.html",
+      "company": "APPL Containers Limited",
+      "documents": [
+        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796980920845.pdf",
+        "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/APPL%20Containers%20Limited-p_p.pdf"
+      ],
+      "class": "ipo_rhp",
+      "label": "IPO red herring prospectus",
+      "classified_by": "rule",
+      "event_type": "ipo",
+      "supported": true,
+      "event_id": "appl_containers_limited_ipo_202612",
+      "error": null,
+      "event_documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796980920845.pdf",
+          "doc_type": "rhp",
+          "note": "APPL Containers Limited - RHP",
+          "from_class": "ipo_rhp"
+        }
+      ]
+    },
+    {
+      "id": "d928734aa930",
+      "source": "sebi_rhp",
+      "source_name": "SEBI · Red herring documents filed with ROC",
+      "title": "Svatantra Microfin Limited - RHP",
+      "published": "Dec 11, 2026",
+      "published_iso": "2026-12-11",
+      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/svatantra-microfin-limited-rhp_106218.html",
+      "company": "Svatantra Microfin Limited",
+      "documents": [
+        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796980663611.pdf",
+        "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Svatantra%20Microfin%20Limited%20-%20Abridged%20Prospectus_p.pdf"
+      ],
+      "class": "ipo_rhp",
+      "label": "IPO red herring prospectus",
+      "classified_by": "rule",
+      "event_type": "ipo",
+      "supported": true,
+      "event_id": "svatantra_microfin_limited_ipo_202612",
+      "error": null,
+      "event_documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796980663611.pdf",
+          "doc_type": "rhp",
+          "note": "Svatantra Microfin Limited - RHP",
+          "from_class": "ipo_rhp"
+        }
+      ]
+    },
+    {
+      "id": "ab2e7f2e8532",
+      "source": "sebi_rhp",
+      "source_name": "SEBI · Red herring documents filed with ROC",
+      "title": "Veritas Finance Limited - RHP",
+      "published": "Dec 11, 2026",
+      "published_iso": "2026-12-11",
+      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/veritas-finance-limited-rhp_106210.html",
+      "company": "Veritas Finance Limited",
+      "documents": [
+        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796963161800.pdf"
+      ],
+      "class": "ipo_rhp",
+      "label": "IPO red herring prospectus",
+      "classified_by": "rule",
+      "event_type": "ipo",
+      "supported": true,
+      "event_id": "veritas_finance_limited_ipo_202612",
+      "error": null,
+      "event_documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796963161800.pdf",
+          "doc_type": "rhp",
+          "note": "Veritas Finance Limited - RHP",
+          "from_class": "ipo_rhp"
+        }
+      ]
+    },
     {
       "id": "2b712fdf553b",
       "source": "sebi_rhp",
@@ -476,78 +591,6 @@
       "published_iso": "2026-10-21",
       "link": "https://www.sebi.gov.in/filings/public-issues/oct-2026/bombay-coated-and-special-steels-limited-rhp_105447.html",
       "company": "BOMBAY COATED AND SPECIAL STEELS LIMITED",
-      "documents": [],
-      "class": "ipo_rhp",
-      "label": "IPO red herring prospectus",
-      "classified_by": "rule",
-      "event_type": "ipo",
-      "supported": true,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "8219afa2c339",
-      "source": "sebi_rhp",
-      "source_name": "SEBI · Red herring documents filed with ROC",
-      "title": "BLS Polymers Limited – RHP",
-      "published": "Oct 19, 2026",
-      "published_iso": "2026-10-19",
-      "link": "https://www.sebi.gov.in/filings/public-issues/oct-2026/bls-polymers-limited-rhp_105327.html",
-      "company": "BLS Polymers Limited",
-      "documents": [],
-      "class": "ipo_rhp",
-      "label": "IPO red herring prospectus",
-      "classified_by": "rule",
-      "event_type": "ipo",
-      "supported": true,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "cea6ea01a0cc",
-      "source": "sebi_rhp",
-      "source_name": "SEBI · Red herring documents filed with ROC",
-      "title": "Zetwerk Manufacturing Businesses Limited : Addendum to RHP",
-      "published": "Oct 19, 2026",
-      "published_iso": "2026-10-19",
-      "link": "https://www.sebi.gov.in/filings/public-issues/oct-2026/zetwerk-manufacturing-businesses-limited-addendum-to-rhp_105325.html",
-      "company": "Zetwerk Manufacturing Businesses Limited",
-      "documents": [],
-      "class": "other",
-      "label": "addendum to offer document",
-      "classified_by": "rule",
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "b28d62eeda1f",
-      "source": "sebi_rhp",
-      "source_name": "SEBI · Red herring documents filed with ROC",
-      "title": "Paras Healthcare Limited – RHP",
-      "published": "Oct 15, 2026",
-      "published_iso": "2026-10-15",
-      "link": "https://www.sebi.gov.in/filings/public-issues/oct-2026/paras-healthcare-limited-rhp_105284.html",
-      "company": "Paras Healthcare Limited",
-      "documents": [],
-      "class": "ipo_rhp",
-      "label": "IPO red herring prospectus",
-      "classified_by": "rule",
-      "event_type": "ipo",
-      "supported": true,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "13bc4b82d17c",
-      "source": "sebi_rhp",
-      "source_name": "SEBI · Red herring documents filed with ROC",
-      "title": "Jio Platforms Limited – RHP",
-      "published": "Oct 15, 2026",
-      "published_iso": "2026-10-15",
-      "link": "https://www.sebi.gov.in/filings/public-issues/oct-2026/jio-platforms-limited-rhp_105274.html",
-      "company": "Jio Platforms Limited",
       "documents": [],
       "class": "ipo_rhp",
       "label": "IPO red herring prospectus",
@@ -1591,8 +1634,7 @@
       "event_type": null,
       "supported": false,
       "event_id": null,
-      "error": null,
-      "event_documents": []
+      "error": null
     },
     {
       "id": "f36c82885c6f",
@@ -1991,6 +2033,204 @@
       "error": null
     },
     {
+      "id": "bfb068305413",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Final Order in respect of Oro Financial Consultants Private Limited",
+      "published": "11 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-respect-of-oro-financial-consultants-private-limited_106253.html",
+      "company": "Final Order in respect of Oro Financial Consultants Private Limited",
+      "documents": [],
+      "class": "other",
+      "label": "regulator's circular or order",
+      "classified_by": "rule",
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "44e6394e7cb7",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Appeal No. 7184 of 2026 filed by Sahundala",
+      "published": "11 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7184-of-2026-filed-by-sahundala_106229.html",
+      "company": "Appeal No. 7184 of 2026 filed by Sahundala",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "f1db82ae1357",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Appeal No. 7183 of 2026 filed by Sristi Nimodia",
+      "published": "11 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7183-of-2026-filed-by-sristi-nimodia_106228.html",
+      "company": "Appeal No. 7183 of 2026 filed by Sristi Nimodia",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "ea0b58260f96",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Appeal No. 7182 of 2026 filed by Surajit Rout",
+      "published": "11 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7182-of-2026-filed-by-surajit-rout_106227.html",
+      "company": "Appeal No. 7182 of 2026 filed by Surajit Rout",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "97552fe47acf",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Appeal No. 7181 of 2026 filed by Abhishek Kumar Shaw",
+      "published": "11 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7181-of-2026-filed-by-abhishek-kumar-shaw_106225.html",
+      "company": "Appeal No. 7181 of 2026 filed by Abhishek Kumar Shaw",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "3e47071c9872",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Appeal No. 7180 of 2026 filed by Ajay Pratap Singh",
+      "published": "11 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7180-of-2026-filed-by-ajay-pratap-singh_106223.html",
+      "company": "Appeal No. 7180 of 2026 filed by Ajay Pratap Singh",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "9cf4f8ed4177",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Appeal No. 7179 of 2026 filed by Ajay Pratap Singh",
+      "published": "11 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7179-of-2026-filed-by-ajay-pratap-singh_106222.html",
+      "company": "Appeal No. 7179 of 2026 filed by Ajay Pratap Singh",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "b9f10dc96251",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "General Remittance Order against Secunderabad Healthcare Limited [Defaulter] PAN: AACCS8246B in the matter of Secunderabad Healthcare Limited under Recovery Certificate No. 7734 of 2024",
+      "published": "10 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-against-secunderabad-healthcare-limited-defaulter-pan-aaccs8246b-in-the-matter-of-secunderabad-healthcare-limited-under-recovery-certificate-no-7734-of-2024_106242.html",
+      "company": "General Remittance Order against Secunderabad Healthcare Limited [Defaulter] PAN: AACCS8246B in the matter of Secunderabad Healthcare Limited under Recovery Certificate No. 7734 of 2024",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "3b802cff719a",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "General Remittance Order against Chennai Commodities [Defaulter] PAN: AGOPG2342M in the matter of First Futures and Stocks Private Limited under Recovery Certificate No. 7470 of 2023",
+      "published": "10 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-against-chennai-commodities-defaulter-pan-agopg2342m-in-the-matter-of-first-futures-and-stocks-private-limited-under-recovery-certificate-no-7470-of-2023_106240.html",
+      "company": "General Remittance Order against Chennai Commodities [Defaulter] PAN: AGOPG2342M in the matter of First Futures and Stocks Private Limited under Recovery Certificate No. 7470 of 2023",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "a2888ffab955",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "General Remittance Order against First Futures and Stocks Private Limited [Defaulter] PAN: AABCF1127B in the matter of First Futures and Stocks Private Limited under Recovery Certificate No. 7469 of 2023",
+      "published": "10 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-against-first-futures-and-stocks-private-limited-defaulter-pan-aabcf1127b-in-the-matter-of-first-futures-and-stocks-private-limited-under-recovery-certificate-no-7469-of-2-_106238.html",
+      "company": "General Remittance Order against First Futures and Stocks Private Limited [Defaulter] PAN: AABCF1127B in the matter of First Futures and Stocks Private Limited under Recovery Certificate No. 7469 of 2023",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "8faf43e5c975",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "General Remittance Order against R Ravichandran [Defaulter] PAN: AHJPR6079C in the matter of Teledata Technology Solutions Limited under Recovery Certificate No. 6735 of 2023",
+      "published": "10 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-against-r-ravichandran-defaulter-pan-ahjpr6079c-in-the-matter-of-teledata-technology-solutions-limited-under-recovery-certificate-no-6735-of-2023_106236.html",
+      "company": "General Remittance Order against R Ravichandran [Defaulter] PAN: AHJPR6079C in the matter of Teledata Technology Solutions Limited under Recovery Certificate No. 6735 of 2023",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
       "id": "588ccdf48969",
       "source": "sebi_rss",
       "source_name": "SEBI · RSS",
@@ -2153,6 +2393,42 @@
       "error": null
     },
     {
+      "id": "fe783999d484",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Notice of Attachment of Bank and Post Office Accounts 15925 of 2026 dated December 09, 2026, against Sarang Wadhawan [Defaulter] (PAN: AAAPW2530R) in the matter of Dewan Housing Finance Corporation Ltd (DHFL) under Recovery Certificate No. 9268 of 2026.",
+      "published": "09 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-and-post-office-accounts-15925-of-2026-dated-december-09-2026-against-sarang-wadhawan-defaulter-pan-aaapw2530r-in-the-matter-of-dewan-housing-finance-corporation-lt-_106234.html",
+      "company": "Notice of Attachment of Bank and Post Office Accounts 15925 of 2026 dated December 09, 2026, against Sarang Wadhawan [Defaulter] (PAN: AAAPW2530R) in the matter of Dewan Housing Finance Corporation Ltd (DHFL) under Recovery Certificate No. 9268 of 2026.",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "f60fef03e21e",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Notice of Attachment of Bank and Post Office Accounts 15925 of 2026 dated December 09, 2026, against Sarang Wadhawan [Defaulter] (PAN: AAAPW2530R) in the matter of Dewan Housing Finance Corporation Ltd (DHFL) under Recovery Certificate No. 9268 of 2026.",
+      "published": "09 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-and-post-office-accounts-15925-of-2026-dated-december-09-2026-against-sarang-wadhawan-defaulter-pan-aaapw2530r-in-the-matter-of-dewan-housing-finance-corporation-lt-_106232.html",
+      "company": "Notice of Attachment of Bank and Post Office Accounts 15925 of 2026 dated December 09, 2026, against Sarang Wadhawan [Defaulter] (PAN: AAAPW2530R) in the matter of Dewan Housing Finance Corporation Ltd (DHFL) under Recovery Certificate No. 9268 of 2026.",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
       "id": "9b8ccfa3e89e",
       "source": "sebi_rss",
       "source_name": "SEBI · RSS",
@@ -2201,6 +2477,24 @@
       "class": "other",
       "label": "regulator's circular or order",
       "classified_by": "rule",
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "55bb40dbfcba",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Notice of Demand under Recovery Certificate No. 9334 of 2026 issued against Bhupal Nanavath (BYYPN2941Q) in the matter of Shares Bazaar Pvt. Ltd.- Research Analyst.",
+      "published": "08 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-under-recovery-certificate-no-9334-of-2026-issued-against-bhupal-nanavath-byypn2941q-in-the-matter-of-shares-bazaar-pvt-ltd-research-analyst-_106230.html",
+      "company": "Notice of Demand under Recovery Certificate No. 9334 of 2026 issued against Bhupal Nanavath (BYYPN2941Q) in the matter of Shares Bazaar Pvt. Ltd",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
       "event_type": null,
       "supported": false,
       "event_id": null,
@@ -2279,258 +2573,6 @@
       "error": null
     },
     {
-      "id": "9c6a2446a29c",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Notice of Attachment of Bank and Post Office Accounts 15925 of 2026 dated December 07, 2026, against Priyanka Jain [Defaulter] (PAN: BAZPJ9596E) in the matter of Vedic Ayurveda Ltd (formerly known as KD Leisures Ltd.): under Recovery Certificate No. 9318 of 2026.",
-      "published": "07 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-and-post-office-accounts-15925-of-2026-dated-december-07-2026-against-priyanka-jain-defaulter-pan-bazpj9596e-in-the-matter-of-vedic-ayurveda-ltd-formerly-known-as-_106181.html",
-      "company": "Notice of Attachment of Bank and Post Office Accounts 15925 of 2026 dated December 07, 2026, against Priyanka Jain [Defaulter] (PAN: BAZPJ9596E) in the matter of Vedic Ayurveda Ltd (formerly known as KD Leisures Ltd.): under Recovery Certificate No. 9318 of 2026.",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "b6447d160fc0",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Notice of Attachment of Demat Accounts 15926 of 2026 dated December 07, 2026, against Priyanka Jain [Defaulter] (PAN: BAZPJ9596E) in the matter of Vedic Ayurveda Ltd (formerly known as KD Leisures Ltd.): under Recovery Certificate No. 9318 of 2026.",
-      "published": "07 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-demat-accounts-15926-of-2026-dated-december-07-2026-against-priyanka-jain-defaulter-pan-bazpj9596e-in-the-matter-of-vedic-ayurveda-ltd-formerly-known-as-kd-leisures-ltd-_106179.html",
-      "company": "Notice of Attachment of Demat Accounts 15926 of 2026 dated December 07, 2026, against Priyanka Jain [Defaulter] (PAN: BAZPJ9596E) in the matter of Vedic Ayurveda Ltd (formerly known as KD Leisures Ltd.): under Recovery Certificate No. 9318 of 2026.",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "8671a3169f8c",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Certificate No. RC9331 of 2026 Notice of Demand in respect of VCK Share & Stock Broking Services Ltd. (PAN: AAACV8988P) in the matter of VCK Share & Stock Broking Services Ltd.",
-      "published": "07 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/certificate-no-rc9331-of-2026-notice-of-demand-in-respect-of-vck-share-and-stock-broking-services-ltd-pan-aaacv8988p-in-the-matter-of-vck-share-and-stock-broking-services-ltd-_106124.html",
-      "company": "Certificate No. RC9331 of 2026 Notice of Demand in respect of VCK Share & Stock Broking Services Ltd. (PAN: AAACV8988P) in the matter of VCK Share & Stock Broking Services Ltd.",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "2c28711ebd84",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "General Remittance Advice against: Alka Jain [Defaulter] PAN: ASJPJ4155A in the matter of front running by Alka Jain (Big Client-Sapphire Intrex Limited): under Recovery Certificate No. 8966 of 2025.",
-      "published": "07 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-alka-jain-defaulter-pan-asjpj4155a-in-the-matter-of-front-running-by-alka-jain-big-client-sapphire-intrex-limited-under-recovery-certificate-no-8966-of-2025-_106123.html",
-      "company": "General Remittance Advice against: Alka Jain [Defaulter] PAN: ASJPJ4155A in the matter of front running by Alka Jain (Big Client-Sapphire Intrex Limited): under Recovery Certificate No. 8966 of 2025.",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "44022bd29f03",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Release Order dated December 07, 2026 issued under RC No. 9322 of 2026 drawn against First Overseas Capital Limited (PAN: AAACL4737A) in the matter of Veerkrupa Jewellers Limited.",
-      "published": "07 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-07-2026-issued-under-rc-no-9322-of-2026-drawn-against-first-overseas-capital-limited-pan-aaacl4737a-in-the-matter-of-veerkrupa-jewellers-limited-_106121.html",
-      "company": "Release Order dated December 07, 2026 issued under RC No. 9322 of 2026 drawn against First Overseas Capital Limited (PAN: AAACL4737A) in the matter of Veerkrupa Jewellers Limited.",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "9328e07bb597",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "General Remittance Advice against: Arvind Shukla [Defaulter] PAN: ISZPS7481G in the matter of market manipulation using social media in the scrip of Moksh Ornaments Limited: under Recovery Certificate No. 9302 of 2026.",
-      "published": "07 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-arvind-shukla-defaulter-pan-iszps7481g-in-the-matter-of-market-manipulation-using-social-media-in-the-scrip-of-moksh-ornaments-limited-under-recovery-certificate-_106119.html",
-      "company": "General Remittance Advice against: Arvind Shukla [Defaulter] PAN: ISZPS7481G in the matter of market manipulation using social media in the scrip of Moksh Ornaments Limited: under Recovery Certificate No. 9302 of 2026.",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "f78baeac8ab2",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "General Remittance Advice against: Arvind Shukla [Defaulter] PAN: ISZPS7481G in the matter of Superior Finlease Ltd.: under Recovery Certificate No. 9278 of 2026.",
-      "published": "07 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-arvind-shukla-defaulter-pan-iszps7481g-in-the-matter-of-superior-finlease-ltd-under-recovery-certificate-no-9278-of-2026-_106117.html",
-      "company": "General Remittance Advice against: Arvind Shukla [Defaulter] PAN: ISZPS7481G in the matter of Superior Finlease Ltd.: under Recovery Certificate No. 9278 of 2026.",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "876f085f984d",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Ex-Parte Interim Order-cum-Show Cause Notice in the matter of Spice Islands Industries Limited",
-      "published": "07 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/ex-parte-interim-order-cum-show-cause-notice-in-the-matter-of-spice-islands-industries-limited_106115.html",
-      "company": "Ex-Parte Interim Order-cum-Show Cause Notice in the matter of Spice Islands Industries Limited",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "935acf912a00",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Adjudication order in the matter of trading activities of Jatesh Jain suspected to be front running the trades of Big Client",
-      "published": "07 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/adjudication-order-in-the-matter-of-trading-activities-of-jatesh-jain-suspected-to-be-front-running-the-trades-of-big-client_106114.html",
-      "company": "Adjudication order in the matter of trading activities of Jatesh Jain suspected to be front running the trades of Big Client",
-      "documents": [],
-      "class": "other",
-      "label": "regulator's circular or order",
-      "classified_by": "rule",
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "14c52bde6d82",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Release Order dated December 07, 2026 issued under RC No. 4382 of 2021 drawn against Ankit Yarns Limited in the matter of Failure to obtain SCORES authentication and redress investor grievances.",
-      "published": "07 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-07-2026-issued-under-rc-no-4382-of-2021-drawn-against-ankit-yarns-limited-in-the-matter-of-failure-to-obtain-scores-authentication-and-redress-investor-grievances-_106112.html",
-      "company": "Release Order dated December 07, 2026 issued under RC No. 4382 of 2021 drawn against Ankit Yarns Limited in the matter of Failure to obtain SCORES authentication and redress investor grievances.",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "362534c03cd5",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Certificate of Completion issued under RC No. 4382 of 2021 drawn against Ankit Yarns Limited in the matter of Failure to obtain SCORES authentication and redress investor grievances.",
-      "published": "07 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/certificate-of-completion-issued-under-rc-no-4382-of-2021-drawn-against-ankit-yarns-limited-in-the-matter-of-failure-to-obtain-scores-authentication-and-redress-investor-grievances-_106106.html",
-      "company": "Certificate of Completion issued under RC No. 4382 of 2021 drawn against Ankit Yarns Limited in the matter of Failure to obtain SCORES authentication and redress investor grievances.",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "bf956f677357",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "SETTLEMENT ORDER In respect of Summary Settlement Applications In the matter of Karnataka Information Technology Venture Capital Fund",
-      "published": "04 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-respect-of-summary-settlement-applications-in-the-matter-of-karnataka-information-technology-venture-capital-fund_106158.html",
-      "company": "SETTLEMENT ORDER In respect of Summary Settlement Applications In the matter of Karnataka Information Technology Venture Capital Fund",
-      "documents": [],
-      "class": "other",
-      "label": "regulator's circular or order",
-      "classified_by": "rule",
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "01a1cdfd4fef",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Settlement Order in the matter of Trafiksol ITS Technologies Limited",
-      "published": "04 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-trafiksol-its-technologies-limited_106138.html",
-      "company": "Settlement Order in the matter of Trafiksol ITS Technologies Limited",
-      "documents": [],
-      "class": "other",
-      "label": "regulator's circular or order",
-      "classified_by": "rule",
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "c66dc8b47fa7",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Appeal No. 7172 of 2026 filed by Chander  Mohan  Mehra",
-      "published": "04 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207172%20of%202026_p.pdf",
-      "company": "Appeal No. 7172 of 2026 filed by Chander  Mohan  Mehra",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
       "id": "ad23d83cb167",
       "source": "sebi_drhp",
       "source_name": "SEBI · Draft offer documents filed with SEBI",
@@ -2565,8 +2607,7 @@
       "event_type": null,
       "supported": false,
       "event_id": null,
-      "error": null,
-      "event_documents": []
+      "error": null
     },
     {
       "id": "157b95d34923",
@@ -3202,7 +3243,87 @@
       "items": [
         "c594acd420a2"
       ],
-      "status": "updated"
+      "status": "unchanged"
+    },
+    {
+      "event_id": "sillverton_industries_limited_ipo_202612",
+      "event_type": "ipo",
+      "company": "Sillverton Industries Limited",
+      "documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796988474377.pdf",
+          "doc_type": "rhp",
+          "note": "Sillverton Industries Limited - RHP",
+          "from_class": "ipo_rhp"
+        }
+      ],
+      "processable": true,
+      "missing": "",
+      "file": "events/auto/sillverton_industries_limited_ipo_202612.json",
+      "items": [
+        "f03524651666"
+      ],
+      "status": "created"
+    },
+    {
+      "event_id": "appl_containers_limited_ipo_202612",
+      "event_type": "ipo",
+      "company": "APPL Containers Limited",
+      "documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796980920845.pdf",
+          "doc_type": "rhp",
+          "note": "APPL Containers Limited - RHP",
+          "from_class": "ipo_rhp"
+        }
+      ],
+      "processable": true,
+      "missing": "",
+      "file": "events/auto/appl_containers_limited_ipo_202612.json",
+      "items": [
+        "7f97c7d381c5"
+      ],
+      "status": "created"
+    },
+    {
+      "event_id": "svatantra_microfin_limited_ipo_202612",
+      "event_type": "ipo",
+      "company": "Svatantra Microfin Limited",
+      "documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796980663611.pdf",
+          "doc_type": "rhp",
+          "note": "Svatantra Microfin Limited - RHP",
+          "from_class": "ipo_rhp"
+        }
+      ],
+      "processable": true,
+      "missing": "",
+      "file": "events/auto/svatantra_microfin_limited_ipo_202612.json",
+      "items": [
+        "d928734aa930"
+      ],
+      "status": "created"
+    },
+    {
+      "event_id": "veritas_finance_limited_ipo_202612",
+      "event_type": "ipo",
+      "company": "Veritas Finance Limited",
+      "documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796963161800.pdf",
+          "doc_type": "rhp",
+          "note": "Veritas Finance Limited - RHP",
+          "from_class": "ipo_rhp"
+        }
+      ],
+      "processable": true,
+      "missing": "",
+      "file": "events/auto/veritas_finance_limited_ipo_202612.json",
+      "items": [
+        "ab2e7f2e8532"
+      ],
+      "status": "created"
     }
   ],
   "counts": {
@@ -3216,18 +3337,18 @@
       "sebi_drhp": 25
     },
     "per_class": {
-      "ipo_rhp": 20,
-      "other": 32,
+      "ipo_rhp": 21,
+      "other": 29,
       "price_band_ad": 1,
       "ipo_prospectus": 25,
       "buyback_public_announcement": 2,
-      "outside the window": 49,
+      "outside the window": 51,
       "ipo_coming": 25
     },
-    "events": 11,
+    "events": 15,
     "events_by_status": {
-      "unchanged": 10,
-      "updated": 1
+      "unchanged": 11,
+      "created": 4
     },
     "sources_failed": []
   }
