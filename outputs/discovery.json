@@ -1,7 +1,7 @@
 {
-  "refreshed_at": "2026-12-13T16:31:55+00:00",
+  "refreshed_at": "2026-12-14T17:54:40+00:00",
   "since_days": 7.0,
-  "window_start": "2026-12-06",
+  "window_start": "2026-12-07",
   "sources": [
     {
       "id": "sebi_rhp",
@@ -12,7 +12,7 @@
       "items": 24,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-13T16:31:55+00:00"
+      "checked_at": "2026-12-14T17:54:40+00:00"
     },
     {
       "id": "sebi_prospectus",
@@ -23,7 +23,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-13T16:31:55+00:00"
+      "checked_at": "2026-12-14T17:54:40+00:00"
     },
     {
       "id": "sebi_buyback_tender",
@@ -34,7 +34,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-13T16:31:55+00:00"
+      "checked_at": "2026-12-14T17:54:40+00:00"
     },
     {
       "id": "sebi_takeover_lof",
@@ -45,7 +45,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-13T16:31:55+00:00"
+      "checked_at": "2026-12-14T17:54:40+00:00"
     },
     {
       "id": "sebi_rss",
@@ -56,7 +56,7 @@
       "items": 30,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-13T16:31:55+00:00"
+      "checked_at": "2026-12-14T17:54:40+00:00"
     },
     {
       "id": "nse_rss",
@@ -66,7 +66,7 @@
       "reason": "Off by NSE's Terms of Use: \"User is prohibited to conduct any systematic or automated data collection activities (including scraping, data mining, data extraction and data harvesting) on or in relation to our Website\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-13T16:31:55+00:00"
+      "checked_at": "2026-12-14T17:54:40+00:00"
     },
     {
       "id": "bse_rss",
@@ -76,7 +76,7 @@
       "reason": "Off by BSE's disclaimer: \"Any reproduction, redistribution or transmission, for consideration or otherwise, of any such information contained in the Website is strictly prohibited\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-13T16:31:55+00:00"
+      "checked_at": "2026-12-14T17:54:40+00:00"
     },
     {
       "id": "sebi_drhp",
@@ -87,10 +87,116 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-13T16:31:55+00:00"
+      "checked_at": "2026-12-14T17:54:40+00:00"
     }
   ],
   "items": [
+    {
+      "id": "ec4020a04544",
+      "source": "sebi_rhp",
+      "source_name": "SEBI · Red herring documents filed with ROC",
+      "title": "Carlsberg India Limited - RHP",
+      "published": "Dec 14, 2026",
+      "published_iso": "2026-12-14",
+      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/carlsberg-india-limited-rhp_106262.html",
+      "company": "Carlsberg India Limited",
+      "documents": [
+        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797245667057.pdf",
+        "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Carlsberg%20India%20Limited%20-%20AP_p.pdf"
+      ],
+      "class": "ipo_rhp",
+      "label": "IPO red herring prospectus",
+      "classified_by": "rule",
+      "event_type": "ipo",
+      "supported": true,
+      "event_id": "carlsberg_india_limited_ipo_202612",
+      "error": null,
+      "event_documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797245667057.pdf",
+          "doc_type": "rhp",
+          "note": "Carlsberg India Limited - RHP",
+          "from_class": "ipo_rhp"
+        }
+      ]
+    },
+    {
+      "id": "b5b8ebf74cde",
+      "source": "sebi_rhp",
+      "source_name": "SEBI · Red herring documents filed with ROC",
+      "title": "Hotel Polo Towers Limited - RHP",
+      "published": "Dec 14, 2026",
+      "published_iso": "2026-12-14",
+      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/hotel-polo-towers-limited-rhp_106258.html",
+      "company": "Hotel Polo Towers Limited",
+      "documents": [
+        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797232909370.pdf",
+        "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Hotel%20Polo%20Towers%20Limited-p_p.pdf"
+      ],
+      "class": "ipo_rhp",
+      "label": "IPO red herring prospectus",
+      "classified_by": "rule",
+      "event_type": "ipo",
+      "supported": true,
+      "event_id": "hotel_polo_towers_limited_ipo_202612",
+      "error": null,
+      "event_documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797232909370.pdf",
+          "doc_type": "rhp",
+          "note": "Hotel Polo Towers Limited - RHP",
+          "from_class": "ipo_rhp"
+        }
+      ]
+    },
+    {
+      "id": "60f40593386f",
+      "source": "sebi_rhp",
+      "source_name": "SEBI · Red herring documents filed with ROC",
+      "title": "UJIN PHARMA LIMITED - RHP",
+      "published": "Dec 11, 2026",
+      "published_iso": "2026-12-11",
+      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/ujin-pharma-limited-rhp_106261.html",
+      "company": "UJIN PHARMA LIMITED",
+      "documents": [
+        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797245465831.pdf",
+        "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/UJIN%20PHARMA%20LIMITED%20-%20AP_p.pdf"
+      ],
+      "class": "ipo_rhp",
+      "label": "IPO red herring prospectus",
+      "classified_by": "rule",
+      "event_type": "ipo",
+      "supported": true,
+      "event_id": "ujin_pharma_limited_ipo_202612",
+      "error": null,
+      "event_documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797245465831.pdf",
+          "doc_type": "rhp",
+          "note": "UJIN PHARMA LIMITED - RHP",
+          "from_class": "ipo_rhp"
+        }
+      ]
+    },
+    {
+      "id": "058abea42abb",
+      "source": "sebi_rhp",
+      "source_name": "SEBI · Red herring documents filed with ROC",
+      "title": "Atomberg Technologies Limited - Addendum to RHP",
+      "published": "Dec 11, 2026",
+      "published_iso": "2026-12-11",
+      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/atomberg-technologies-limited-addendum-to-rhp_106257.html",
+      "company": "Atomberg Technologies Limited",
+      "documents": [],
+      "class": "other",
+      "label": "addendum to offer document",
+      "classified_by": "rule",
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null,
+      "event_documents": []
+    },
     {
       "id": "f03524651666",
       "source": "sebi_rhp",
@@ -273,25 +379,14 @@
       "published_iso": "2026-12-06",
       "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/oravel-stays-limited-rhp_106105.html",
       "company": "Oravel Stays Limited",
-      "documents": [
-        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796628228140.PDF",
-        "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Oravel%20Stays%20Limited%20-%20Abridged%20Prospectus_p.pdf"
-      ],
+      "documents": [],
       "class": "ipo_rhp",
       "label": "IPO red herring prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
-      "event_id": "oravel_stays_limited_ipo_202612",
-      "error": null,
-      "event_documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796628228140.PDF",
-          "doc_type": "rhp",
-          "note": "Oravel Stays Limited - RHP",
-          "from_class": "ipo_rhp"
-        }
-      ]
+      "event_id": null,
+      "error": null
     },
     {
       "id": "208208deb8b7",
@@ -528,76 +623,60 @@
       "error": null
     },
     {
-      "id": "0dfa4a2f7372",
-      "source": "sebi_rhp",
-      "source_name": "SEBI · Red herring documents filed with ROC",
-      "title": "SFC Environmental Technologies Ltd. - Addendum to RHP",
-      "published": "Oct 26, 2026",
-      "published_iso": "2026-10-26",
-      "link": "https://www.sebi.gov.in/filings/public-issues/oct-2026/sfc-environmental-technologies-ltd-addendum-to-rhp_105430.html",
-      "company": "SFC Environmental Technologies Ltd",
-      "documents": [],
-      "class": "other",
-      "label": "addendum to offer document",
-      "classified_by": "rule",
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "c598f3db753e",
-      "source": "sebi_rhp",
-      "source_name": "SEBI · Red herring documents filed with ROC",
-      "title": "BLS Polymers Limited - Addendum to RHP and Price Band",
-      "published": "Oct 26, 2026",
-      "published_iso": "2026-10-26",
-      "link": "https://www.sebi.gov.in/filings/public-issues/oct-2026/bls-polymers-limited-addendum-to-rhp-and-price-band_105419.html",
-      "company": "BLS Polymers Limited",
-      "documents": [],
-      "class": "price_band_ad",
-      "label": "Price band",
+      "id": "b6561f3a2221",
+      "source": "sebi_prospectus",
+      "source_name": "SEBI · Final offer documents filed with ROC",
+      "title": "TMC TRANSFORMERS (INDIA) LIMITED - Prospectus",
+      "published": "Dec 14, 2026",
+      "published_iso": "2026-12-14",
+      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/tmc-transformers-india-limited-prospectus_106264.html",
+      "company": "TMC TRANSFORMERS (INDIA) LIMITED",
+      "documents": [
+        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797245807314.pdf"
+      ],
+      "class": "ipo_prospectus",
+      "label": "IPO prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
-      "event_id": null,
-      "error": null
+      "event_id": "tmc_transformers_india_limited_ipo_202612",
+      "error": null,
+      "event_documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797245807314.pdf",
+          "doc_type": "prospectus",
+          "note": "TMC TRANSFORMERS (INDIA) LIMITED - Prospectus",
+          "from_class": "ipo_prospectus"
+        }
+      ]
     },
     {
-      "id": "32a748025fec",
-      "source": "sebi_rhp",
-      "source_name": "SEBI · Red herring documents filed with ROC",
-      "title": "SFC Environmental Technologies Ltd.- RHP",
-      "published": "Oct 22, 2026",
-      "published_iso": "2026-10-22",
-      "link": "https://www.sebi.gov.in/filings/public-issues/oct-2026/sfc-environmental-technologies-ltd-rhp_105380.html",
-      "company": "SFC Environmental Technologies Ltd",
-      "documents": [],
-      "class": "ipo_rhp",
-      "label": "IPO red herring prospectus",
+      "id": "8f0d094ba912",
+      "source": "sebi_prospectus",
+      "source_name": "SEBI · Final offer documents filed with ROC",
+      "title": "InCred Holdings Limited - Prospectus",
+      "published": "Dec 11, 2026",
+      "published_iso": "2026-12-11",
+      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/incred-holdings-limited-prospectus_106260.html",
+      "company": "InCred Holdings Limited",
+      "documents": [
+        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797245048031.pdf"
+      ],
+      "class": "ipo_prospectus",
+      "label": "IPO prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "e5b281104eb5",
-      "source": "sebi_rhp",
-      "source_name": "SEBI · Red herring documents filed with ROC",
-      "title": "BOMBAY COATED AND SPECIAL STEELS LIMITED- RHP",
-      "published": "Oct 21, 2026",
-      "published_iso": "2026-10-21",
-      "link": "https://www.sebi.gov.in/filings/public-issues/oct-2026/bombay-coated-and-special-steels-limited-rhp_105447.html",
-      "company": "BOMBAY COATED AND SPECIAL STEELS LIMITED",
-      "documents": [],
-      "class": "ipo_rhp",
-      "label": "IPO red herring prospectus",
-      "classified_by": "rule",
-      "event_type": "ipo",
-      "supported": true,
-      "event_id": null,
-      "error": null
+      "event_id": "incred_holding_limited_ipo_202612",
+      "error": null,
+      "event_documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797245048031.pdf",
+          "doc_type": "prospectus",
+          "note": "InCred Holdings Limited - Prospectus",
+          "from_class": "ipo_prospectus"
+        }
+      ]
     },
     {
       "id": "c594acd420a2",
@@ -1044,42 +1123,6 @@
       "published_iso": "2026-10-01",
       "link": "https://www.sebi.gov.in/filings/public-issues/oct-2026/srit-india-limited-prospectus_104852.html",
       "company": "SRIT India Limited",
-      "documents": [],
-      "class": "ipo_prospectus",
-      "label": "IPO prospectus",
-      "classified_by": "rule",
-      "event_type": "ipo",
-      "supported": true,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "be5181712f06",
-      "source": "sebi_prospectus",
-      "source_name": "SEBI · Final offer documents filed with ROC",
-      "title": "A ONE Steels Limited - Prospectus",
-      "published": "Oct 01, 2026",
-      "published_iso": "2026-10-01",
-      "link": "https://www.sebi.gov.in/filings/public-issues/oct-2026/a-one-steels-limited-prospectus_104844.html",
-      "company": "A ONE Steels Limited",
-      "documents": [],
-      "class": "ipo_prospectus",
-      "label": "IPO prospectus",
-      "classified_by": "rule",
-      "event_type": "ipo",
-      "supported": true,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "177ac5a23b3d",
-      "source": "sebi_prospectus",
-      "source_name": "SEBI · Final offer documents filed with ROC",
-      "title": "Adroit Industries (India) Limited - Prospectus",
-      "published": "Sep 30, 2026",
-      "published_iso": "2026-09-30",
-      "link": "https://www.sebi.gov.in/filings/public-issues/sep-2026/adroit-industries-india-limited-prospectus_104835.html",
-      "company": "Adroit Industries (India) Limited",
       "documents": [],
       "class": "ipo_prospectus",
       "label": "IPO prospectus",
@@ -2012,6 +2055,78 @@
       "error": null
     },
     {
+      "id": "4c63d2fd5ae0",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Settlement Order in the matter of Axis Securities Limited",
+      "published": "14 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-axis-securities-limited_106279.html",
+      "company": "Settlement Order in the matter of Axis Securities Limited",
+      "documents": [],
+      "class": "other",
+      "label": "regulator's circular or order",
+      "classified_by": "rule",
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "68bfa2b35e86",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Appeal No. 7186 of 2026 filed by Keshav",
+      "published": "14 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7186-of-2026-filed-by-keshav_106273.html",
+      "company": "Appeal No. 7186 of 2026 filed by Keshav",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "779ba3a64aaa",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Appeal No. 7185 of 2026 filed by Radheshyam Kusawaha",
+      "published": "14 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7185-of-2026-filed-by-radheshyam-kusawaha_106271.html",
+      "company": "Appeal No. 7185 of 2026 filed by Radheshyam Kusawaha",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "356ecaad734a",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Settlement Order in the matter of PL Capital Markets Private Limited",
+      "published": "14 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-pl-capital-markets-private-limited_106259.html",
+      "company": "Settlement Order in the matter of PL Capital Markets Private Limited",
+      "documents": [],
+      "class": "other",
+      "label": "regulator's circular or order",
+      "classified_by": "rule",
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
       "id": "bfb068305413",
       "source": "sebi_rss",
       "source_name": "SEBI · RSS",
@@ -2480,78 +2595,6 @@
       "error": null
     },
     {
-      "id": "cac87747e813",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "SEBI and WhatsApp strengthen collaboration on investment scams awareness; WhatsApp launches Scam Alert",
-      "published": "08 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-and-whatsapp-strengthen-collaboration-on-investment-scams-awareness-whatsapp-launches-scam-alert_106149.html",
-      "company": "SEBI and WhatsApp strengthen collaboration on investment scams awareness; WhatsApp launches Scam Alert",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "4ff428181253",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "SEBI holds interaction with CSR Heads to promote participation in the SSE Framework",
-      "published": "08 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-holds-interaction-with-csr-heads-to-promote-participation-in-the-sse-framework_106147.html",
-      "company": "SEBI holds interaction with CSR Heads to promote participation in the SSE Framework",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "9cf26d388c6f",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Completion of Recovery Certificate No. 8963 of 2025 dated December 01, 2025 issued to Nitin Kumar Garg [Defaulter] (PAN: AIXPG1991K) in the matter of suspected insider trading activity of certain entities in the scrip of M/s Nucleus Software Exports Limited.",
-      "published": "08 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/completion-of-recovery-certificate-no-8963-of-2025-dated-december-01-2025-issued-to-nitin-kumar-garg-defaulter-pan-aixpg1991k-in-the-matter-of-suspected-insider-trading-activity-of-certain-enti-_106145.html",
-      "company": "Completion of Recovery Certificate No. 8963 of 2025 dated December 01, 2025 issued to Nitin Kumar Garg [Defaulter] (PAN: AIXPG1991K) in the matter of suspected insider trading activity of certain entities in the scrip of M/s Nucleus Software Exports Limited.",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "472285375422",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Notice of Demand under Recovery Certificate number 9333 of 2026 dated December 08, 2026, issued to Madhukar Dubey its proprietorship firm viz Alliance Traders N V Sales Corporation A One Furniture Magnum Industrial (PAN: AIJPD7329J) [Defaulter] in the matter of IPO of Channel Nine Entertainment Ltd: under Recovery Certificate No. 9333 of 2026.",
-      "published": "08 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-under-recovery-certificate-number-9333-of-2026-dated-december-08-2026-issued-to-madhukar-dubey-its-proprietorship-firm-viz-alliance-traders-n-v-sales-corporation-a-one-furniture-mag-_106143.html",
-      "company": "Notice of Demand under Recovery Certificate number 9333 of 2026 dated December 08, 2026, issued to Madhukar Dubey its proprietorship firm viz Alliance Traders N V Sales Corporation A One Furniture Magnum Industrial (PAN: AIJPD7329J) [Defaulter] in the matter of IPO of Channel Nine Entertainment Ltd: under Recovery Certificate No. 9333 of 2026.",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
       "id": "ad23d83cb167",
       "source": "sebi_drhp",
       "source_name": "SEBI · Draft offer documents filed with SEBI",
@@ -3005,26 +3048,6 @@
   ],
   "events": [
     {
-      "event_id": "oravel_stays_limited_ipo_202612",
-      "event_type": "ipo",
-      "company": "Oravel Stays Limited",
-      "documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796628228140.PDF",
-          "doc_type": "rhp",
-          "note": "Oravel Stays Limited - RHP",
-          "from_class": "ipo_rhp"
-        }
-      ],
-      "processable": true,
-      "missing": "",
-      "file": "events/auto/oravel_stays_limited_ipo_202612.json",
-      "items": [
-        "3483f602d86c"
-      ],
-      "status": "unchanged"
-    },
-    {
       "event_id": "atomberg_technologies_limited_ipo_202612",
       "event_type": "ipo",
       "company": "Atomberg Technologies Limited",
@@ -3185,6 +3208,26 @@
       "status": "unchanged"
     },
     {
+      "event_id": "ujin_pharma_limited_ipo_202612",
+      "event_type": "ipo",
+      "company": "UJIN PHARMA LIMITED",
+      "documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797245465831.pdf",
+          "doc_type": "rhp",
+          "note": "UJIN PHARMA LIMITED - RHP",
+          "from_class": "ipo_rhp"
+        }
+      ],
+      "processable": true,
+      "missing": "",
+      "file": "events/auto/ujin_pharma_limited_ipo_202612.json",
+      "items": [
+        "60f40593386f"
+      ],
+      "status": "created"
+    },
+    {
       "event_id": "sillverton_industries_limited_ipo_202612",
       "event_type": "ipo",
       "company": "Sillverton Industries Limited",
@@ -3263,6 +3306,86 @@
         "ab2e7f2e8532"
       ],
       "status": "unchanged"
+    },
+    {
+      "event_id": "incred_holding_limited_ipo_202612",
+      "event_type": "ipo",
+      "company": "InCred Holdings Limited",
+      "documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797245048031.pdf",
+          "doc_type": "prospectus",
+          "note": "InCred Holdings Limited - Prospectus",
+          "from_class": "ipo_prospectus"
+        }
+      ],
+      "processable": true,
+      "missing": "",
+      "file": "events/auto/incred_holding_limited_ipo_202612.json",
+      "items": [
+        "8f0d094ba912"
+      ],
+      "status": "created"
+    },
+    {
+      "event_id": "carlsberg_india_limited_ipo_202612",
+      "event_type": "ipo",
+      "company": "Carlsberg India Limited",
+      "documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797245667057.pdf",
+          "doc_type": "rhp",
+          "note": "Carlsberg India Limited - RHP",
+          "from_class": "ipo_rhp"
+        }
+      ],
+      "processable": true,
+      "missing": "",
+      "file": "events/auto/carlsberg_india_limited_ipo_202612.json",
+      "items": [
+        "ec4020a04544"
+      ],
+      "status": "created"
+    },
+    {
+      "event_id": "hotel_polo_towers_limited_ipo_202612",
+      "event_type": "ipo",
+      "company": "Hotel Polo Towers Limited",
+      "documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797232909370.pdf",
+          "doc_type": "rhp",
+          "note": "Hotel Polo Towers Limited - RHP",
+          "from_class": "ipo_rhp"
+        }
+      ],
+      "processable": true,
+      "missing": "",
+      "file": "events/auto/hotel_polo_towers_limited_ipo_202612.json",
+      "items": [
+        "b5b8ebf74cde"
+      ],
+      "status": "created"
+    },
+    {
+      "event_id": "tmc_transformers_india_limited_ipo_202612",
+      "event_type": "ipo",
+      "company": "TMC TRANSFORMERS (INDIA) LIMITED",
+      "documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797245807314.pdf",
+          "doc_type": "prospectus",
+          "note": "TMC TRANSFORMERS (INDIA) LIMITED - Prospectus",
+          "from_class": "ipo_prospectus"
+        }
+      ],
+      "processable": true,
+      "missing": "",
+      "file": "events/auto/tmc_transformers_india_limited_ipo_202612.json",
+      "items": [
+        "b6561f3a2221"
+      ],
+      "status": "created"
     }
   ],
   "counts": {
@@ -3276,17 +3399,17 @@
       "sebi_drhp": 25
     },
     "per_class": {
-      "ipo_rhp": 21,
-      "other": 29,
-      "price_band_ad": 1,
+      "ipo_rhp": 22,
+      "other": 31,
       "ipo_prospectus": 25,
       "buyback_public_announcement": 2,
-      "outside the window": 51,
+      "outside the window": 49,
       "ipo_coming": 25
     },
-    "events": 13,
+    "events": 17,
     "events_by_status": {
-      "unchanged": 13
+      "unchanged": 12,
+      "created": 5
     },
     "sources_failed": []
   }
