@@ -1,7 +1,7 @@
 {
-  "refreshed_at": "2026-12-14T17:54:40+00:00",
+  "refreshed_at": "2026-12-15T22:00:35+00:00",
   "since_days": 7.0,
-  "window_start": "2026-12-07",
+  "window_start": "2026-12-08",
   "sources": [
     {
       "id": "sebi_rhp",
@@ -12,7 +12,7 @@
       "items": 24,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-14T17:54:40+00:00"
+      "checked_at": "2026-12-15T22:00:35+00:00"
     },
     {
       "id": "sebi_prospectus",
@@ -23,7 +23,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-14T17:54:40+00:00"
+      "checked_at": "2026-12-15T22:00:35+00:00"
     },
     {
       "id": "sebi_buyback_tender",
@@ -34,7 +34,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-14T17:54:40+00:00"
+      "checked_at": "2026-12-15T22:00:35+00:00"
     },
     {
       "id": "sebi_takeover_lof",
@@ -45,7 +45,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-14T17:54:40+00:00"
+      "checked_at": "2026-12-15T22:00:35+00:00"
     },
     {
       "id": "sebi_rss",
@@ -56,7 +56,7 @@
       "items": 30,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-14T17:54:40+00:00"
+      "checked_at": "2026-12-15T22:00:35+00:00"
     },
     {
       "id": "nse_rss",
@@ -66,7 +66,7 @@
       "reason": "Off by NSE's Terms of Use: \"User is prohibited to conduct any systematic or automated data collection activities (including scraping, data mining, data extraction and data harvesting) on or in relation to our Website\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-14T17:54:40+00:00"
+      "checked_at": "2026-12-15T22:00:35+00:00"
     },
     {
       "id": "bse_rss",
@@ -76,7 +76,7 @@
       "reason": "Off by BSE's disclaimer: \"Any reproduction, redistribution or transmission, for consideration or otherwise, of any such information contained in the Website is strictly prohibited\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-14T17:54:40+00:00"
+      "checked_at": "2026-12-15T22:00:35+00:00"
     },
     {
       "id": "sebi_drhp",
@@ -87,10 +87,39 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-14T17:54:40+00:00"
+      "checked_at": "2026-12-15T22:00:35+00:00"
     }
   ],
   "items": [
+    {
+      "id": "3e6346f73374",
+      "source": "sebi_rhp",
+      "source_name": "SEBI · Red herring documents filed with ROC",
+      "title": "Anjali LabTech Limited - RHP",
+      "published": "Dec 15, 2026",
+      "published_iso": "2026-12-15",
+      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/anjali-labtech-limited-rhp_106285.html",
+      "company": "Anjali LabTech Limited",
+      "documents": [
+        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797332001156.PDF",
+        "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Anjali%20LabTech%20Limited-p_p.PDF"
+      ],
+      "class": "ipo_rhp",
+      "label": "IPO red herring prospectus",
+      "classified_by": "rule",
+      "event_type": "ipo",
+      "supported": true,
+      "event_id": "anjali_labtech_limited_ipo_202612",
+      "error": null,
+      "event_documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797332001156.PDF",
+          "doc_type": "rhp",
+          "note": "Anjali LabTech Limited - RHP",
+          "from_class": "ipo_rhp"
+        }
+      ]
+    },
     {
       "id": "ec4020a04544",
       "source": "sebi_rhp",
@@ -350,25 +379,14 @@
       "published_iso": "2026-12-07",
       "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/atomberg-technologies-limited-rhp_91873.html",
       "company": "Atomberg Technologies Limited",
-      "documents": [
-        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796617177892.pdf",
-        "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Atomberg%20Technologies%20Limited-p_p.pdf"
-      ],
+      "documents": [],
       "class": "ipo_rhp",
       "label": "IPO red herring prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
-      "event_id": "atomberg_technologies_limited_ipo_202612",
-      "error": null,
-      "event_documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796617177892.pdf",
-          "doc_type": "rhp",
-          "note": "Atomberg Technologies Limited – RHP",
-          "from_class": "ipo_rhp"
-        }
-      ]
+      "event_id": null,
+      "error": null
     },
     {
       "id": "3483f602d86c",
@@ -605,24 +623,6 @@
       "error": null
     },
     {
-      "id": "548de7f80191",
-      "source": "sebi_rhp",
-      "source_name": "SEBI · Red herring documents filed with ROC",
-      "title": "Crystal Crop Protection Limited– RHP",
-      "published": "Nov 12, 2026",
-      "published_iso": "2026-11-12",
-      "link": "https://www.sebi.gov.in/filings/public-issues/nov-2026/crystal-crop-protection-limited-rhp_105734.html",
-      "company": "Crystal Crop Protection Limited",
-      "documents": [],
-      "class": "ipo_rhp",
-      "label": "IPO red herring prospectus",
-      "classified_by": "rule",
-      "event_type": "ipo",
-      "supported": true,
-      "event_id": null,
-      "error": null
-    },
-    {
       "id": "b6561f3a2221",
       "source": "sebi_prospectus",
       "source_name": "SEBI · Final offer documents filed with ROC",
@@ -743,24 +743,14 @@
       "published_iso": "2026-12-07",
       "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/encube-ethicals-limited-prospectus_106128.html",
       "company": "Encube Ethicals Limited",
-      "documents": [
-        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796710017720.pdf"
-      ],
+      "documents": [],
       "class": "ipo_prospectus",
       "label": "IPO prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
-      "event_id": "encube_ethicals_limited_ipo_202612",
-      "error": null,
-      "event_documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796710017720.pdf",
-          "doc_type": "prospectus",
-          "note": "Encube Ethicals Limited– Prospectus",
-          "from_class": "ipo_prospectus"
-        }
-      ]
+      "event_id": null,
+      "error": null
     },
     {
       "id": "38635f5deb2f",
@@ -771,24 +761,14 @@
       "published_iso": "2026-12-07",
       "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/swara-baby-products-limited-prospectus_91083.html",
       "company": "SWARA BABY PRODUCTS LIMITED",
-      "documents": [
-        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796616919432.pdf"
-      ],
+      "documents": [],
       "class": "ipo_prospectus",
       "label": "IPO prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
-      "event_id": "swara_baby_products_limited_ipo_202612",
-      "error": null,
-      "event_documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796616919432.pdf",
-          "doc_type": "prospectus",
-          "note": "SWARA BABY PRODUCTS LIMITED - Prospectus",
-          "from_class": "ipo_prospectus"
-        }
-      ]
+      "event_id": null,
+      "error": null
     },
     {
       "id": "97d024b16d07",
@@ -1169,24 +1149,14 @@
       "published_iso": "2026-12-07",
       "link": "https://www.sebi.gov.in/filings/buybacks/dec-2026/bluechip-tex-industries-limited_106134.html",
       "company": "Bluechip Tex Industries Limited",
-      "documents": [
-        "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Bluechip%20Tex%20Industries%20Limited-pa_p.pdf"
-      ],
-      "class": "buyback_public_announcement",
-      "label": "Buyback public announcement",
-      "classified_by": "documents",
-      "event_type": "buyback",
-      "supported": true,
-      "event_id": "bluechip_tex_industries_limited_buyback_202612",
-      "error": null,
-      "event_documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Bluechip%20Tex%20Industries%20Limited-pa_p.pdf",
-          "doc_type": "public_announcement",
-          "note": "Bluechip Tex Industries Limited",
-          "from_class": "buyback_public_announcement"
-        }
-      ]
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": "pending documents",
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
     },
     {
       "id": "2cd9489d95cb",
@@ -1603,6 +1573,25 @@
       "error": null
     },
     {
+      "id": "fac665fa0cfa",
+      "source": "sebi_takeover_lof",
+      "source_name": "SEBI · Takeovers: letters of offer",
+      "title": "Fabino Enterprises Limited",
+      "published": "Dec 15, 2026",
+      "published_iso": "2026-12-15",
+      "link": "https://www.sebi.gov.in/filings/takeovers/dec-2026/fabino-enterprises-limited_106283.html",
+      "company": "Fabino Enterprises Limited",
+      "documents": [],
+      "class": "other",
+      "label": "takeover open offer",
+      "classified_by": "source",
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null,
+      "event_documents": []
+    },
+    {
       "id": "6d0e44d716ac",
       "source": "sebi_takeover_lof",
       "source_name": "SEBI · Takeovers: letters of offer",
@@ -1618,8 +1607,7 @@
       "event_type": null,
       "supported": false,
       "event_id": null,
-      "error": null,
-      "event_documents": []
+      "error": null
     },
     {
       "id": "80f11a3160ec",
@@ -1637,8 +1625,7 @@
       "event_type": null,
       "supported": false,
       "event_id": null,
-      "error": null,
-      "event_documents": []
+      "error": null
     },
     {
       "id": "d0c609bcf1a3",
@@ -2037,18 +2024,72 @@
       "error": null
     },
     {
-      "id": "5aca591cf866",
-      "source": "sebi_takeover_lof",
-      "source_name": "SEBI · Takeovers: letters of offer",
-      "title": "Comrade Appliances Limited",
-      "published": "Oct 13, 2026",
-      "published_iso": "2026-10-13",
-      "link": "https://www.sebi.gov.in/filings/takeovers/oct-2026/comrade-appliances-limited_105246.html",
-      "company": "Comrade Appliances Limited",
+      "id": "c8a8293a98cf",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Review of Periodic Reporting format for Credit Rating Agencies",
+      "published": "15 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-periodic-reporting-format-for-credit-rating-agencies_106293.html",
+      "company": "Review of Periodic Reporting format for Credit Rating Agencies",
       "documents": [],
-      "class": "other",
-      "label": "takeover open offer",
-      "classified_by": "source",
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "c3a1fbfc331e",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Rationalisation and harmonisation of disclosures relating to executive remuneration by AMCs",
+      "published": "15 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/legal/circulars/dec-2026/rationalisation-and-harmonisation-of-disclosures-relating-to-executive-remuneration-by-amcs_106292.html",
+      "company": "Rationalisation and harmonisation of disclosures relating to executive remuneration by AMCs",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "ad755e5ab151",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Notice of Demand Issued under RC No. 9338 of 2026 drawn against- Avadhut Dinkar Sathe (BCSPS7915K) [“Defaulter”] in the matter of- Avadhut Sathe Trading Academy Private Limited",
+      "published": "15 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9338-of-2026-drawn-against-avadhut-dinkar-sathe-bcsps7915k-defaulter-in-the-matter-of-avadhut-sathe-trading-academy-private-limited_106291.html",
+      "company": "Notice of Demand Issued under RC No. 9338 of 2026 drawn against - Avadhut Dinkar Sathe (BCSPS7915K) [“Defaulter”] in the matter of",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "12f7a4d78f0a",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Notice of Demand Issued under RC No. 9337 of 2026 drawn against- Avadhut Sathe Trading Academy Private Limited (AATCA1675K) [“Defaulter”] in the matter of- Avadhut Sathe Trading Academy Private Limited",
+      "published": "15 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9337-of-2026-drawn-against-avadhut-sathe-trading-academy-private-limited-aatca1675k-defaulter-in-the-matter-of-avadhut-sathe-trading-academy-private-limite-_106289.html",
+      "company": "Notice of Demand Issued under RC No. 9337 of 2026 drawn against - Avadhut Sathe Trading Academy Private Limited (AATCA1675K) [“Defaulter”] in the matter of",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
       "event_type": null,
       "supported": false,
       "event_id": null,
@@ -2523,76 +2564,23 @@
       "error": null
     },
     {
-      "id": "9b8ccfa3e89e",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Extension of timelines for compliance with the implementation of Separate Business Unit and the revised Half Yearly Report submission.",
-      "published": "09 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Extension%20of%20timelines%20for%20compliance_p.pdf",
-      "company": "Extension of timelines for compliance with the implementation of Separate Business Unit and the revised Half Yearly Report submission.",
+      "id": "ea296269e2ee",
+      "source": "sebi_drhp",
+      "source_name": "SEBI · Draft offer documents filed with SEBI",
+      "title": "NEOLITE ZKW LIGHTINGS LIMITED - CORRIGENDUM TO DRHP",
+      "published": "Dec 12, 2026",
+      "published_iso": "2026-12-12",
+      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/neolite-zkw-lightings-limited-corrigendum-to-drhp_106288.html",
+      "company": "NEOLITE ZKW LIGHTINGS LIMITED",
       "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
+      "class": "ipo_coming",
+      "label": "IPO coming (draft filed)",
+      "classified_by": "source",
       "event_type": null,
       "supported": false,
       "event_id": null,
-      "error": null
-    },
-    {
-      "id": "80e990170425",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Appeal No. 7176 of 2026 filed by Amit Jain",
-      "published": "09 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207176%20of%202026%20filed%20by%20Amit%20Jain%20-420_p.pdf",
-      "company": "Appeal No. 7176 of 2026 filed by Amit Jain",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "d7f5caec6110",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Settlement Order In the matter of PL Capital Markets Private Limited",
-      "published": "09 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-pl-capital-markets-private-limited_106160.html",
-      "company": "Settlement Order In the matter of PL Capital Markets Private Limited",
-      "documents": [],
-      "class": "other",
-      "label": "regulator's circular or order",
-      "classified_by": "rule",
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "55bb40dbfcba",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Notice of Demand under Recovery Certificate No. 9334 of 2026 issued against Bhupal Nanavath (BYYPN2941Q) in the matter of Shares Bazaar Pvt. Ltd.- Research Analyst.",
-      "published": "08 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-under-recovery-certificate-no-9334-of-2026-issued-against-bhupal-nanavath-byypn2941q-in-the-matter-of-shares-bazaar-pvt-ltd-research-analyst-_106230.html",
-      "company": "Notice of Demand under Recovery Certificate No. 9334 of 2026 issued against Bhupal Nanavath (BYYPN2941Q) in the matter of Shares Bazaar Pvt. Ltd",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
+      "error": null,
+      "event_documents": []
     },
     {
       "id": "ad23d83cb167",
@@ -3026,107 +3014,9 @@
       "supported": false,
       "event_id": null,
       "error": null
-    },
-    {
-      "id": "5ab6e024094f",
-      "source": "sebi_drhp",
-      "source_name": "SEBI · Draft offer documents filed with SEBI",
-      "title": "Hunger Pangs Limited – DRHP",
-      "published": "Oct 21, 2026",
-      "published_iso": "2026-10-21",
-      "link": "https://www.sebi.gov.in/filings/public-issues/oct-2026/hunger-pangs-limited-drhp_105347.html",
-      "company": "Hunger Pangs Limited",
-      "documents": [],
-      "class": "ipo_coming",
-      "label": "IPO coming (draft filed)",
-      "classified_by": "source",
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
     }
   ],
   "events": [
-    {
-      "event_id": "atomberg_technologies_limited_ipo_202612",
-      "event_type": "ipo",
-      "company": "Atomberg Technologies Limited",
-      "documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796617177892.pdf",
-          "doc_type": "rhp",
-          "note": "Atomberg Technologies Limited – RHP",
-          "from_class": "ipo_rhp"
-        }
-      ],
-      "processable": true,
-      "missing": "",
-      "file": "events/auto/atomberg_technologies_limited_ipo_202612.json",
-      "items": [
-        "7fcfb7b20f26"
-      ],
-      "status": "unchanged"
-    },
-    {
-      "event_id": "encube_ethicals_limited_ipo_202612",
-      "event_type": "ipo",
-      "company": "Encube Ethicals Limited",
-      "documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796710017720.pdf",
-          "doc_type": "prospectus",
-          "note": "Encube Ethicals Limited– Prospectus",
-          "from_class": "ipo_prospectus"
-        }
-      ],
-      "processable": true,
-      "missing": "",
-      "file": "events/auto/encube_ethicals_limited_ipo_202612.json",
-      "items": [
-        "12628f4e58fd"
-      ],
-      "status": "unchanged"
-    },
-    {
-      "event_id": "swara_baby_products_limited_ipo_202612",
-      "event_type": "ipo",
-      "company": "SWARA BABY PRODUCTS LIMITED",
-      "documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796616919432.pdf",
-          "doc_type": "prospectus",
-          "note": "SWARA BABY PRODUCTS LIMITED - Prospectus",
-          "from_class": "ipo_prospectus"
-        }
-      ],
-      "processable": true,
-      "missing": "",
-      "file": "events/auto/swara_baby_products_limited_ipo_202612.json",
-      "items": [
-        "38635f5deb2f"
-      ],
-      "status": "unchanged"
-    },
-    {
-      "event_id": "bluechip_tex_industries_limited_buyback_202612",
-      "event_type": "buyback",
-      "company": "Bluechip Tex Industries Limited",
-      "documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Bluechip%20Tex%20Industries%20Limited-pa_p.pdf",
-          "doc_type": "public_announcement",
-          "note": "Bluechip Tex Industries Limited",
-          "from_class": "buyback_public_announcement"
-        }
-      ],
-      "processable": true,
-      "missing": "from the public announcement until the letter of offer arrives, if it prints buyback_terms, promoter_intention",
-      "file": "events/auto/bluechip_tex_industries_limited_buyback_202612.json",
-      "items": [
-        "63fede8ae402"
-      ],
-      "status": "unchanged"
-    },
     {
       "event_id": "social_worth_technologies_limited_ipo_202612",
       "event_type": "ipo",
@@ -3225,7 +3115,7 @@
       "items": [
         "60f40593386f"
       ],
-      "status": "created"
+      "status": "unchanged"
     },
     {
       "event_id": "sillverton_industries_limited_ipo_202612",
@@ -3325,7 +3215,7 @@
       "items": [
         "8f0d094ba912"
       ],
-      "status": "created"
+      "status": "unchanged"
     },
     {
       "event_id": "carlsberg_india_limited_ipo_202612",
@@ -3345,7 +3235,7 @@
       "items": [
         "ec4020a04544"
       ],
-      "status": "created"
+      "status": "unchanged"
     },
     {
       "event_id": "hotel_polo_towers_limited_ipo_202612",
@@ -3365,7 +3255,7 @@
       "items": [
         "b5b8ebf74cde"
       ],
-      "status": "created"
+      "status": "unchanged"
     },
     {
       "event_id": "tmc_transformers_india_limited_ipo_202612",
@@ -3385,6 +3275,26 @@
       "items": [
         "b6561f3a2221"
       ],
+      "status": "unchanged"
+    },
+    {
+      "event_id": "anjali_labtech_limited_ipo_202612",
+      "event_type": "ipo",
+      "company": "Anjali LabTech Limited",
+      "documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797332001156.PDF",
+          "doc_type": "rhp",
+          "note": "Anjali LabTech Limited - RHP",
+          "from_class": "ipo_rhp"
+        }
+      ],
+      "processable": true,
+      "missing": "",
+      "file": "events/auto/anjali_labtech_limited_ipo_202612.json",
+      "items": [
+        "3e6346f73374"
+      ],
       "status": "created"
     }
   ],
@@ -3400,16 +3310,16 @@
     },
     "per_class": {
       "ipo_rhp": 22,
-      "other": 31,
+      "other": 30,
       "ipo_prospectus": 25,
-      "buyback_public_announcement": 2,
-      "outside the window": 49,
+      "buyback_public_announcement": 1,
+      "outside the window": 51,
       "ipo_coming": 25
     },
-    "events": 17,
+    "events": 14,
     "events_by_status": {
-      "unchanged": 12,
-      "created": 5
+      "unchanged": 13,
+      "created": 1
     },
     "sources_failed": []
   }
