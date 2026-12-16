@@ -1,7 +1,7 @@
 {
-  "refreshed_at": "2026-12-15T22:00:35+00:00",
+  "refreshed_at": "2026-12-16T13:41:47+00:00",
   "since_days": 7.0,
-  "window_start": "2026-12-08",
+  "window_start": "2026-12-09",
   "sources": [
     {
       "id": "sebi_rhp",
@@ -12,7 +12,7 @@
       "items": 24,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-15T22:00:35+00:00"
+      "checked_at": "2026-12-16T13:41:47+00:00"
     },
     {
       "id": "sebi_prospectus",
@@ -23,7 +23,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-15T22:00:35+00:00"
+      "checked_at": "2026-12-16T13:41:47+00:00"
     },
     {
       "id": "sebi_buyback_tender",
@@ -34,7 +34,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-15T22:00:35+00:00"
+      "checked_at": "2026-12-16T13:41:47+00:00"
     },
     {
       "id": "sebi_takeover_lof",
@@ -45,7 +45,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-15T22:00:35+00:00"
+      "checked_at": "2026-12-16T13:41:47+00:00"
     },
     {
       "id": "sebi_rss",
@@ -56,7 +56,7 @@
       "items": 30,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-15T22:00:35+00:00"
+      "checked_at": "2026-12-16T13:41:47+00:00"
     },
     {
       "id": "nse_rss",
@@ -66,7 +66,7 @@
       "reason": "Off by NSE's Terms of Use: \"User is prohibited to conduct any systematic or automated data collection activities (including scraping, data mining, data extraction and data harvesting) on or in relation to our Website\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-15T22:00:35+00:00"
+      "checked_at": "2026-12-16T13:41:47+00:00"
     },
     {
       "id": "bse_rss",
@@ -76,7 +76,7 @@
       "reason": "Off by BSE's disclaimer: \"Any reproduction, redistribution or transmission, for consideration or otherwise, of any such information contained in the Website is strictly prohibited\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-15T22:00:35+00:00"
+      "checked_at": "2026-12-16T13:41:47+00:00"
     },
     {
       "id": "sebi_drhp",
@@ -87,10 +87,68 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-15T22:00:35+00:00"
+      "checked_at": "2026-12-16T13:41:47+00:00"
     }
   ],
   "items": [
+    {
+      "id": "62bf5f80fd70",
+      "source": "sebi_rhp",
+      "source_name": "SEBI · Red herring documents filed with ROC",
+      "title": "Krishna Buildspace Limited - RHP",
+      "published": "Dec 16, 2026",
+      "published_iso": "2026-12-16",
+      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/krishna-buildspace-limited-rhp_106295.html",
+      "company": "Krishna Buildspace Limited",
+      "documents": [
+        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797404463504.pdf",
+        "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/KBL_Annexure%20II_Abridged%20Prospectus_p.pdf"
+      ],
+      "class": "ipo_rhp",
+      "label": "IPO red herring prospectus",
+      "classified_by": "rule",
+      "event_type": "ipo",
+      "supported": true,
+      "event_id": "krishna_buildspace_limited_ipo_202612",
+      "error": null,
+      "event_documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797404463504.pdf",
+          "doc_type": "rhp",
+          "note": "Krishna Buildspace Limited - RHP",
+          "from_class": "ipo_rhp"
+        }
+      ]
+    },
+    {
+      "id": "6bb6d891cde8",
+      "source": "sebi_rhp",
+      "source_name": "SEBI · Red herring documents filed with ROC",
+      "title": "Supreet Chemicals Limited - RHP",
+      "published": "Dec 16, 2026",
+      "published_iso": "2026-12-16",
+      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/supreet-chemicals-limited-rhp_106294.html",
+      "company": "Supreet Chemicals Limited",
+      "documents": [
+        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797404225618.pdf",
+        "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Supreet%20Chemicals%20Limited_AP_p.pdf"
+      ],
+      "class": "ipo_rhp",
+      "label": "IPO red herring prospectus",
+      "classified_by": "rule",
+      "event_type": "ipo",
+      "supported": true,
+      "event_id": "supreet_chemicals_limited_ipo_202612",
+      "error": null,
+      "event_documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797404225618.pdf",
+          "doc_type": "rhp",
+          "note": "Supreet Chemicals Limited - RHP",
+          "from_class": "ipo_rhp"
+        }
+      ]
+    },
     {
       "id": "3e6346f73374",
       "source": "sebi_rhp",
@@ -350,25 +408,14 @@
       "published_iso": "2026-12-08",
       "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/social-worth-technologies-limited-rhp_106126.html",
       "company": "Social Worth Technologies Limited",
-      "documents": [
-        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796704805689.pdf",
-        "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/SOCIAL%20WORTH%20TECHNOLOGIES%20LIMITED-p_p.pdf"
-      ],
+      "documents": [],
       "class": "ipo_rhp",
       "label": "IPO red herring prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
-      "event_id": "social_worth_technologies_limited_ipo_202612",
-      "error": null,
-      "event_documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796704805689.pdf",
-          "doc_type": "rhp",
-          "note": "Social Worth Technologies Limited - RHP",
-          "from_class": "ipo_rhp"
-        }
-      ]
+      "event_id": null,
+      "error": null
     },
     {
       "id": "7fcfb7b20f26",
@@ -577,42 +624,6 @@
       "published_iso": "2026-11-20",
       "link": "https://www.sebi.gov.in/filings/public-issues/nov-2026/matangi-rubber-limited-rhp_105931.html",
       "company": "Matangi Rubber Limited",
-      "documents": [],
-      "class": "ipo_rhp",
-      "label": "IPO red herring prospectus",
-      "classified_by": "rule",
-      "event_type": "ipo",
-      "supported": true,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "89aeb9117462",
-      "source": "sebi_rhp",
-      "source_name": "SEBI · Red herring documents filed with ROC",
-      "title": "Foodlink F&B Holdings India Limited - RHP",
-      "published": "Nov 19, 2026",
-      "published_iso": "2026-11-19",
-      "link": "https://www.sebi.gov.in/filings/public-issues/nov-2026/foodlink-fandb-holdings-india-limited-rhp_105865.html",
-      "company": "Foodlink F&B Holdings India Limited",
-      "documents": [],
-      "class": "ipo_rhp",
-      "label": "IPO red herring prospectus",
-      "classified_by": "rule",
-      "event_type": "ipo",
-      "supported": true,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "09e0cf87bafe",
-      "source": "sebi_rhp",
-      "source_name": "SEBI · Red herring documents filed with ROC",
-      "title": "Mahanadi Coalfields Limited - RHP",
-      "published": "Nov 13, 2026",
-      "published_iso": "2026-11-13",
-      "link": "https://www.sebi.gov.in/filings/public-issues/nov-2026/mahanadi-coalfields-limited-rhp_105777.html",
-      "company": "Mahanadi Coalfields Limited",
       "documents": [],
       "class": "ipo_rhp",
       "label": "IPO red herring prospectus",
@@ -1121,24 +1132,14 @@
       "published_iso": "2026-12-08",
       "link": "https://www.sebi.gov.in/filings/buybacks/dec-2026/alldigi-tech-limited_106140.html",
       "company": "Alldigi Tech Limited",
-      "documents": [
-        "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Alldigi%20Tech%20Limited_PA_p.pdf"
-      ],
-      "class": "buyback_public_announcement",
-      "label": "Buyback public announcement",
-      "classified_by": "documents",
-      "event_type": "buyback",
-      "supported": true,
-      "event_id": "alldigi_tech_limited_buyback_202612",
-      "error": null,
-      "event_documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Alldigi%20Tech%20Limited_PA_p.pdf",
-          "doc_type": "public_announcement",
-          "note": "Alldigi Tech Limited",
-          "from_class": "buyback_public_announcement"
-        }
-      ]
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": "pending documents",
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
     },
     {
       "id": "63fede8ae402",
@@ -1592,6 +1593,25 @@
       "event_documents": []
     },
     {
+      "id": "9f0fa475051c",
+      "source": "sebi_takeover_lof",
+      "source_name": "SEBI · Takeovers: letters of offer",
+      "title": "Yatra Online Limited",
+      "published": "Dec 14, 2026",
+      "published_iso": "2026-12-14",
+      "link": "https://www.sebi.gov.in/filings/takeovers/dec-2026/yatra-online-limited_106300.html",
+      "company": "Yatra Online Limited",
+      "documents": [],
+      "class": "other",
+      "label": "takeover open offer",
+      "classified_by": "source",
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null,
+      "event_documents": []
+    },
+    {
       "id": "6d0e44d716ac",
       "source": "sebi_takeover_lof",
       "source_name": "SEBI · Takeovers: letters of offer",
@@ -2006,18 +2026,72 @@
       "error": null
     },
     {
-      "id": "65f171603722",
-      "source": "sebi_takeover_lof",
-      "source_name": "SEBI · Takeovers: letters of offer",
-      "title": "Avishkar Infra Realty Limited",
-      "published": "Oct 14, 2026",
-      "published_iso": "2026-10-14",
-      "link": "https://www.sebi.gov.in/filings/takeovers/oct-2026/avishkar-infra-realty-limited_105282.html",
-      "company": "Avishkar Infra Realty Limited",
+      "id": "7edab4872c5a",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Framework for Electronic Gold Receipts and Standard Operating Procedures for providing Vaulting Services for bullion underlying the bullion related instruments",
+      "published": "16 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-electronic-gold-receipts-and-standard-operating-procedures-for-providing-vaulting-services-for-bullion-underlying-the-bullion-related-instruments_106309.html",
+      "company": "Framework for Electronic Gold Receipts and Standard Operating Procedures for providing Vaulting Services for bullion underlying the bullion related instruments",
       "documents": [],
-      "class": "other",
-      "label": "takeover open offer",
-      "classified_by": "source",
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "19a0c74f1ff9",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Release Order dated December 16, 2026 issued under RC No. 9319 of 2026 drawn against Investowryght Research Analytics Private Limited (AAGCI9545K) in the matter of Investowryght Research Analytics Private Limited",
+      "published": "16 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-16-2026-issued-under-rc-no-9319-of-2026-drawn-against-investowryght-research-analytics-private-limited-aagci9545k-in-the-matter-of-investowryght-research-analytics-pri-_106307.html",
+      "company": "Release Order dated December 16, 2026 issued under RC No. 9319 of 2026 drawn against Investowryght Research Analytics Private Limited (AAGCI9545K) in the matter of Investowryght Research Analytics Private Limited",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "79f4272925bc",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Notice of Demand Issued under RC No. 9339 of 2026 drawn against- Gouri Avadhut Sathe (BIUPS6942Q) [“Defaulter”] in the matter of- Avadhut Sathe Trading Academy Private Limited",
+      "published": "16 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9339-of-2026-drawn-against-gouri-avadhut-sathe-biups6942q-defaulter-in-the-matter-of-avadhut-sathe-trading-academy-private-limited_106305.html",
+      "company": "Notice of Demand Issued under RC No. 9339 of 2026 drawn against - Gouri Avadhut Sathe (BIUPS6942Q) [“Defaulter”] in the matter of",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "1b4df2a67d9e",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Release Order dated December 16, 2026 issued under RC No. 9321 of 2026 drawn against Natasha Sinha (AAUPS3146B) in the matter of Mideast Integrated Steel Limited (MISL)",
+      "published": "16 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-16-2026-issued-under-rc-no-9321-of-2026-drawn-against-natasha-sinha-aaups3146b-in-the-matter-of-mideast-integrated-steel-limited-misl-_106303.html",
+      "company": "Release Order dated December 16, 2026 issued under RC No. 9321 of 2026 drawn against Natasha Sinha (AAUPS3146B) in the matter of Mideast Integrated Steel Limited (MISL)",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
       "event_type": null,
       "supported": false,
       "event_id": null,
@@ -2492,78 +2566,6 @@
       "error": null
     },
     {
-      "id": "2fccbf91b917",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Completion of Recovery Certificate No. 9219 of 2026 issued against Jitendra Surendra Gupta (PAN – AEJPG1171R) in the matter of Oriental Trimex Limited",
-      "published": "10 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/completion-of-recovery-certificate-no-9219-of-2026-issued-against-jitendra-surendra-gupta-pan-aejpg1171r-in-the-matter-of-oriental-trimex-limited_106185.html",
-      "company": "Completion of Recovery Certificate No. 9219 of 2026 issued against Jitendra Surendra Gupta (PAN",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "7ed6c7ea795b",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Notice of Demand under Recovery certificate number 9336 of 2026 dated December 10, 2026 issued to Ms. Prasanna Lakshmi Atluri (BUTPA3403M) [Defaulter] in the matter of Shares Bazaar Pvt. Ltd. – Research Analyst",
-      "published": "10 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-under-recovery-certificate-number-9336-of-2026-dated-december-10-2026-issued-to-ms-prasanna-lakshmi-atluri-butpa3403m-defaulter-in-the-matter-of-shares-bazaar-pvt-ltd-resear-_106183.html",
-      "company": "Notice of Demand under Recovery certificate number 9336 of 2026 dated December 10, 2026 issued to Ms. Prasanna Lakshmi Atluri (BUTPA3403M) [Defaulter] in the matter of Shares Bazaar Pvt. Ltd",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "fe783999d484",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Notice of Attachment of Bank and Post Office Accounts 15925 of 2026 dated December 09, 2026, against Sarang Wadhawan [Defaulter] (PAN: AAAPW2530R) in the matter of Dewan Housing Finance Corporation Ltd (DHFL) under Recovery Certificate No. 9268 of 2026.",
-      "published": "09 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-and-post-office-accounts-15925-of-2026-dated-december-09-2026-against-sarang-wadhawan-defaulter-pan-aaapw2530r-in-the-matter-of-dewan-housing-finance-corporation-lt-_106234.html",
-      "company": "Notice of Attachment of Bank and Post Office Accounts 15925 of 2026 dated December 09, 2026, against Sarang Wadhawan [Defaulter] (PAN: AAAPW2530R) in the matter of Dewan Housing Finance Corporation Ltd (DHFL) under Recovery Certificate No. 9268 of 2026.",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "f60fef03e21e",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Notice of Attachment of Bank and Post Office Accounts 15925 of 2026 dated December 09, 2026, against Sarang Wadhawan [Defaulter] (PAN: AAAPW2530R) in the matter of Dewan Housing Finance Corporation Ltd (DHFL) under Recovery Certificate No. 9268 of 2026.",
-      "published": "09 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-and-post-office-accounts-15925-of-2026-dated-december-09-2026-against-sarang-wadhawan-defaulter-pan-aaapw2530r-in-the-matter-of-dewan-housing-finance-corporation-lt-_106232.html",
-      "company": "Notice of Attachment of Bank and Post Office Accounts 15925 of 2026 dated December 09, 2026, against Sarang Wadhawan [Defaulter] (PAN: AAAPW2530R) in the matter of Dewan Housing Finance Corporation Ltd (DHFL) under Recovery Certificate No. 9268 of 2026.",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
       "id": "ea296269e2ee",
       "source": "sebi_drhp",
       "source_name": "SEBI · Draft offer documents filed with SEBI",
@@ -2598,8 +2600,7 @@
       "event_type": null,
       "supported": false,
       "event_id": null,
-      "error": null,
-      "event_documents": []
+      "error": null
     },
     {
       "id": "68f6281c4717",
@@ -3018,46 +3019,6 @@
   ],
   "events": [
     {
-      "event_id": "social_worth_technologies_limited_ipo_202612",
-      "event_type": "ipo",
-      "company": "Social Worth Technologies Limited",
-      "documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796704805689.pdf",
-          "doc_type": "rhp",
-          "note": "Social Worth Technologies Limited - RHP",
-          "from_class": "ipo_rhp"
-        }
-      ],
-      "processable": true,
-      "missing": "",
-      "file": "events/auto/social_worth_technologies_limited_ipo_202612.json",
-      "items": [
-        "2b712fdf553b"
-      ],
-      "status": "unchanged"
-    },
-    {
-      "event_id": "alldigi_tech_limited_buyback_202612",
-      "event_type": "buyback",
-      "company": "Alldigi Tech Limited",
-      "documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Alldigi%20Tech%20Limited_PA_p.pdf",
-          "doc_type": "public_announcement",
-          "note": "Alldigi Tech Limited",
-          "from_class": "buyback_public_announcement"
-        }
-      ],
-      "processable": true,
-      "missing": "from the public announcement until the letter of offer arrives, if it prints buyback_terms, promoter_intention",
-      "file": "events/auto/alldigi_tech_limited_buyback_202612.json",
-      "items": [
-        "b8ecc295602a"
-      ],
-      "status": "unchanged"
-    },
-    {
       "event_id": "integris_medtech_limited_ipo_202612",
       "event_type": "ipo",
       "company": "Integris Medtech Limited",
@@ -3295,6 +3256,46 @@
       "items": [
         "3e6346f73374"
       ],
+      "status": "unchanged"
+    },
+    {
+      "event_id": "krishna_buildspace_limited_ipo_202612",
+      "event_type": "ipo",
+      "company": "Krishna Buildspace Limited",
+      "documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797404463504.pdf",
+          "doc_type": "rhp",
+          "note": "Krishna Buildspace Limited - RHP",
+          "from_class": "ipo_rhp"
+        }
+      ],
+      "processable": true,
+      "missing": "",
+      "file": "events/auto/krishna_buildspace_limited_ipo_202612.json",
+      "items": [
+        "62bf5f80fd70"
+      ],
+      "status": "created"
+    },
+    {
+      "event_id": "supreet_chemicals_limited_ipo_202612",
+      "event_type": "ipo",
+      "company": "Supreet Chemicals Limited",
+      "documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797404225618.pdf",
+          "doc_type": "rhp",
+          "note": "Supreet Chemicals Limited - RHP",
+          "from_class": "ipo_rhp"
+        }
+      ],
+      "processable": true,
+      "missing": "",
+      "file": "events/auto/supreet_chemicals_limited_ipo_202612.json",
+      "items": [
+        "6bb6d891cde8"
+      ],
       "status": "created"
     }
   ],
@@ -3312,14 +3313,13 @@
       "ipo_rhp": 22,
       "other": 30,
       "ipo_prospectus": 25,
-      "buyback_public_announcement": 1,
-      "outside the window": 51,
+      "outside the window": 52,
       "ipo_coming": 25
     },
     "events": 14,
     "events_by_status": {
-      "unchanged": 13,
-      "created": 1
+      "unchanged": 12,
+      "created": 2
     },
     "sources_failed": []
   }
