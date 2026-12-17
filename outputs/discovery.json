@@ -1,7 +1,7 @@
 {
-  "refreshed_at": "2026-12-16T22:18:04+00:00",
+  "refreshed_at": "2026-12-17T08:46:07+00:00",
   "since_days": 7.0,
-  "window_start": "2026-12-09",
+  "window_start": "2026-12-10",
   "sources": [
     {
       "id": "sebi_rhp",
@@ -12,7 +12,7 @@
       "items": 24,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-16T22:18:04+00:00"
+      "checked_at": "2026-12-17T08:46:07+00:00"
     },
     {
       "id": "sebi_prospectus",
@@ -23,7 +23,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-16T22:18:04+00:00"
+      "checked_at": "2026-12-17T08:46:07+00:00"
     },
     {
       "id": "sebi_buyback_tender",
@@ -34,7 +34,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-16T22:18:04+00:00"
+      "checked_at": "2026-12-17T08:46:07+00:00"
     },
     {
       "id": "sebi_takeover_lof",
@@ -45,7 +45,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-16T22:18:04+00:00"
+      "checked_at": "2026-12-17T08:46:07+00:00"
     },
     {
       "id": "sebi_rss",
@@ -56,7 +56,7 @@
       "items": 30,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-16T22:18:04+00:00"
+      "checked_at": "2026-12-17T08:46:07+00:00"
     },
     {
       "id": "nse_rss",
@@ -66,7 +66,7 @@
       "reason": "Off by NSE's Terms of Use: \"User is prohibited to conduct any systematic or automated data collection activities (including scraping, data mining, data extraction and data harvesting) on or in relation to our Website\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-16T22:18:04+00:00"
+      "checked_at": "2026-12-17T08:46:07+00:00"
     },
     {
       "id": "bse_rss",
@@ -76,7 +76,7 @@
       "reason": "Off by BSE's disclaimer: \"Any reproduction, redistribution or transmission, for consideration or otherwise, of any such information contained in the Website is strictly prohibited\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-16T22:18:04+00:00"
+      "checked_at": "2026-12-17T08:46:07+00:00"
     },
     {
       "id": "sebi_drhp",
@@ -87,10 +87,39 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-16T22:18:04+00:00"
+      "checked_at": "2026-12-17T08:46:07+00:00"
     }
   ],
   "items": [
+    {
+      "id": "7330feff10c9",
+      "source": "sebi_rhp",
+      "source_name": "SEBI · Red herring documents filed with ROC",
+      "title": "Sagar Defence Engineering Limite - RHP",
+      "published": "Dec 16, 2026",
+      "published_iso": "2026-12-16",
+      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/sagar-defence-engineering-limite-rhp_106311.html",
+      "company": "Sagar Defence Engineering Limite",
+      "documents": [
+        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797484057446.pdf",
+        "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Sagar%20Defence%20Engineering%20Limite%20-%20AP_p.pdf"
+      ],
+      "class": "ipo_rhp",
+      "label": "IPO red herring prospectus",
+      "classified_by": "rule",
+      "event_type": "ipo",
+      "supported": true,
+      "event_id": "sagar_defence_engineering_limite_ipo_202612",
+      "error": null,
+      "event_documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797484057446.pdf",
+          "doc_type": "rhp",
+          "note": "Sagar Defence Engineering Limite - RHP",
+          "from_class": "ipo_rhp"
+        }
+      ]
+    },
     {
       "id": "62bf5f80fd70",
       "source": "sebi_rhp",
@@ -146,6 +175,34 @@
           "doc_type": "rhp",
           "note": "Supreet Chemicals Limited - RHP",
           "from_class": "ipo_rhp"
+        }
+      ]
+    },
+    {
+      "id": "7f46b1bd74b5",
+      "source": "sebi_rhp",
+      "source_name": "SEBI · Red herring documents filed with ROC",
+      "title": "Oravel Stays Limited - Prospectus",
+      "published": "Dec 15, 2026",
+      "published_iso": "2026-12-15",
+      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/oravel-stays-limited-prospectus_106310.html",
+      "company": "Oravel Stays Limited",
+      "documents": [
+        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797483707980.pdf"
+      ],
+      "class": "ipo_prospectus",
+      "label": "IPO prospectus",
+      "classified_by": "rule",
+      "event_type": "ipo",
+      "supported": true,
+      "event_id": "oravel_stays_limited_ipo_202612",
+      "error": null,
+      "event_documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797483707980.pdf",
+          "doc_type": "prospectus",
+          "note": "Oravel Stays Limited - Prospectus",
+          "from_class": "ipo_prospectus"
         }
       ]
     },
@@ -598,42 +655,6 @@
       "error": null
     },
     {
-      "id": "731434bb803a",
-      "source": "sebi_rhp",
-      "source_name": "SEBI · Red herring documents filed with ROC",
-      "title": "Monomark Engineering (India) Limited - RHP",
-      "published": "Nov 23, 2026",
-      "published_iso": "2026-11-23",
-      "link": "https://www.sebi.gov.in/filings/public-issues/nov-2026/monomark-engineering-india-limited-rhp_105932.html",
-      "company": "Monomark Engineering (India) Limited",
-      "documents": [],
-      "class": "ipo_rhp",
-      "label": "IPO red herring prospectus",
-      "classified_by": "rule",
-      "event_type": "ipo",
-      "supported": true,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "ea0ecc51e6da",
-      "source": "sebi_rhp",
-      "source_name": "SEBI · Red herring documents filed with ROC",
-      "title": "Matangi Rubber Limited - RHP",
-      "published": "Nov 20, 2026",
-      "published_iso": "2026-11-20",
-      "link": "https://www.sebi.gov.in/filings/public-issues/nov-2026/matangi-rubber-limited-rhp_105931.html",
-      "company": "Matangi Rubber Limited",
-      "documents": [],
-      "class": "ipo_rhp",
-      "label": "IPO red herring prospectus",
-      "classified_by": "rule",
-      "event_type": "ipo",
-      "supported": true,
-      "event_id": null,
-      "error": null
-    },
-    {
       "id": "b6561f3a2221",
       "source": "sebi_prospectus",
       "source_name": "SEBI · Final offer documents filed with ROC",
@@ -726,24 +747,14 @@
       "published_iso": "2026-12-09",
       "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/integris-medtech-limited-prospectus_106166.html",
       "company": "Integris Medtech Limited",
-      "documents": [
-        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796811919748.pdf"
-      ],
+      "documents": [],
       "class": "ipo_prospectus",
       "label": "IPO prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
-      "event_id": "integris_medtech_limited_ipo_202612",
-      "error": null,
-      "event_documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796811919748.pdf",
-          "doc_type": "prospectus",
-          "note": "Integris Medtech Limited- Prospectus",
-          "from_class": "ipo_prospectus"
-        }
-      ]
+      "event_id": null,
+      "error": null
     },
     {
       "id": "12628f4e58fd",
@@ -3019,26 +3030,6 @@
   ],
   "events": [
     {
-      "event_id": "integris_medtech_limited_ipo_202612",
-      "event_type": "ipo",
-      "company": "Integris Medtech Limited",
-      "documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796811919748.pdf",
-          "doc_type": "prospectus",
-          "note": "Integris Medtech Limited- Prospectus",
-          "from_class": "ipo_prospectus"
-        }
-      ],
-      "processable": true,
-      "missing": "",
-      "file": "events/auto/integris_medtech_limited_ipo_202612.json",
-      "items": [
-        "bb509708b368"
-      ],
-      "status": "unchanged"
-    },
-    {
       "event_id": "gujarat_victory_forgings_limited_ipo_202612",
       "event_type": "ipo",
       "company": "Gujarat Victory Forgings Limited",
@@ -3239,6 +3230,26 @@
       "status": "unchanged"
     },
     {
+      "event_id": "oravel_stays_limited_ipo_202612",
+      "event_type": "ipo",
+      "company": "Oravel Stays Limited",
+      "documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797483707980.pdf",
+          "doc_type": "prospectus",
+          "note": "Oravel Stays Limited - Prospectus",
+          "from_class": "ipo_prospectus"
+        }
+      ],
+      "processable": true,
+      "missing": "",
+      "file": "events/auto/oravel_stays_limited_ipo_202612.json",
+      "items": [
+        "7f46b1bd74b5"
+      ],
+      "status": "updated"
+    },
+    {
       "event_id": "anjali_labtech_limited_ipo_202612",
       "event_type": "ipo",
       "company": "Anjali LabTech Limited",
@@ -3257,6 +3268,26 @@
         "3e6346f73374"
       ],
       "status": "unchanged"
+    },
+    {
+      "event_id": "sagar_defence_engineering_limite_ipo_202612",
+      "event_type": "ipo",
+      "company": "Sagar Defence Engineering Limite",
+      "documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797484057446.pdf",
+          "doc_type": "rhp",
+          "note": "Sagar Defence Engineering Limite - RHP",
+          "from_class": "ipo_rhp"
+        }
+      ],
+      "processable": true,
+      "missing": "",
+      "file": "events/auto/sagar_defence_engineering_limite_ipo_202612.json",
+      "items": [
+        "7330feff10c9"
+      ],
+      "status": "created"
     },
     {
       "event_id": "krishna_buildspace_limited_ipo_202612",
@@ -3310,15 +3341,17 @@
       "sebi_drhp": 25
     },
     "per_class": {
-      "ipo_rhp": 22,
+      "ipo_rhp": 21,
+      "ipo_prospectus": 26,
       "other": 30,
-      "ipo_prospectus": 25,
       "outside the window": 52,
       "ipo_coming": 25
     },
-    "events": 14,
+    "events": 15,
     "events_by_status": {
-      "unchanged": 14
+      "unchanged": 13,
+      "updated": 1,
+      "created": 1
     },
     "sources_failed": []
   }
