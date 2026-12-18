@@ -1,7 +1,7 @@
 {
-  "refreshed_at": "2026-12-17T17:18:26+00:00",
+  "refreshed_at": "2026-12-18T08:41:14+00:00",
   "since_days": 7.0,
-  "window_start": "2026-12-10",
+  "window_start": "2026-12-11",
   "sources": [
     {
       "id": "sebi_rhp",
@@ -12,7 +12,7 @@
       "items": 24,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-17T17:18:26+00:00"
+      "checked_at": "2026-12-18T08:41:14+00:00"
     },
     {
       "id": "sebi_prospectus",
@@ -23,7 +23,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-17T17:18:26+00:00"
+      "checked_at": "2026-12-18T08:41:14+00:00"
     },
     {
       "id": "sebi_buyback_tender",
@@ -34,7 +34,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-17T17:18:26+00:00"
+      "checked_at": "2026-12-18T08:41:14+00:00"
     },
     {
       "id": "sebi_takeover_lof",
@@ -45,7 +45,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-17T17:18:26+00:00"
+      "checked_at": "2026-12-18T08:41:14+00:00"
     },
     {
       "id": "sebi_rss",
@@ -56,7 +56,7 @@
       "items": 30,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-17T17:18:26+00:00"
+      "checked_at": "2026-12-18T08:41:14+00:00"
     },
     {
       "id": "nse_rss",
@@ -66,7 +66,7 @@
       "reason": "Off by NSE's Terms of Use: \"User is prohibited to conduct any systematic or automated data collection activities (including scraping, data mining, data extraction and data harvesting) on or in relation to our Website\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-17T17:18:26+00:00"
+      "checked_at": "2026-12-18T08:41:14+00:00"
     },
     {
       "id": "bse_rss",
@@ -76,7 +76,7 @@
       "reason": "Off by BSE's disclaimer: \"Any reproduction, redistribution or transmission, for consideration or otherwise, of any such information contained in the Website is strictly prohibited\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-17T17:18:26+00:00"
+      "checked_at": "2026-12-18T08:41:14+00:00"
     },
     {
       "id": "sebi_drhp",
@@ -87,7 +87,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-17T17:18:26+00:00"
+      "checked_at": "2026-12-18T08:41:14+00:00"
     }
   ],
   "items": [
@@ -719,24 +719,14 @@
       "published_iso": "2026-12-10",
       "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/gujarat-victory-forgings-limited-prospectus_106154.html",
       "company": "Gujarat Victory Forgings Limited",
-      "documents": [
-        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796878102364.pdf"
-      ],
+      "documents": [],
       "class": "ipo_prospectus",
       "label": "IPO prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
-      "event_id": "gujarat_victory_forgings_limited_ipo_202612",
-      "error": null,
-      "event_documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796878102364.pdf",
-          "doc_type": "prospectus",
-          "note": "Gujarat Victory Forgings Limited - Prospectus",
-          "from_class": "ipo_prospectus"
-        }
-      ]
+      "event_id": null,
+      "error": null
     },
     {
       "id": "bb509708b368",
@@ -3033,26 +3023,6 @@
   ],
   "events": [
     {
-      "event_id": "gujarat_victory_forgings_limited_ipo_202612",
-      "event_type": "ipo",
-      "company": "Gujarat Victory Forgings Limited",
-      "documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796878102364.pdf",
-          "doc_type": "prospectus",
-          "note": "Gujarat Victory Forgings Limited - Prospectus",
-          "from_class": "ipo_prospectus"
-        }
-      ],
-      "processable": true,
-      "missing": "",
-      "file": "events/auto/gujarat_victory_forgings_limited_ipo_202612.json",
-      "items": [
-        "c594acd420a2"
-      ],
-      "status": "unchanged"
-    },
-    {
       "event_id": "ujin_pharma_limited_ipo_202612",
       "event_type": "ipo",
       "company": "UJIN PHARMA LIMITED",
@@ -3350,9 +3320,9 @@
       "outside the window": 50,
       "ipo_coming": 25
     },
-    "events": 15,
+    "events": 14,
     "events_by_status": {
-      "unchanged": 15
+      "unchanged": 14
     },
     "sources_failed": []
   }
