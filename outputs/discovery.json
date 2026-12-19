@@ -1,7 +1,7 @@
 {
-  "refreshed_at": "2026-12-18T16:53:35+00:00",
+  "refreshed_at": "2026-12-19T08:24:26+00:00",
   "since_days": 7.0,
-  "window_start": "2026-12-11",
+  "window_start": "2026-12-12",
   "sources": [
     {
       "id": "sebi_rhp",
@@ -12,7 +12,7 @@
       "items": 24,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-18T16:53:35+00:00"
+      "checked_at": "2026-12-19T08:24:26+00:00"
     },
     {
       "id": "sebi_prospectus",
@@ -23,7 +23,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-18T16:53:35+00:00"
+      "checked_at": "2026-12-19T08:24:26+00:00"
     },
     {
       "id": "sebi_buyback_tender",
@@ -34,7 +34,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-18T16:53:35+00:00"
+      "checked_at": "2026-12-19T08:24:26+00:00"
     },
     {
       "id": "sebi_takeover_lof",
@@ -45,7 +45,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-18T16:53:35+00:00"
+      "checked_at": "2026-12-19T08:24:26+00:00"
     },
     {
       "id": "sebi_rss",
@@ -56,7 +56,7 @@
       "items": 30,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-18T16:53:35+00:00"
+      "checked_at": "2026-12-19T08:24:26+00:00"
     },
     {
       "id": "nse_rss",
@@ -66,7 +66,7 @@
       "reason": "Off by NSE's Terms of Use: \"User is prohibited to conduct any systematic or automated data collection activities (including scraping, data mining, data extraction and data harvesting) on or in relation to our Website\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-18T16:53:35+00:00"
+      "checked_at": "2026-12-19T08:24:26+00:00"
     },
     {
       "id": "bse_rss",
@@ -76,7 +76,7 @@
       "reason": "Off by BSE's disclaimer: \"Any reproduction, redistribution or transmission, for consideration or otherwise, of any such information contained in the Website is strictly prohibited\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-18T16:53:35+00:00"
+      "checked_at": "2026-12-19T08:24:26+00:00"
     },
     {
       "id": "sebi_drhp",
@@ -87,7 +87,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-18T16:53:35+00:00"
+      "checked_at": "2026-12-19T08:24:26+00:00"
     }
   ],
   "items": [
@@ -302,25 +302,14 @@
       "published_iso": "2026-12-11",
       "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/ujin-pharma-limited-rhp_106261.html",
       "company": "UJIN PHARMA LIMITED",
-      "documents": [
-        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797245465831.pdf",
-        "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/UJIN%20PHARMA%20LIMITED%20-%20AP_p.pdf"
-      ],
+      "documents": [],
       "class": "ipo_rhp",
       "label": "IPO red herring prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
-      "event_id": "ujin_pharma_limited_ipo_202612",
-      "error": null,
-      "event_documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797245465831.pdf",
-          "doc_type": "rhp",
-          "note": "UJIN PHARMA LIMITED - RHP",
-          "from_class": "ipo_rhp"
-        }
-      ]
+      "event_id": null,
+      "error": null
     },
     {
       "id": "058abea42abb",
@@ -338,8 +327,7 @@
       "event_type": null,
       "supported": false,
       "event_id": null,
-      "error": null,
-      "event_documents": []
+      "error": null
     },
     {
       "id": "f03524651666",
@@ -350,25 +338,14 @@
       "published_iso": "2026-12-11",
       "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/sillverton-industries-limited-rhp_106247.html",
       "company": "Sillverton Industries Limited",
-      "documents": [
-        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796988474377.pdf",
-        "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Sillverton%20Industries%20Limited-p_p.pdf"
-      ],
+      "documents": [],
       "class": "ipo_rhp",
       "label": "IPO red herring prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
-      "event_id": "sillverton_industries_limited_ipo_202612",
-      "error": null,
-      "event_documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796988474377.pdf",
-          "doc_type": "rhp",
-          "note": "Sillverton Industries Limited - RHP",
-          "from_class": "ipo_rhp"
-        }
-      ]
+      "event_id": null,
+      "error": null
     },
     {
       "id": "7f97c7d381c5",
@@ -379,25 +356,14 @@
       "published_iso": "2026-12-11",
       "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/appl-containers-limited-rhp_106220.html",
       "company": "APPL Containers Limited",
-      "documents": [
-        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796980920845.pdf",
-        "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/APPL%20Containers%20Limited-p_p.pdf"
-      ],
+      "documents": [],
       "class": "ipo_rhp",
       "label": "IPO red herring prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
-      "event_id": "appl_containers_limited_ipo_202612",
-      "error": null,
-      "event_documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796980920845.pdf",
-          "doc_type": "rhp",
-          "note": "APPL Containers Limited - RHP",
-          "from_class": "ipo_rhp"
-        }
-      ]
+      "event_id": null,
+      "error": null
     },
     {
       "id": "d928734aa930",
@@ -408,25 +374,14 @@
       "published_iso": "2026-12-11",
       "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/svatantra-microfin-limited-rhp_106218.html",
       "company": "Svatantra Microfin Limited",
-      "documents": [
-        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796980663611.pdf",
-        "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Svatantra%20Microfin%20Limited%20-%20Abridged%20Prospectus_p.pdf"
-      ],
+      "documents": [],
       "class": "ipo_rhp",
       "label": "IPO red herring prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
-      "event_id": "svatantra_microfin_limited_ipo_202612",
-      "error": null,
-      "event_documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796980663611.pdf",
-          "doc_type": "rhp",
-          "note": "Svatantra Microfin Limited - RHP",
-          "from_class": "ipo_rhp"
-        }
-      ]
+      "event_id": null,
+      "error": null
     },
     {
       "id": "ab2e7f2e8532",
@@ -437,24 +392,14 @@
       "published_iso": "2026-12-11",
       "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/veritas-finance-limited-rhp_106210.html",
       "company": "Veritas Finance Limited",
-      "documents": [
-        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796963161800.pdf"
-      ],
+      "documents": [],
       "class": "ipo_rhp",
       "label": "IPO red herring prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
-      "event_id": "veritas_finance_limited_ipo_202612",
-      "error": null,
-      "event_documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796963161800.pdf",
-          "doc_type": "rhp",
-          "note": "Veritas Finance Limited - RHP",
-          "from_class": "ipo_rhp"
-        }
-      ]
+      "event_id": null,
+      "error": null
     },
     {
       "id": "2b712fdf553b",
@@ -691,24 +636,14 @@
       "published_iso": "2026-12-11",
       "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/incred-holdings-limited-prospectus_106260.html",
       "company": "InCred Holdings Limited",
-      "documents": [
-        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797245048031.pdf"
-      ],
+      "documents": [],
       "class": "ipo_prospectus",
       "label": "IPO prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
-      "event_id": "incred_holding_limited_ipo_202612",
-      "error": null,
-      "event_documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797245048031.pdf",
-          "doc_type": "prospectus",
-          "note": "InCred Holdings Limited - Prospectus",
-          "from_class": "ipo_prospectus"
-        }
-      ]
+      "event_id": null,
+      "error": null
     },
     {
       "id": "c594acd420a2",
@@ -3025,126 +2960,6 @@
   ],
   "events": [
     {
-      "event_id": "ujin_pharma_limited_ipo_202612",
-      "event_type": "ipo",
-      "company": "UJIN PHARMA LIMITED",
-      "documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797245465831.pdf",
-          "doc_type": "rhp",
-          "note": "UJIN PHARMA LIMITED - RHP",
-          "from_class": "ipo_rhp"
-        }
-      ],
-      "processable": true,
-      "missing": "",
-      "file": "events/auto/ujin_pharma_limited_ipo_202612.json",
-      "items": [
-        "60f40593386f"
-      ],
-      "status": "unchanged"
-    },
-    {
-      "event_id": "sillverton_industries_limited_ipo_202612",
-      "event_type": "ipo",
-      "company": "Sillverton Industries Limited",
-      "documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796988474377.pdf",
-          "doc_type": "rhp",
-          "note": "Sillverton Industries Limited - RHP",
-          "from_class": "ipo_rhp"
-        }
-      ],
-      "processable": true,
-      "missing": "",
-      "file": "events/auto/sillverton_industries_limited_ipo_202612.json",
-      "items": [
-        "f03524651666"
-      ],
-      "status": "unchanged"
-    },
-    {
-      "event_id": "appl_containers_limited_ipo_202612",
-      "event_type": "ipo",
-      "company": "APPL Containers Limited",
-      "documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796980920845.pdf",
-          "doc_type": "rhp",
-          "note": "APPL Containers Limited - RHP",
-          "from_class": "ipo_rhp"
-        }
-      ],
-      "processable": true,
-      "missing": "",
-      "file": "events/auto/appl_containers_limited_ipo_202612.json",
-      "items": [
-        "7f97c7d381c5"
-      ],
-      "status": "unchanged"
-    },
-    {
-      "event_id": "svatantra_microfin_limited_ipo_202612",
-      "event_type": "ipo",
-      "company": "Svatantra Microfin Limited",
-      "documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796980663611.pdf",
-          "doc_type": "rhp",
-          "note": "Svatantra Microfin Limited - RHP",
-          "from_class": "ipo_rhp"
-        }
-      ],
-      "processable": true,
-      "missing": "",
-      "file": "events/auto/svatantra_microfin_limited_ipo_202612.json",
-      "items": [
-        "d928734aa930"
-      ],
-      "status": "unchanged"
-    },
-    {
-      "event_id": "veritas_finance_limited_ipo_202612",
-      "event_type": "ipo",
-      "company": "Veritas Finance Limited",
-      "documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796963161800.pdf",
-          "doc_type": "rhp",
-          "note": "Veritas Finance Limited - RHP",
-          "from_class": "ipo_rhp"
-        }
-      ],
-      "processable": true,
-      "missing": "",
-      "file": "events/auto/veritas_finance_limited_ipo_202612.json",
-      "items": [
-        "ab2e7f2e8532"
-      ],
-      "status": "unchanged"
-    },
-    {
-      "event_id": "incred_holding_limited_ipo_202612",
-      "event_type": "ipo",
-      "company": "InCred Holdings Limited",
-      "documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797245048031.pdf",
-          "doc_type": "prospectus",
-          "note": "InCred Holdings Limited - Prospectus",
-          "from_class": "ipo_prospectus"
-        }
-      ],
-      "processable": true,
-      "missing": "",
-      "file": "events/auto/incred_holding_limited_ipo_202612.json",
-      "items": [
-        "8f0d094ba912"
-      ],
-      "status": "unchanged"
-    },
-    {
       "event_id": "carlsberg_india_limited_ipo_202612",
       "event_type": "ipo",
       "company": "Carlsberg India Limited",
@@ -3322,9 +3137,9 @@
       "outside the window": 52,
       "ipo_coming": 25
     },
-    "events": 14,
+    "events": 8,
     "events_by_status": {
-      "unchanged": 14
+      "unchanged": 8
     },
     "sources_failed": []
   }
