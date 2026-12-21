@@ -1,7 +1,7 @@
 {
-  "refreshed_at": "2026-12-20T16:17:51+00:00",
+  "refreshed_at": "2026-12-21T09:29:06+00:00",
   "since_days": 7.0,
-  "window_start": "2026-12-13",
+  "window_start": "2026-12-14",
   "sources": [
     {
       "id": "sebi_rhp",
@@ -12,7 +12,7 @@
       "items": 24,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-20T16:17:51+00:00"
+      "checked_at": "2026-12-21T09:29:06+00:00"
     },
     {
       "id": "sebi_prospectus",
@@ -23,7 +23,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-20T16:17:51+00:00"
+      "checked_at": "2026-12-21T09:29:06+00:00"
     },
     {
       "id": "sebi_buyback_tender",
@@ -34,7 +34,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-20T16:17:51+00:00"
+      "checked_at": "2026-12-21T09:29:06+00:00"
     },
     {
       "id": "sebi_takeover_lof",
@@ -45,7 +45,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-20T16:17:51+00:00"
+      "checked_at": "2026-12-21T09:29:06+00:00"
     },
     {
       "id": "sebi_rss",
@@ -56,7 +56,7 @@
       "items": 30,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-20T16:17:51+00:00"
+      "checked_at": "2026-12-21T09:29:06+00:00"
     },
     {
       "id": "nse_rss",
@@ -66,7 +66,7 @@
       "reason": "Off by NSE's Terms of Use: \"User is prohibited to conduct any systematic or automated data collection activities (including scraping, data mining, data extraction and data harvesting) on or in relation to our Website\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-20T16:17:51+00:00"
+      "checked_at": "2026-12-21T09:29:06+00:00"
     },
     {
       "id": "bse_rss",
@@ -76,7 +76,7 @@
       "reason": "Off by BSE's disclaimer: \"Any reproduction, redistribution or transmission, for consideration or otherwise, of any such information contained in the Website is strictly prohibited\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-20T16:17:51+00:00"
+      "checked_at": "2026-12-21T09:29:06+00:00"
     },
     {
       "id": "sebi_drhp",
@@ -87,7 +87,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-20T16:17:51+00:00"
+      "checked_at": "2026-12-21T09:29:06+00:00"
     }
   ],
   "items": [
@@ -600,6 +600,34 @@
       "error": null
     },
     {
+      "id": "a02d2f2da5e3",
+      "source": "sebi_prospectus",
+      "source_name": "SEBI · Final offer documents filed with ROC",
+      "title": "Svatantra Microfin Limited - Prospectus",
+      "published": "Dec 21, 2026",
+      "published_iso": "2026-12-21",
+      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/svatantra-microfin-limited-prospectus_106385.html",
+      "company": "Svatantra Microfin Limited",
+      "documents": [
+        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797832965375.pdf"
+      ],
+      "class": "ipo_prospectus",
+      "label": "IPO prospectus",
+      "classified_by": "rule",
+      "event_type": "ipo",
+      "supported": true,
+      "event_id": "svatantra_microfin_limited_ipo_202612",
+      "error": null,
+      "event_documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797832965375.pdf",
+          "doc_type": "prospectus",
+          "note": "Svatantra Microfin Limited - Prospectus",
+          "from_class": "ipo_prospectus"
+        }
+      ]
+    },
+    {
       "id": "b6561f3a2221",
       "source": "sebi_prospectus",
       "source_name": "SEBI · Final offer documents filed with ROC",
@@ -1032,24 +1060,6 @@
       "published_iso": "2026-10-01",
       "link": "https://www.sebi.gov.in/filings/public-issues/oct-2026/runwal-enterprises-limited-prospectus_104856.html",
       "company": "Runwal Enterprises Limited",
-      "documents": [],
-      "class": "ipo_prospectus",
-      "label": "IPO prospectus",
-      "classified_by": "rule",
-      "event_type": "ipo",
-      "supported": true,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "f751a689111c",
-      "source": "sebi_prospectus",
-      "source_name": "SEBI · Final offer documents filed with ROC",
-      "title": "SRIT India Limited - Prospectus",
-      "published": "Oct 01, 2026",
-      "published_iso": "2026-10-01",
-      "link": "https://www.sebi.gov.in/filings/public-issues/oct-2026/srit-india-limited-prospectus_104852.html",
-      "company": "SRIT India Limited",
       "documents": [],
       "class": "ipo_prospectus",
       "label": "IPO prospectus",
@@ -1510,6 +1520,25 @@
       "error": null
     },
     {
+      "id": "67449b5bdaa5",
+      "source": "sebi_takeover_lof",
+      "source_name": "SEBI · Takeovers: letters of offer",
+      "title": "OTCO International Limited",
+      "published": "Dec 18, 2026",
+      "published_iso": "2026-12-18",
+      "link": "https://www.sebi.gov.in/filings/takeovers/dec-2026/otco-international-limited_106387.html",
+      "company": "OTCO International Limited",
+      "documents": [],
+      "class": "other",
+      "label": "takeover open offer",
+      "classified_by": "source",
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null,
+      "event_documents": []
+    },
+    {
       "id": "14e1840c5077",
       "source": "sebi_takeover_lof",
       "source_name": "SEBI · Takeovers: letters of offer",
@@ -1935,24 +1964,6 @@
       "published_iso": "2026-10-26",
       "link": "https://www.sebi.gov.in/filings/takeovers/oct-2026/charms-industries-limited_105435.html",
       "company": "Charms Industries Limited",
-      "documents": [],
-      "class": "other",
-      "label": "takeover open offer",
-      "classified_by": "source",
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "0e2e83a8e3b1",
-      "source": "sebi_takeover_lof",
-      "source_name": "SEBI · Takeovers: letters of offer",
-      "title": "Shaival Reality Limited",
-      "published": "Oct 23, 2026",
-      "published_iso": "2026-10-23",
-      "link": "https://www.sebi.gov.in/filings/takeovers/oct-2026/shaival-reality-limited_105425.html",
-      "company": "Shaival Reality Limited",
       "documents": [],
       "class": "other",
       "label": "takeover open offer",
@@ -2503,6 +2514,44 @@
       "error": null
     },
     {
+      "id": "8bf097c70ed2",
+      "source": "sebi_drhp",
+      "source_name": "SEBI · Draft offer documents filed with SEBI",
+      "title": "Cotec Healthcare Limited - Addendum to DRHP",
+      "published": "Dec 21, 2026",
+      "published_iso": "2026-12-21",
+      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/cotec-healthcare-limited-addendum-to-drhp_106388.html",
+      "company": "Cotec Healthcare Limited",
+      "documents": [],
+      "class": "ipo_coming",
+      "label": "IPO coming (draft filed)",
+      "classified_by": "source",
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null,
+      "event_documents": []
+    },
+    {
+      "id": "d4c7f0907ca7",
+      "source": "sebi_drhp",
+      "source_name": "SEBI · Draft offer documents filed with SEBI",
+      "title": "Chandan Steel Limited - UDRHP - 1",
+      "published": "Dec 21, 2026",
+      "published_iso": "2026-12-21",
+      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/chandan-steel-limited-udrhp-1_106383.html",
+      "company": "Chandan Steel Limited - UDRHP",
+      "documents": [],
+      "class": "ipo_coming",
+      "label": "IPO coming (draft filed)",
+      "classified_by": "source",
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null,
+      "event_documents": []
+    },
+    {
       "id": "d3745184317b",
       "source": "sebi_drhp",
       "source_name": "SEBI · Draft offer documents filed with SEBI",
@@ -2597,6 +2646,24 @@
       "error": null
     },
     {
+      "id": "f8003ac3b197",
+      "source": "sebi_drhp",
+      "source_name": "SEBI · Draft offer documents filed with SEBI",
+      "title": "OSWAL CABLES LIMITED - Addendum DRHP",
+      "published": "Dec 11, 2026",
+      "published_iso": "2026-12-11",
+      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/oswal-cables-limited-addendum-drhp_106389.html",
+      "company": "OSWAL CABLES LIMITED",
+      "documents": [],
+      "class": "ipo_coming",
+      "label": "IPO coming (draft filed)",
+      "classified_by": "source",
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
       "id": "ad23d83cb167",
       "source": "sebi_drhp",
       "source_name": "SEBI · Draft offer documents filed with SEBI",
@@ -2659,6 +2726,24 @@
       "published_iso": "2026-12-02",
       "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/meganet-technologies-global-limited-drhp_82612.html",
       "company": "Meganet Technologies Global Limited",
+      "documents": [],
+      "class": "ipo_coming",
+      "label": "IPO coming (draft filed)",
+      "classified_by": "source",
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "21da2dafad83",
+      "source": "sebi_drhp",
+      "source_name": "SEBI · Draft offer documents filed with SEBI",
+      "title": "VARDAAN BIOTECH LIMITED - CORRIGENDUM TO DRHP",
+      "published": "Nov 28, 2026",
+      "published_iso": "2026-11-28",
+      "link": "https://www.sebi.gov.in/filings/public-issues/nov-2026/vardaan-biotech-limited-corrigendum-to-drhp_106378.html",
+      "company": "VARDAAN BIOTECH LIMITED",
       "documents": [],
       "class": "ipo_coming",
       "label": "IPO coming (draft filed)",
@@ -2883,78 +2968,6 @@
       "supported": false,
       "event_id": null,
       "error": null
-    },
-    {
-      "id": "605337bba56c",
-      "source": "sebi_drhp",
-      "source_name": "SEBI · Draft offer documents filed with SEBI",
-      "title": "SNVA Traveltech Limited – UDRHP",
-      "published": "Nov 09, 2026",
-      "published_iso": "2026-11-09",
-      "link": "https://www.sebi.gov.in/filings/public-issues/nov-2026/snva-traveltech-limited-udrhp_105682.html",
-      "company": "SNVA Traveltech Limited",
-      "documents": [],
-      "class": "ipo_coming",
-      "label": "IPO coming (draft filed)",
-      "classified_by": "source",
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "266d8125245d",
-      "source": "sebi_drhp",
-      "source_name": "SEBI · Draft offer documents filed with SEBI",
-      "title": "Sillverton Industries Limited - Addendum to DRHP",
-      "published": "Nov 07, 2026",
-      "published_iso": "2026-11-07",
-      "link": "https://www.sebi.gov.in/filings/public-issues/nov-2026/sillverton-industries-limited-addendum-to-drhp_105681.html",
-      "company": "Sillverton Industries Limited",
-      "documents": [],
-      "class": "ipo_coming",
-      "label": "IPO coming (draft filed)",
-      "classified_by": "source",
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "7159016fa963",
-      "source": "sebi_drhp",
-      "source_name": "SEBI · Draft offer documents filed with SEBI",
-      "title": "South Eastern Coalfields Limited- DRHP",
-      "published": "Nov 04, 2026",
-      "published_iso": "2026-11-04",
-      "link": "https://www.sebi.gov.in/filings/public-issues/nov-2026/south-eastern-coalfields-limited-drhp_105620.html",
-      "company": "South Eastern Coalfields Limited",
-      "documents": [],
-      "class": "ipo_coming",
-      "label": "IPO coming (draft filed)",
-      "classified_by": "source",
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "7a4476eddba7",
-      "source": "sebi_drhp",
-      "source_name": "SEBI · Draft offer documents filed with SEBI",
-      "title": "Carlsberg India Limited- UDRHP-1",
-      "published": "Oct 29, 2026",
-      "published_iso": "2026-10-29",
-      "link": "https://www.sebi.gov.in/filings/public-issues/oct-2026/carlsberg-india-limited-udrhp-1_105485.html",
-      "company": "Carlsberg India Limited",
-      "documents": [],
-      "class": "ipo_coming",
-      "label": "IPO coming (draft filed)",
-      "classified_by": "source",
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
     }
   ],
   "events": [
@@ -3117,6 +3130,26 @@
         "6bb6d891cde8"
       ],
       "status": "unchanged"
+    },
+    {
+      "event_id": "svatantra_microfin_limited_ipo_202612",
+      "event_type": "ipo",
+      "company": "Svatantra Microfin Limited",
+      "documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797832965375.pdf",
+          "doc_type": "prospectus",
+          "note": "Svatantra Microfin Limited - Prospectus",
+          "from_class": "ipo_prospectus"
+        }
+      ],
+      "processable": true,
+      "missing": "",
+      "file": "events/auto/svatantra_microfin_limited_ipo_202612.json",
+      "items": [
+        "a02d2f2da5e3"
+      ],
+      "status": "updated"
     }
   ],
   "counts": {
@@ -3136,9 +3169,10 @@
       "outside the window": 52,
       "ipo_coming": 25
     },
-    "events": 8,
+    "events": 9,
     "events_by_status": {
-      "unchanged": 8
+      "unchanged": 8,
+      "updated": 1
     },
     "sources_failed": []
   }
