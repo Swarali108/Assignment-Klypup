@@ -1,7 +1,7 @@
 {
-  "refreshed_at": "2026-12-21T20:24:07+00:00",
+  "refreshed_at": "2026-12-22T09:25:44+00:00",
   "since_days": 7.0,
-  "window_start": "2026-12-14",
+  "window_start": "2026-12-15",
   "sources": [
     {
       "id": "sebi_rhp",
@@ -12,7 +12,7 @@
       "items": 24,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-21T20:24:07+00:00"
+      "checked_at": "2026-12-22T09:25:44+00:00"
     },
     {
       "id": "sebi_prospectus",
@@ -23,7 +23,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-21T20:24:07+00:00"
+      "checked_at": "2026-12-22T09:25:44+00:00"
     },
     {
       "id": "sebi_buyback_tender",
@@ -34,7 +34,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-21T20:24:07+00:00"
+      "checked_at": "2026-12-22T09:25:44+00:00"
     },
     {
       "id": "sebi_takeover_lof",
@@ -45,7 +45,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-21T20:24:07+00:00"
+      "checked_at": "2026-12-22T09:25:44+00:00"
     },
     {
       "id": "sebi_rss",
@@ -56,7 +56,7 @@
       "items": 30,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-21T20:24:07+00:00"
+      "checked_at": "2026-12-22T09:25:44+00:00"
     },
     {
       "id": "nse_rss",
@@ -66,7 +66,7 @@
       "reason": "Off by NSE's Terms of Use: \"User is prohibited to conduct any systematic or automated data collection activities (including scraping, data mining, data extraction and data harvesting) on or in relation to our Website\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-21T20:24:07+00:00"
+      "checked_at": "2026-12-22T09:25:44+00:00"
     },
     {
       "id": "bse_rss",
@@ -76,7 +76,7 @@
       "reason": "Off by BSE's disclaimer: \"Any reproduction, redistribution or transmission, for consideration or otherwise, of any such information contained in the Website is strictly prohibited\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-21T20:24:07+00:00"
+      "checked_at": "2026-12-22T09:25:44+00:00"
     },
     {
       "id": "sebi_drhp",
@@ -87,7 +87,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-21T20:24:07+00:00"
+      "checked_at": "2026-12-22T09:25:44+00:00"
     }
   ],
   "items": [
@@ -244,25 +244,14 @@
       "published_iso": "2026-12-14",
       "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/carlsberg-india-limited-rhp_106262.html",
       "company": "Carlsberg India Limited",
-      "documents": [
-        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797245667057.pdf",
-        "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Carlsberg%20India%20Limited%20-%20AP_p.pdf"
-      ],
+      "documents": [],
       "class": "ipo_rhp",
       "label": "IPO red herring prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
-      "event_id": "carlsberg_india_limited_ipo_202612",
-      "error": null,
-      "event_documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797245667057.pdf",
-          "doc_type": "rhp",
-          "note": "Carlsberg India Limited - RHP",
-          "from_class": "ipo_rhp"
-        }
-      ]
+      "event_id": null,
+      "error": null
     },
     {
       "id": "b5b8ebf74cde",
@@ -273,25 +262,14 @@
       "published_iso": "2026-12-14",
       "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/hotel-polo-towers-limited-rhp_106258.html",
       "company": "Hotel Polo Towers Limited",
-      "documents": [
-        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797232909370.pdf",
-        "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Hotel%20Polo%20Towers%20Limited-p_p.pdf"
-      ],
+      "documents": [],
       "class": "ipo_rhp",
       "label": "IPO red herring prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
-      "event_id": "hotel_polo_towers_limited_ipo_202612",
-      "error": null,
-      "event_documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797232909370.pdf",
-          "doc_type": "rhp",
-          "note": "Hotel Polo Towers Limited - RHP",
-          "from_class": "ipo_rhp"
-        }
-      ]
+      "event_id": null,
+      "error": null
     },
     {
       "id": "60f40593386f",
@@ -600,6 +578,62 @@
       "error": null
     },
     {
+      "id": "27024f7e36a3",
+      "source": "sebi_prospectus",
+      "source_name": "SEBI · Final offer documents filed with ROC",
+      "title": "Carlsberg India Limited - prospectus",
+      "published": "Dec 22, 2026",
+      "published_iso": "2026-12-22",
+      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/carlsberg-india-limited-prospectus_106410.html",
+      "company": "Carlsberg India Limited",
+      "documents": [
+        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797919988560.pdf"
+      ],
+      "class": "ipo_prospectus",
+      "label": "IPO prospectus",
+      "classified_by": "rule",
+      "event_type": "ipo",
+      "supported": true,
+      "event_id": "carlsberg_india_limited_ipo_202612",
+      "error": null,
+      "event_documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797919988560.pdf",
+          "doc_type": "prospectus",
+          "note": "Carlsberg India Limited - prospectus",
+          "from_class": "ipo_prospectus"
+        }
+      ]
+    },
+    {
+      "id": "4eeda1b5393e",
+      "source": "sebi_prospectus",
+      "source_name": "SEBI · Final offer documents filed with ROC",
+      "title": "Sillverton Industries Limited - Prospectus",
+      "published": "Dec 22, 2026",
+      "published_iso": "2026-12-22",
+      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/sillverton-industries-limited-prospectus_106404.html",
+      "company": "Sillverton Industries Limited",
+      "documents": [
+        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797915924440.pdf"
+      ],
+      "class": "ipo_prospectus",
+      "label": "IPO prospectus",
+      "classified_by": "rule",
+      "event_type": "ipo",
+      "supported": true,
+      "event_id": "sillverton_industries_limited_ipo_202612",
+      "error": null,
+      "event_documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797915924440.pdf",
+          "doc_type": "prospectus",
+          "note": "Sillverton Industries Limited - Prospectus",
+          "from_class": "ipo_prospectus"
+        }
+      ]
+    },
+    {
       "id": "a02d2f2da5e3",
       "source": "sebi_prospectus",
       "source_name": "SEBI · Final offer documents filed with ROC",
@@ -628,6 +662,24 @@
       ]
     },
     {
+      "id": "255fe96e078b",
+      "source": "sebi_prospectus",
+      "source_name": "SEBI · Final offer documents filed with ROC",
+      "title": "Social Worth Technologies Limited – Prospectus",
+      "published": "Dec 14, 2026",
+      "published_iso": "2026-12-14",
+      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/social-worth-technologies-limited-prospectus_106405.html",
+      "company": "Social Worth Technologies Limited",
+      "documents": [],
+      "class": "ipo_prospectus",
+      "label": "IPO prospectus",
+      "classified_by": "rule",
+      "event_type": "ipo",
+      "supported": true,
+      "event_id": null,
+      "error": null
+    },
+    {
       "id": "b6561f3a2221",
       "source": "sebi_prospectus",
       "source_name": "SEBI · Final offer documents filed with ROC",
@@ -636,24 +688,14 @@
       "published_iso": "2026-12-14",
       "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/tmc-transformers-india-limited-prospectus_106264.html",
       "company": "TMC TRANSFORMERS (INDIA) LIMITED",
-      "documents": [
-        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797245807314.pdf"
-      ],
+      "documents": [],
       "class": "ipo_prospectus",
       "label": "IPO prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
-      "event_id": "tmc_transformers_india_limited_ipo_202612",
-      "error": null,
-      "event_documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797245807314.pdf",
-          "doc_type": "prospectus",
-          "note": "TMC TRANSFORMERS (INDIA) LIMITED - Prospectus",
-          "from_class": "ipo_prospectus"
-        }
-      ]
+      "event_id": null,
+      "error": null
     },
     {
       "id": "8f0d094ba912",
@@ -1006,60 +1048,6 @@
       "published_iso": "2026-10-07",
       "link": "https://www.sebi.gov.in/filings/public-issues/oct-2026/nityas-gems-and-jewellery-limited-prospectus_105059.html",
       "company": "Nityas Gems and Jewellery Limited",
-      "documents": [],
-      "class": "ipo_prospectus",
-      "label": "IPO prospectus",
-      "classified_by": "rule",
-      "event_type": "ipo",
-      "supported": true,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "70cd2dfc44bc",
-      "source": "sebi_prospectus",
-      "source_name": "SEBI · Final offer documents filed with ROC",
-      "title": "Vishal Nirmiti Limited - Prospectus",
-      "published": "Oct 06, 2026",
-      "published_iso": "2026-10-06",
-      "link": "https://www.sebi.gov.in/filings/public-issues/oct-2026/vishal-nirmiti-limited-prospectus_105057.html",
-      "company": "Vishal Nirmiti Limited",
-      "documents": [],
-      "class": "ipo_prospectus",
-      "label": "IPO prospectus",
-      "classified_by": "rule",
-      "event_type": "ipo",
-      "supported": true,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "d45965e17ef6",
-      "source": "sebi_prospectus",
-      "source_name": "SEBI · Final offer documents filed with ROC",
-      "title": "Sonaselection India Limited - Prospectus",
-      "published": "Oct 01, 2026",
-      "published_iso": "2026-10-01",
-      "link": "https://www.sebi.gov.in/filings/public-issues/oct-2026/sonaselection-india-limited-prospectus_104876.html",
-      "company": "Sonaselection India Limited",
-      "documents": [],
-      "class": "ipo_prospectus",
-      "label": "IPO prospectus",
-      "classified_by": "rule",
-      "event_type": "ipo",
-      "supported": true,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "66d024f239f6",
-      "source": "sebi_prospectus",
-      "source_name": "SEBI · Final offer documents filed with ROC",
-      "title": "Runwal Enterprises Limited - Prospectus",
-      "published": "Oct 01, 2026",
-      "published_iso": "2026-10-01",
-      "link": "https://www.sebi.gov.in/filings/public-issues/oct-2026/runwal-enterprises-limited-prospectus_104856.html",
-      "company": "Runwal Enterprises Limited",
       "documents": [],
       "class": "ipo_prospectus",
       "label": "IPO prospectus",
@@ -1592,8 +1580,7 @@
       "event_type": null,
       "supported": false,
       "event_id": null,
-      "error": null,
-      "event_documents": []
+      "error": null
     },
     {
       "id": "6d0e44d716ac",
@@ -2100,6 +2087,24 @@
       "error": null
     },
     {
+      "id": "735ab3d39647",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Judgment dated 18.12.2026 passed by the Hon’ble SEBI Special Court, Mumbai in SEBI Special Case No. 58 of 2016 - SEBI v. Prakash Ceramics Limited & Anr.",
+      "published": "18 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/judgment-dated-18-12-2026-passed-by-the-hon-ble-sebi-special-court-mumbai-in-sebi-special-case-no-58-of-2016-sebi-v-prakash-ceramics-limited-and-anr-_106390.html",
+      "company": "Judgment dated 18.12.2026 passed by the Hon’ble SEBI Special Court, Mumbai in SEBI Special Case No. 58 of 2016",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
       "id": "fc23e8172548",
       "source": "sebi_rss",
       "source_name": "SEBI · RSS",
@@ -2496,24 +2501,6 @@
       "error": null
     },
     {
-      "id": "5d90801955bb",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Settlement order In the matter of Stakeboat Capital Trust II",
-      "published": "16 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-stakeboat-capital-trust-ii_106334.html",
-      "company": "Settlement order In the matter of Stakeboat Capital Trust II",
-      "documents": [],
-      "class": "other",
-      "label": "regulator's circular or order",
-      "classified_by": "rule",
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
       "id": "8bf097c70ed2",
       "source": "sebi_drhp",
       "source_name": "SEBI · Draft offer documents filed with SEBI",
@@ -2541,6 +2528,25 @@
       "published_iso": "2026-12-21",
       "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/chandan-steel-limited-udrhp-1_106383.html",
       "company": "Chandan Steel Limited - UDRHP",
+      "documents": [],
+      "class": "ipo_coming",
+      "label": "IPO coming (draft filed)",
+      "classified_by": "source",
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null,
+      "event_documents": []
+    },
+    {
+      "id": "0d1748f4ccfa",
+      "source": "sebi_drhp",
+      "source_name": "SEBI · Draft offer documents filed with SEBI",
+      "title": "SAFFRON SPECIALITY PAPERS LIMITED - DRHP",
+      "published": "Dec 18, 2026",
+      "published_iso": "2026-12-18",
+      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/saffron-speciality-papers-limited-drhp_106407.html",
+      "company": "SAFFRON SPECIALITY PAPERS LIMITED",
       "documents": [],
       "class": "ipo_coming",
       "label": "IPO coming (draft filed)",
@@ -2950,87 +2956,9 @@
       "supported": false,
       "event_id": null,
       "error": null
-    },
-    {
-      "id": "4d8fc8117f1d",
-      "source": "sebi_drhp",
-      "source_name": "SEBI · Draft offer documents filed with SEBI",
-      "title": "Hindustan Coca-Cola Holdings Limited - DRHP",
-      "published": "Nov 12, 2026",
-      "published_iso": "2026-11-12",
-      "link": "https://www.sebi.gov.in/filings/public-issues/nov-2026/hindustan-coca-cola-holdings-limited-drhp_105729.html",
-      "company": "Hindustan Coca-Cola Holdings Limited",
-      "documents": [],
-      "class": "ipo_coming",
-      "label": "IPO coming (draft filed)",
-      "classified_by": "source",
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
     }
   ],
   "events": [
-    {
-      "event_id": "carlsberg_india_limited_ipo_202612",
-      "event_type": "ipo",
-      "company": "Carlsberg India Limited",
-      "documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797245667057.pdf",
-          "doc_type": "rhp",
-          "note": "Carlsberg India Limited - RHP",
-          "from_class": "ipo_rhp"
-        }
-      ],
-      "processable": true,
-      "missing": "",
-      "file": "events/auto/carlsberg_india_limited_ipo_202612.json",
-      "items": [
-        "ec4020a04544"
-      ],
-      "status": "unchanged"
-    },
-    {
-      "event_id": "hotel_polo_towers_limited_ipo_202612",
-      "event_type": "ipo",
-      "company": "Hotel Polo Towers Limited",
-      "documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797232909370.pdf",
-          "doc_type": "rhp",
-          "note": "Hotel Polo Towers Limited - RHP",
-          "from_class": "ipo_rhp"
-        }
-      ],
-      "processable": true,
-      "missing": "",
-      "file": "events/auto/hotel_polo_towers_limited_ipo_202612.json",
-      "items": [
-        "b5b8ebf74cde"
-      ],
-      "status": "unchanged"
-    },
-    {
-      "event_id": "tmc_transformers_india_limited_ipo_202612",
-      "event_type": "ipo",
-      "company": "TMC TRANSFORMERS (INDIA) LIMITED",
-      "documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797245807314.pdf",
-          "doc_type": "prospectus",
-          "note": "TMC TRANSFORMERS (INDIA) LIMITED - Prospectus",
-          "from_class": "ipo_prospectus"
-        }
-      ],
-      "processable": true,
-      "missing": "",
-      "file": "events/auto/tmc_transformers_india_limited_ipo_202612.json",
-      "items": [
-        "b6561f3a2221"
-      ],
-      "status": "unchanged"
-    },
     {
       "event_id": "oravel_stays_limited_ipo_202612",
       "event_type": "ipo",
@@ -3150,6 +3078,46 @@
         "a02d2f2da5e3"
       ],
       "status": "unchanged"
+    },
+    {
+      "event_id": "carlsberg_india_limited_ipo_202612",
+      "event_type": "ipo",
+      "company": "Carlsberg India Limited",
+      "documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797919988560.pdf",
+          "doc_type": "prospectus",
+          "note": "Carlsberg India Limited - prospectus",
+          "from_class": "ipo_prospectus"
+        }
+      ],
+      "processable": true,
+      "missing": "",
+      "file": "events/auto/carlsberg_india_limited_ipo_202612.json",
+      "items": [
+        "27024f7e36a3"
+      ],
+      "status": "updated"
+    },
+    {
+      "event_id": "sillverton_industries_limited_ipo_202612",
+      "event_type": "ipo",
+      "company": "Sillverton Industries Limited",
+      "documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797915924440.pdf",
+          "doc_type": "prospectus",
+          "note": "Sillverton Industries Limited - Prospectus",
+          "from_class": "ipo_prospectus"
+        }
+      ],
+      "processable": true,
+      "missing": "",
+      "file": "events/auto/sillverton_industries_limited_ipo_202612.json",
+      "items": [
+        "4eeda1b5393e"
+      ],
+      "status": "updated"
     }
   ],
   "counts": {
@@ -3165,13 +3133,14 @@
     "per_class": {
       "ipo_rhp": 21,
       "ipo_prospectus": 26,
-      "other": 30,
-      "outside the window": 52,
+      "other": 29,
+      "outside the window": 53,
       "ipo_coming": 25
     },
-    "events": 9,
+    "events": 8,
     "events_by_status": {
-      "unchanged": 9
+      "unchanged": 6,
+      "updated": 2
     },
     "sources_failed": []
   }
