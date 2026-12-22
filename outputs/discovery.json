@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-22T09:25:44+00:00",
+  "refreshed_at": "2026-12-22T18:09:54+00:00",
   "since_days": 7.0,
   "window_start": "2026-12-15",
   "sources": [
@@ -12,7 +12,7 @@
       "items": 24,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-22T09:25:44+00:00"
+      "checked_at": "2026-12-22T18:09:54+00:00"
     },
     {
       "id": "sebi_prospectus",
@@ -23,7 +23,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-22T09:25:44+00:00"
+      "checked_at": "2026-12-22T18:09:54+00:00"
     },
     {
       "id": "sebi_buyback_tender",
@@ -34,7 +34,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-22T09:25:44+00:00"
+      "checked_at": "2026-12-22T18:09:54+00:00"
     },
     {
       "id": "sebi_takeover_lof",
@@ -45,7 +45,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-22T09:25:44+00:00"
+      "checked_at": "2026-12-22T18:09:54+00:00"
     },
     {
       "id": "sebi_rss",
@@ -56,7 +56,7 @@
       "items": 30,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-22T09:25:44+00:00"
+      "checked_at": "2026-12-22T18:09:54+00:00"
     },
     {
       "id": "nse_rss",
@@ -66,7 +66,7 @@
       "reason": "Off by NSE's Terms of Use: \"User is prohibited to conduct any systematic or automated data collection activities (including scraping, data mining, data extraction and data harvesting) on or in relation to our Website\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-22T09:25:44+00:00"
+      "checked_at": "2026-12-22T18:09:54+00:00"
     },
     {
       "id": "bse_rss",
@@ -76,7 +76,7 @@
       "reason": "Off by BSE's disclaimer: \"Any reproduction, redistribution or transmission, for consideration or otherwise, of any such information contained in the Website is strictly prohibited\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-22T09:25:44+00:00"
+      "checked_at": "2026-12-22T18:09:54+00:00"
     },
     {
       "id": "sebi_drhp",
@@ -87,10 +87,39 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-22T09:25:44+00:00"
+      "checked_at": "2026-12-22T18:09:54+00:00"
     }
   ],
   "items": [
+    {
+      "id": "913577dad3fa",
+      "source": "sebi_rhp",
+      "source_name": "SEBI · Red herring documents filed with ROC",
+      "title": "Oswal Cables Limited- RHP",
+      "published": "Dec 21, 2026",
+      "published_iso": "2026-12-21",
+      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/oswal-cables-limited-rhp_106412.html",
+      "company": "Oswal Cables Limited",
+      "documents": [
+        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797933083646.PDF",
+        "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Oswal%20Cables%20IPO%20-%20Abridged%20Prospectus_p.pdf"
+      ],
+      "class": "ipo_rhp",
+      "label": "IPO red herring prospectus",
+      "classified_by": "rule",
+      "event_type": "ipo",
+      "supported": true,
+      "event_id": "oswal_cables_limited_ipo_202612",
+      "error": null,
+      "event_documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797933083646.PDF",
+          "doc_type": "rhp",
+          "note": "Oswal Cables Limited- RHP",
+          "from_class": "ipo_rhp"
+        }
+      ]
+    },
     {
       "id": "7330feff10c9",
       "source": "sebi_rhp",
@@ -550,24 +579,6 @@
       "published_iso": "2026-11-28",
       "link": "https://www.sebi.gov.in/filings/public-issues/nov-2026/encube-ethicals-limited-rhp_103861.html",
       "company": "Encube Ethicals Limited",
-      "documents": [],
-      "class": "ipo_rhp",
-      "label": "IPO red herring prospectus",
-      "classified_by": "rule",
-      "event_type": "ipo",
-      "supported": true,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "5fdc1e55040c",
-      "source": "sebi_rhp",
-      "source_name": "SEBI · Red herring documents filed with ROC",
-      "title": "Integris Medtech Limited - RHP",
-      "published": "Nov 28, 2026",
-      "published_iso": "2026-11-28",
-      "link": "https://www.sebi.gov.in/filings/public-issues/nov-2026/integris-medtech-limited-rhp_98912.html",
-      "company": "Integris Medtech Limited",
       "documents": [],
       "class": "ipo_rhp",
       "label": "IPO red herring prospectus",
@@ -1961,6 +1972,114 @@
       "error": null
     },
     {
+      "id": "91d25da88c28",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "SEBI order for compliance - Release Order dated December 22, 2026 issued under RC No. 4048 of 2021 drawn against Shankeshwar Metals Private Limited in the matter of Presha Metallurgical Limited",
+      "published": "22 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-dated-december-22-2026-issued-under-rc-no-4048-of-2021-drawn-against-shankeshwar-metals-private-limited-in-the-matter-of-presha-metallurgical-limited_106427.html",
+      "company": "SEBI order for compliance",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "a170719567bc",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "SEBI Order for Compliance – Completion Order for Recovery Certificate No.7752 of 2024 against Mr. Sandeep Tiwari in the matter of Unregistered Investment Advisory Services.",
+      "published": "22 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-7752-of-2024-against-mr-sandeep-tiwari-in-the-matter-of-unregistered-investment-advisory-services-_106425.html",
+      "company": "SEBI Order for Compliance",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "090f4850a6d1",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "SEBI Order for Compliance – Completion Order for Recovery Certificate No. 4048 of 2021 against Shankeshwar Metals Pvt. Ltd.in the matter of Presha Metallurgical Limited.",
+      "published": "22 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-4048-of-2021-against-shankeshwar-metals-pvt-ltd-in-the-matter-of-presha-metallurgical-limited-_106423.html",
+      "company": "SEBI Order for Compliance",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "714ee652cea6",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Key decisions taken in the SEBI Board Meeting dated 22nd December, 2026",
+      "published": "22 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/key-decisions-taken-in-the-sebi-board-meeting-dated-22nd-december-2026_106422.html",
+      "company": "Key decisions taken in the SEBI Board Meeting dated 22nd December, 2026",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "f9724fd9f089",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "SEBI order for compliance - Release Order dated December 22, 2026 issued under RC No. 7752 of 2024 drawn against Mr. Sandeep Tiwari in the matter of Unregistered Investment Advisory Services.",
+      "published": "22 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-dated-december-22-2026-issued-under-rc-no-7752-of-2024-drawn-against-mr-sandeep-tiwari-in-the-matter-of-unregistered-investment-advisory-services-_106420.html",
+      "company": "SEBI order for compliance",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "01a13ee4f90a",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Adjudication Order in the matter of inspection of SMC Global Securities Limited",
+      "published": "22 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/adjudication-order-in-the-matter-of-inspection-of-smc-global-securities-limited_106417.html",
+      "company": "Adjudication Order in the matter of inspection of SMC Global Securities Limited",
+      "documents": [],
+      "class": "other",
+      "label": "regulator's circular or order",
+      "classified_by": "rule",
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
       "id": "25a0ea860e38",
       "source": "sebi_rss",
       "source_name": "SEBI · RSS",
@@ -2059,6 +2178,24 @@
       "published_iso": null,
       "link": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/cautionary-notice-to-public-regarding-unregulated-platforms-offering-fractional-ownerships-in-real-estate_106391.html",
       "company": "Cautionary Notice to Public regarding unregulated platforms offering fractional ownerships in real estate",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "3be455d1ab14",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "General Remittance Order against Kaushtubh Credit and Holdings Pvt Ltd in the matter of Alka India Ltd under Recovery Certificate no.9003 of 2026",
+      "published": "18 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-against-kaushtubh-credit-and-holdings-pvt-ltd-in-the-matter-of-alka-india-ltd-under-recovery-certificate-no-9003-of-2026_106418.html",
+      "company": "General Remittance Order against Kaushtubh Credit and Holdings Pvt Ltd in the matter of Alka India Ltd under Recovery Certificate no.9003 of 2026",
       "documents": [],
       "class": null,
       "label": null,
@@ -2369,132 +2506,6 @@
       "class": null,
       "label": null,
       "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "078030b125e0",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Appeal No. 7189 of 2026 filed by Ajay Singh",
-      "published": "17 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7189-of-2026-filed-by-ajay-singh_106348.html",
-      "company": "Appeal No. 7189 of 2026 filed by Ajay Singh",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "5a202992916b",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Appeal No. 7188 of 2026 filed by Hemant Chhajer",
-      "published": "17 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7188-of-2026-filed-by-hemant-chhajer_106347.html",
-      "company": "Appeal No. 7188 of 2026 filed by Hemant Chhajer",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "aaf6f8d504ac",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Appeal No. 7187 of 2026 filed by Akshay Naresh Sikchi",
-      "published": "17 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7187-of-2026-filed-by-akshay-naresh-sikchi_106346.html",
-      "company": "Appeal No. 7187 of 2026 filed by Akshay Naresh Sikchi",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "fd545fbd73b6",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "General Remittance dated 17.12.2026 against Pratik Rameshchandra Shah  (PAN:ALWPS7673Q) [Defaulter] in the matter of Platinum Corporations Ltd. under Recovery Certificate No. 582 of 2015",
-      "published": "17 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-dated-17-12-2026-against-pratik-rameshchandra-shah-pan-alwps7673q-defaulter-in-the-matter-of-platinum-corporations-ltd-under-recovery-certificate-no-582-of-2015_106337.html",
-      "company": "General Remittance dated 17.12.2026 against Pratik Rameshchandra Shah  (PAN:ALWPS7673Q) [Defaulter] in the matter of Platinum Corporations Ltd. under Recovery Certificate No. 582 of 2015",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "6afb2a6002f3",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "General Remittance Order dated December 17, 2026 against Sunitadevi Niranjan Agarwal (PAN: ADRPS3295H) in the matter of Kalahridhaan Trendz Limited under RC No. 9311 of 2026",
-      "published": "17 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-17-2026-against-sunitadevi-niranjan-agarwal-pan-adrps3295h-in-the-matter-of-kalahridhaan-trendz-limited-under-rc-no-9311-of-2026_106320.html",
-      "company": "General Remittance Order dated December 17, 2026 against Sunitadevi Niranjan Agarwal (PAN: ADRPS3295H) in the matter of Kalahridhaan Trendz Limited under RC No. 9311 of 2026",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "b82703885443",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "General Remittance Order dated December 17, 2026 against Aditya N Agarwal (PAN: AKTPA4024B) in the matter of Kalahridhaan Trendz Limited under RC No. 9310 of 2026",
-      "published": "17 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-17-2026-against-aditya-n-agarwal-pan-aktpa4024b-in-the-matter-of-kalahridhaan-trendz-limited-under-rc-no-9310-of-2026_106318.html",
-      "company": "General Remittance Order dated December 17, 2026 against Aditya N Agarwal (PAN: AKTPA4024B) in the matter of Kalahridhaan Trendz Limited under RC No. 9310 of 2026",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "aa9311136265",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Settlement order in the matter of Aavishkaar India Micro Venture Capital Fund",
-      "published": "16 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-aavishkaar-india-micro-venture-capital-fund_106335.html",
-      "company": "Settlement order in the matter of Aavishkaar India Micro Venture Capital Fund",
-      "documents": [],
-      "class": "other",
-      "label": "regulator's circular or order",
-      "classified_by": "rule",
       "event_type": null,
       "supported": false,
       "event_id": null,
@@ -3060,6 +3071,26 @@
       "status": "unchanged"
     },
     {
+      "event_id": "oswal_cables_limited_ipo_202612",
+      "event_type": "ipo",
+      "company": "Oswal Cables Limited",
+      "documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797933083646.PDF",
+          "doc_type": "rhp",
+          "note": "Oswal Cables Limited- RHP",
+          "from_class": "ipo_rhp"
+        }
+      ],
+      "processable": true,
+      "missing": "",
+      "file": "events/auto/oswal_cables_limited_ipo_202612.json",
+      "items": [
+        "913577dad3fa"
+      ],
+      "status": "created"
+    },
+    {
       "event_id": "svatantra_microfin_limited_ipo_202612",
       "event_type": "ipo",
       "company": "Svatantra Microfin Limited",
@@ -3097,7 +3128,7 @@
       "items": [
         "27024f7e36a3"
       ],
-      "status": "updated"
+      "status": "unchanged"
     },
     {
       "event_id": "sillverton_industries_limited_ipo_202612",
@@ -3117,7 +3148,7 @@
       "items": [
         "4eeda1b5393e"
       ],
-      "status": "updated"
+      "status": "unchanged"
     }
   ],
   "counts": {
@@ -3137,10 +3168,10 @@
       "outside the window": 53,
       "ipo_coming": 25
     },
-    "events": 8,
+    "events": 9,
     "events_by_status": {
-      "unchanged": 6,
-      "updated": 2
+      "unchanged": 8,
+      "created": 1
     },
     "sources_failed": []
   }
