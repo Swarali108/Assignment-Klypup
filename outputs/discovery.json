@@ -1,7 +1,7 @@
 {
-  "refreshed_at": "2026-12-22T18:09:54+00:00",
+  "refreshed_at": "2026-12-23T09:00:10+00:00",
   "since_days": 7.0,
-  "window_start": "2026-12-15",
+  "window_start": "2026-12-16",
   "sources": [
     {
       "id": "sebi_rhp",
@@ -12,7 +12,7 @@
       "items": 24,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-22T18:09:54+00:00"
+      "checked_at": "2026-12-23T09:00:10+00:00"
     },
     {
       "id": "sebi_prospectus",
@@ -23,7 +23,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-22T18:09:54+00:00"
+      "checked_at": "2026-12-23T09:00:10+00:00"
     },
     {
       "id": "sebi_buyback_tender",
@@ -34,7 +34,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-22T18:09:54+00:00"
+      "checked_at": "2026-12-23T09:00:10+00:00"
     },
     {
       "id": "sebi_takeover_lof",
@@ -45,7 +45,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-22T18:09:54+00:00"
+      "checked_at": "2026-12-23T09:00:10+00:00"
     },
     {
       "id": "sebi_rss",
@@ -56,7 +56,7 @@
       "items": 30,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-22T18:09:54+00:00"
+      "checked_at": "2026-12-23T09:00:10+00:00"
     },
     {
       "id": "nse_rss",
@@ -66,7 +66,7 @@
       "reason": "Off by NSE's Terms of Use: \"User is prohibited to conduct any systematic or automated data collection activities (including scraping, data mining, data extraction and data harvesting) on or in relation to our Website\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-22T18:09:54+00:00"
+      "checked_at": "2026-12-23T09:00:10+00:00"
     },
     {
       "id": "bse_rss",
@@ -76,7 +76,7 @@
       "reason": "Off by BSE's disclaimer: \"Any reproduction, redistribution or transmission, for consideration or otherwise, of any such information contained in the Website is strictly prohibited\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-22T18:09:54+00:00"
+      "checked_at": "2026-12-23T09:00:10+00:00"
     },
     {
       "id": "sebi_drhp",
@@ -87,10 +87,39 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-22T18:09:54+00:00"
+      "checked_at": "2026-12-23T09:00:10+00:00"
     }
   ],
   "items": [
+    {
+      "id": "35b5e32c6172",
+      "source": "sebi_rhp",
+      "source_name": "SEBI · Red herring documents filed with ROC",
+      "title": "Shriram Food Industry Limited - Red Herring Prospectus",
+      "published": "Dec 23, 2026",
+      "published_iso": "2026-12-23",
+      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/shriram-food-industry-limited-red-herring-prospectus_106436.html",
+      "company": "Shriram Food Industry Limited",
+      "documents": [
+        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798007452585.pdf",
+        "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Shriram%20Food%20Industry%20Limited%20%20-%20AP_p.pdf"
+      ],
+      "class": "ipo_rhp",
+      "label": "IPO red herring prospectus",
+      "classified_by": "rule",
+      "event_type": "ipo",
+      "supported": true,
+      "event_id": "shriram_food_industry_limited_ipo_202612",
+      "error": null,
+      "event_documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798007452585.pdf",
+          "doc_type": "rhp",
+          "note": "Shriram Food Industry Limited - Red Herring Prospectus",
+          "from_class": "ipo_rhp"
+        }
+      ]
+    },
     {
       "id": "913577dad3fa",
       "source": "sebi_rhp",
@@ -216,24 +245,14 @@
       "published_iso": "2026-12-15",
       "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/oravel-stays-limited-prospectus_106310.html",
       "company": "Oravel Stays Limited",
-      "documents": [
-        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797483707980.pdf"
-      ],
+      "documents": [],
       "class": "ipo_prospectus",
       "label": "IPO prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
-      "event_id": "oravel_stays_limited_ipo_202612",
-      "error": null,
-      "event_documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797483707980.pdf",
-          "doc_type": "prospectus",
-          "note": "Oravel Stays Limited - Prospectus",
-          "from_class": "ipo_prospectus"
-        }
-      ]
+      "event_id": null,
+      "error": null
     },
     {
       "id": "3e6346f73374",
@@ -244,25 +263,14 @@
       "published_iso": "2026-12-15",
       "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/anjali-labtech-limited-rhp_106285.html",
       "company": "Anjali LabTech Limited",
-      "documents": [
-        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797332001156.PDF",
-        "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Anjali%20LabTech%20Limited-p_p.PDF"
-      ],
+      "documents": [],
       "class": "ipo_rhp",
       "label": "IPO red herring prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
-      "event_id": "anjali_labtech_limited_ipo_202612",
-      "error": null,
-      "event_documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797332001156.PDF",
-          "doc_type": "rhp",
-          "note": "Anjali LabTech Limited - RHP",
-          "from_class": "ipo_rhp"
-        }
-      ]
+      "event_id": null,
+      "error": null
     },
     {
       "id": "ec4020a04544",
@@ -561,24 +569,6 @@
       "published_iso": "2026-11-29",
       "link": "https://www.sebi.gov.in/filings/public-issues/nov-2026/swara-baby-products-limited-rhp_103317.html",
       "company": "Swara Baby Products Limited",
-      "documents": [],
-      "class": "ipo_rhp",
-      "label": "IPO red herring prospectus",
-      "classified_by": "rule",
-      "event_type": "ipo",
-      "supported": true,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "f50f0c4152b6",
-      "source": "sebi_rhp",
-      "source_name": "SEBI · Red herring documents filed with ROC",
-      "title": "Encube Ethicals Limited - RHP",
-      "published": "Nov 28, 2026",
-      "published_iso": "2026-11-28",
-      "link": "https://www.sebi.gov.in/filings/public-issues/nov-2026/encube-ethicals-limited-rhp_103861.html",
-      "company": "Encube Ethicals Limited",
       "documents": [],
       "class": "ipo_rhp",
       "label": "IPO red herring prospectus",
@@ -1519,6 +1509,25 @@
       "error": null
     },
     {
+      "id": "2a39dbbf5231",
+      "source": "sebi_takeover_lof",
+      "source_name": "SEBI · Takeovers: letters of offer",
+      "title": "Mudra Financial Services Limited",
+      "published": "Dec 18, 2026",
+      "published_iso": "2026-12-18",
+      "link": "https://www.sebi.gov.in/filings/takeovers/dec-2026/mudra-financial-services-limited_106439.html",
+      "company": "Mudra Financial Services Limited",
+      "documents": [],
+      "class": "other",
+      "label": "takeover open offer",
+      "classified_by": "source",
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null,
+      "event_documents": []
+    },
+    {
       "id": "67449b5bdaa5",
       "source": "sebi_takeover_lof",
       "source_name": "SEBI · Takeovers: letters of offer",
@@ -1572,8 +1581,7 @@
       "event_type": null,
       "supported": false,
       "event_id": null,
-      "error": null,
-      "event_documents": []
+      "error": null
     },
     {
       "id": "9f0fa475051c",
@@ -1944,24 +1952,6 @@
       "published_iso": "2026-10-26",
       "link": "https://www.sebi.gov.in/filings/takeovers/oct-2026/hittco-tools-limited_105442.html",
       "company": "Hittco Tools Limited",
-      "documents": [],
-      "class": "other",
-      "label": "takeover open offer",
-      "classified_by": "source",
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "e055e57cd4f0",
-      "source": "sebi_takeover_lof",
-      "source_name": "SEBI · Takeovers: letters of offer",
-      "title": "Charms Industries Limited",
-      "published": "Oct 26, 2026",
-      "published_iso": "2026-10-26",
-      "link": "https://www.sebi.gov.in/filings/takeovers/oct-2026/charms-industries-limited_105435.html",
-      "company": "Charms Industries Limited",
       "documents": [],
       "class": "other",
       "label": "takeover open offer",
@@ -2971,46 +2961,6 @@
   ],
   "events": [
     {
-      "event_id": "oravel_stays_limited_ipo_202612",
-      "event_type": "ipo",
-      "company": "Oravel Stays Limited",
-      "documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797483707980.pdf",
-          "doc_type": "prospectus",
-          "note": "Oravel Stays Limited - Prospectus",
-          "from_class": "ipo_prospectus"
-        }
-      ],
-      "processable": true,
-      "missing": "",
-      "file": "events/auto/oravel_stays_limited_ipo_202612.json",
-      "items": [
-        "7f46b1bd74b5"
-      ],
-      "status": "unchanged"
-    },
-    {
-      "event_id": "anjali_labtech_limited_ipo_202612",
-      "event_type": "ipo",
-      "company": "Anjali LabTech Limited",
-      "documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797332001156.PDF",
-          "doc_type": "rhp",
-          "note": "Anjali LabTech Limited - RHP",
-          "from_class": "ipo_rhp"
-        }
-      ],
-      "processable": true,
-      "missing": "",
-      "file": "events/auto/anjali_labtech_limited_ipo_202612.json",
-      "items": [
-        "3e6346f73374"
-      ],
-      "status": "unchanged"
-    },
-    {
       "event_id": "sagar_defence_engineering_limite_ipo_202612",
       "event_type": "ipo",
       "company": "Sagar Defence Engineering Limite",
@@ -3088,7 +3038,7 @@
       "items": [
         "913577dad3fa"
       ],
-      "status": "created"
+      "status": "unchanged"
     },
     {
       "event_id": "svatantra_microfin_limited_ipo_202612",
@@ -3149,6 +3099,26 @@
         "4eeda1b5393e"
       ],
       "status": "unchanged"
+    },
+    {
+      "event_id": "shriram_food_industry_limited_ipo_202612",
+      "event_type": "ipo",
+      "company": "Shriram Food Industry Limited",
+      "documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798007452585.pdf",
+          "doc_type": "rhp",
+          "note": "Shriram Food Industry Limited - Red Herring Prospectus",
+          "from_class": "ipo_rhp"
+        }
+      ],
+      "processable": true,
+      "missing": "",
+      "file": "events/auto/shriram_food_industry_limited_ipo_202612.json",
+      "items": [
+        "35b5e32c6172"
+      ],
+      "status": "created"
     }
   ],
   "counts": {
@@ -3168,9 +3138,9 @@
       "outside the window": 53,
       "ipo_coming": 25
     },
-    "events": 9,
+    "events": 8,
     "events_by_status": {
-      "unchanged": 8,
+      "unchanged": 7,
       "created": 1
     },
     "sources_failed": []
