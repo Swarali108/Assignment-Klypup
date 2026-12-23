@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-23T09:00:10+00:00",
+  "refreshed_at": "2026-12-23T18:06:37+00:00",
   "since_days": 7.0,
   "window_start": "2026-12-16",
   "sources": [
@@ -12,7 +12,7 @@
       "items": 24,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-23T09:00:10+00:00"
+      "checked_at": "2026-12-23T18:06:37+00:00"
     },
     {
       "id": "sebi_prospectus",
@@ -23,7 +23,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-23T09:00:10+00:00"
+      "checked_at": "2026-12-23T18:06:37+00:00"
     },
     {
       "id": "sebi_buyback_tender",
@@ -34,7 +34,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-23T09:00:10+00:00"
+      "checked_at": "2026-12-23T18:06:37+00:00"
     },
     {
       "id": "sebi_takeover_lof",
@@ -45,7 +45,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-23T09:00:10+00:00"
+      "checked_at": "2026-12-23T18:06:37+00:00"
     },
     {
       "id": "sebi_rss",
@@ -56,7 +56,7 @@
       "items": 30,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-23T09:00:10+00:00"
+      "checked_at": "2026-12-23T18:06:37+00:00"
     },
     {
       "id": "nse_rss",
@@ -66,7 +66,7 @@
       "reason": "Off by NSE's Terms of Use: \"User is prohibited to conduct any systematic or automated data collection activities (including scraping, data mining, data extraction and data harvesting) on or in relation to our Website\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-23T09:00:10+00:00"
+      "checked_at": "2026-12-23T18:06:37+00:00"
     },
     {
       "id": "bse_rss",
@@ -76,7 +76,7 @@
       "reason": "Off by BSE's disclaimer: \"Any reproduction, redistribution or transmission, for consideration or otherwise, of any such information contained in the Website is strictly prohibited\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-23T09:00:10+00:00"
+      "checked_at": "2026-12-23T18:06:37+00:00"
     },
     {
       "id": "sebi_drhp",
@@ -87,7 +87,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-23T09:00:10+00:00"
+      "checked_at": "2026-12-23T18:06:37+00:00"
     }
   ],
   "items": [
@@ -1962,6 +1962,114 @@
       "error": null
     },
     {
+      "id": "9056bb68696b",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Exemption Order in the matter of Naga Dhunseri Group Limited",
+      "published": "23 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/exemption-order-in-the-matter-of-naga-dhunseri-group-limited_106458.html",
+      "company": "Exemption Order in the matter of Naga Dhunseri Group Limited",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "688182e138d7",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Framework for deployment of funds by Clearing Corporations",
+      "published": "23 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-deployment-of-funds-by-clearing-corporations_106454.html",
+      "company": "Framework for deployment of funds by Clearing Corporations",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "f05059498d9c",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Order in the matter of certain Investment Advisers and Research Analysts",
+      "published": "23 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/order-in-the-matter-of-certain-investment-advisers-and-research-analysts_106451.html",
+      "company": "Order in the matter of certain Investment Advisers and Research Analysts",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "feb06409fed6",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Ex-Parte Interim Order in the matter of Infinity Software Solution and others",
+      "published": "23 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/ex-parte-interim-order-in-the-matter-of-infinity-software-solution-and-others_106449.html",
+      "company": "Ex-Parte Interim Order in the matter of Infinity Software Solution and others",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "1e85572a789d",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Release Order dated 22.12.2026 issued in RC No. 9324 of 2026 against Rushabh Shroff (PAN: ATZPS8741C)",
+      "published": "22 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-22-12-2026-issued-in-rc-no-9324-of-2026-against-rushabh-shroff-pan-atzps8741c-_106444.html",
+      "company": "Release Order dated 22.12.2026 issued in RC No. 9324 of 2026 against Rushabh Shroff (PAN: ATZPS8741C)",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "9b0f3636f48b",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Notice of Completion of Recovery Certificate dated 22.12.2026 issued in RC No. 9324 of 2026 against Rushabh Shroff (PAN: ATZPS8741C)",
+      "published": "22 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-completion-of-recovery-certificate-dated-22-12-2026-issued-in-rc-no-9324-of-2026-against-rushabh-shroff-pan-atzps8741c-_106442.html",
+      "company": "Notice of Completion of Recovery Certificate dated 22.12.2026 issued in RC No. 9324 of 2026 against Rushabh Shroff (PAN: ATZPS8741C)",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
       "id": "91d25da88c28",
       "source": "sebi_rss",
       "source_name": "SEBI · RSS",
@@ -2064,6 +2172,24 @@
       "class": "other",
       "label": "regulator's circular or order",
       "classified_by": "rule",
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "f053318bd2a0",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Notice of Attachment of Bank Accounts and Demat Accounts with AP No. 15937 & 15938 of 2026 dated December 21, 2026 against Tirumala Lakshmi Venkata Ramesh  (PAN: ADMPT9962D) [Defaulter] In the matter of Shares Bazaar Pvt Ltd.- Research Analyst. under Recovery Certificate No. 9330 of 2026",
+      "published": "21 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-accounts-and-demat-accounts-with-ap-no-15937-and-15938-of-2026-dated-december-21-2026-against-tirumala-lakshmi-venkata-ramesh-pan-admpt9962d-defaulter-in-the-matter-_106453.html",
+      "company": "Notice of Attachment of Bank Accounts and Demat Accounts with AP No. 15937 & 15938 of 2026 dated December 21, 2026 against Tirumala Lakshmi Venkata Ramesh  (PAN: ADMPT9962D) [Defaulter] In the matter of Shares Bazaar Pvt Ltd",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
       "event_type": null,
       "supported": false,
       "event_id": null,
@@ -2376,130 +2502,23 @@
       "error": null
     },
     {
-      "id": "edafc577166a",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Common Advertisement Code for Specified SEBI Regulated Entities",
-      "published": "18 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/legal/circulars/dec-2026/common-advertisement-code-for-specified-sebi-regulated-entities_106360.html",
-      "company": "Common Advertisement Code for Specified SEBI Regulated Entities",
+      "id": "fef5c5b973b9",
+      "source": "sebi_drhp",
+      "source_name": "SEBI · Draft offer documents filed with SEBI",
+      "title": "Absolute Projects (India) Limited - Addendum to DRHP",
+      "published": "Dec 22, 2026",
+      "published_iso": "2026-12-22",
+      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/absolute-projects-india-limited-addendum-to-drhp_106448.html",
+      "company": "Absolute Projects (India) Limited",
       "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
+      "class": "ipo_coming",
+      "label": "IPO coming (draft filed)",
+      "classified_by": "source",
       "event_type": null,
       "supported": false,
       "event_id": null,
-      "error": null
-    },
-    {
-      "id": "5be2dccb39d7",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Appeal No. 7193 of 2026 filed by Navnii Shenoy",
-      "published": "18 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7193-of-2026-filed-by-navnii-shenoy_106197.html",
-      "company": "Appeal No. 7193 of 2026 filed by Navnii Shenoy",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "c3090b5d27a2",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Appeal No. 7192 of 2026 filed by Krishna Kumar Singh",
-      "published": "18 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7192-of-2026-filed-by-krishna-kumar-singh_106195.html",
-      "company": "Appeal No. 7192 of 2026 filed by Krishna Kumar Singh",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "c4182b5c8cea",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Appeal No. 7191 of 2026 filed by Sawai Ram",
-      "published": "18 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7191-of-2026-filed-by-sawai-ram_106194.html",
-      "company": "Appeal No. 7191 of 2026 filed by Sawai Ram",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "ceeae3807429",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Appeal No. 7194 & 7195 of 2026 filed by Vinod Kumar Jain",
-      "published": "18 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7194-and-7195-of-2026-filed-by-vinod-kumar-jain_106192.html",
-      "company": "Appeal No. 7194 & 7195 of 2026 filed by Vinod Kumar Jain",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "a80069b72015",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Order in respect of Vijay Chemical Industries India P Ltd issued under RC-3747 of 2021 drawn against Chromatic India Ltd",
-      "published": "17 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/order-in-respect-of-vijay-chemical-industries-india-p-ltd-issued-under-rc-3747-of-2021-drawn-against-chromatic-india-ltd_106357.html",
-      "company": "Order in respect of Vijay Chemical Industries India P Ltd issued under RC-3747 of 2021 drawn against Chromatic India Ltd",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "5e6c1ea36fdf",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Order in respect of Gharda Chemicals Ltd issued under RC-3747 of 2021 drawn against Chromatic India Ltd",
-      "published": "17 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/order-in-respect-of-gharda-chemicals-ltd-issued-under-rc-3747-of-2021-drawn-against-chromatic-india-ltd_106356.html",
-      "company": "Order in respect of Gharda Chemicals Ltd issued under RC-3747 of 2021 drawn against Chromatic India Ltd",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
+      "error": null,
+      "event_documents": []
     },
     {
       "id": "8bf097c70ed2",
@@ -2939,24 +2958,6 @@
       "supported": false,
       "event_id": null,
       "error": null
-    },
-    {
-      "id": "2c6a55ee4a55",
-      "source": "sebi_drhp",
-      "source_name": "SEBI · Draft offer documents filed with SEBI",
-      "title": "Learnfluence Education Limited - Addendum to DRHP",
-      "published": "Nov 12, 2026",
-      "published_iso": "2026-11-12",
-      "link": "https://www.sebi.gov.in/filings/public-issues/nov-2026/learnfluence-education-limited-addendum-to-drhp_105776.html",
-      "company": "Learnfluence Education Limited",
-      "documents": [],
-      "class": "ipo_coming",
-      "label": "IPO coming (draft filed)",
-      "classified_by": "source",
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
     }
   ],
   "events": [
@@ -3118,7 +3119,7 @@
       "items": [
         "35b5e32c6172"
       ],
-      "status": "created"
+      "status": "unchanged"
     }
   ],
   "counts": {
@@ -3140,8 +3141,7 @@
     },
     "events": 8,
     "events_by_status": {
-      "unchanged": 7,
-      "created": 1
+      "unchanged": 8
     },
     "sources_failed": []
   }
