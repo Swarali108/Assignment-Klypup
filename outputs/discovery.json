@@ -1,7 +1,7 @@
 {
-  "refreshed_at": "2026-12-23T18:06:37+00:00",
+  "refreshed_at": "2026-12-24T09:12:34+00:00",
   "since_days": 7.0,
-  "window_start": "2026-12-16",
+  "window_start": "2026-12-17",
   "sources": [
     {
       "id": "sebi_rhp",
@@ -12,7 +12,7 @@
       "items": 24,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-23T18:06:37+00:00"
+      "checked_at": "2026-12-24T09:12:34+00:00"
     },
     {
       "id": "sebi_prospectus",
@@ -23,7 +23,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-23T18:06:37+00:00"
+      "checked_at": "2026-12-24T09:12:34+00:00"
     },
     {
       "id": "sebi_buyback_tender",
@@ -34,7 +34,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-23T18:06:37+00:00"
+      "checked_at": "2026-12-24T09:12:34+00:00"
     },
     {
       "id": "sebi_takeover_lof",
@@ -45,7 +45,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-23T18:06:37+00:00"
+      "checked_at": "2026-12-24T09:12:34+00:00"
     },
     {
       "id": "sebi_rss",
@@ -56,7 +56,7 @@
       "items": 30,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-23T18:06:37+00:00"
+      "checked_at": "2026-12-24T09:12:34+00:00"
     },
     {
       "id": "nse_rss",
@@ -66,7 +66,7 @@
       "reason": "Off by NSE's Terms of Use: \"User is prohibited to conduct any systematic or automated data collection activities (including scraping, data mining, data extraction and data harvesting) on or in relation to our Website\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-23T18:06:37+00:00"
+      "checked_at": "2026-12-24T09:12:34+00:00"
     },
     {
       "id": "bse_rss",
@@ -76,7 +76,7 @@
       "reason": "Off by BSE's disclaimer: \"Any reproduction, redistribution or transmission, for consideration or otherwise, of any such information contained in the Website is strictly prohibited\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-23T18:06:37+00:00"
+      "checked_at": "2026-12-24T09:12:34+00:00"
     },
     {
       "id": "sebi_drhp",
@@ -87,7 +87,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-23T18:06:37+00:00"
+      "checked_at": "2026-12-24T09:12:34+00:00"
     }
   ],
   "items": [
@@ -158,25 +158,14 @@
       "published_iso": "2026-12-16",
       "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/sagar-defence-engineering-limite-rhp_106311.html",
       "company": "Sagar Defence Engineering Limite",
-      "documents": [
-        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797484057446.pdf",
-        "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Sagar%20Defence%20Engineering%20Limite%20-%20AP_p.pdf"
-      ],
+      "documents": [],
       "class": "ipo_rhp",
       "label": "IPO red herring prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
-      "event_id": "sagar_defence_engineering_limite_ipo_202612",
-      "error": null,
-      "event_documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797484057446.pdf",
-          "doc_type": "rhp",
-          "note": "Sagar Defence Engineering Limite - RHP",
-          "from_class": "ipo_rhp"
-        }
-      ]
+      "event_id": null,
+      "error": null
     },
     {
       "id": "62bf5f80fd70",
@@ -187,25 +176,14 @@
       "published_iso": "2026-12-16",
       "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/krishna-buildspace-limited-rhp_106295.html",
       "company": "Krishna Buildspace Limited",
-      "documents": [
-        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797404463504.pdf",
-        "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/KBL_Annexure%20II_Abridged%20Prospectus_p.pdf"
-      ],
+      "documents": [],
       "class": "ipo_rhp",
       "label": "IPO red herring prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
-      "event_id": "krishna_buildspace_limited_ipo_202612",
-      "error": null,
-      "event_documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797404463504.pdf",
-          "doc_type": "rhp",
-          "note": "Krishna Buildspace Limited - RHP",
-          "from_class": "ipo_rhp"
-        }
-      ]
+      "event_id": null,
+      "error": null
     },
     {
       "id": "6bb6d891cde8",
@@ -216,25 +194,14 @@
       "published_iso": "2026-12-16",
       "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/supreet-chemicals-limited-rhp_106294.html",
       "company": "Supreet Chemicals Limited",
-      "documents": [
-        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797404225618.pdf",
-        "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Supreet%20Chemicals%20Limited_AP_p.pdf"
-      ],
+      "documents": [],
       "class": "ipo_rhp",
       "label": "IPO red herring prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
-      "event_id": "supreet_chemicals_limited_ipo_202612",
-      "error": null,
-      "event_documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797404225618.pdf",
-          "doc_type": "rhp",
-          "note": "Supreet Chemicals Limited - RHP",
-          "from_class": "ipo_rhp"
-        }
-      ]
+      "event_id": null,
+      "error": null
     },
     {
       "id": "7f46b1bd74b5",
@@ -577,6 +544,34 @@
       "supported": true,
       "event_id": null,
       "error": null
+    },
+    {
+      "id": "008d85a093a5",
+      "source": "sebi_prospectus",
+      "source_name": "SEBI · Final offer documents filed with ROC",
+      "title": "APPL Containers Limited - Prospectus",
+      "published": "Dec 24, 2026",
+      "published_iso": "2026-12-24",
+      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/appl-containers-limited-prospectus_106472.html",
+      "company": "APPL Containers Limited",
+      "documents": [
+        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798101677247.pdf"
+      ],
+      "class": "ipo_prospectus",
+      "label": "IPO prospectus",
+      "classified_by": "rule",
+      "event_type": "ipo",
+      "supported": true,
+      "event_id": "appl_containers_limited_ipo_202612",
+      "error": null,
+      "event_documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798101677247.pdf",
+          "doc_type": "prospectus",
+          "note": "APPL Containers Limited - Prospectus",
+          "from_class": "ipo_prospectus"
+        }
+      ]
     },
     {
       "id": "27024f7e36a3",
@@ -1031,24 +1026,6 @@
       "published_iso": "2026-10-16",
       "link": "https://www.sebi.gov.in/filings/public-issues/oct-2026/hd-fire-protect-limited-prospectus_105337.html",
       "company": "HD Fire Protect Limited",
-      "documents": [],
-      "class": "ipo_prospectus",
-      "label": "IPO prospectus",
-      "classified_by": "rule",
-      "event_type": "ipo",
-      "supported": true,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "1bcf3a5ab5a8",
-      "source": "sebi_prospectus",
-      "source_name": "SEBI · Final offer documents filed with ROC",
-      "title": "Nityas Gems and Jewellery Limited - Prospectus",
-      "published": "Oct 07, 2026",
-      "published_iso": "2026-10-07",
-      "link": "https://www.sebi.gov.in/filings/public-issues/oct-2026/nityas-gems-and-jewellery-limited-prospectus_105059.html",
-      "company": "Nityas Gems and Jewellery Limited",
       "documents": [],
       "class": "ipo_prospectus",
       "label": "IPO prospectus",
@@ -2578,25 +2555,6 @@
       "event_documents": []
     },
     {
-      "id": "d3745184317b",
-      "source": "sebi_drhp",
-      "source_name": "SEBI · Draft offer documents filed with SEBI",
-      "title": "ECO FUEL SYSTEMS (INDIA) LIMITED - RHP",
-      "published": "Dec 18, 2026",
-      "published_iso": "2026-12-18",
-      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/eco-fuel-systems-india-limited-rhp_106359.html",
-      "company": "ECO FUEL SYSTEMS (INDIA) LIMITED",
-      "documents": [],
-      "class": "ipo_coming",
-      "label": "IPO coming (draft filed)",
-      "classified_by": "source",
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null,
-      "event_documents": []
-    },
-    {
       "id": "46d214fc9e19",
       "source": "sebi_drhp",
       "source_name": "SEBI · Draft offer documents filed with SEBI",
@@ -2958,69 +2916,27 @@
       "supported": false,
       "event_id": null,
       "error": null
+    },
+    {
+      "id": "2c6a55ee4a55",
+      "source": "sebi_drhp",
+      "source_name": "SEBI · Draft offer documents filed with SEBI",
+      "title": "Learnfluence Education Limited - Addendum to DRHP",
+      "published": "Nov 12, 2026",
+      "published_iso": "2026-11-12",
+      "link": "https://www.sebi.gov.in/filings/public-issues/nov-2026/learnfluence-education-limited-addendum-to-drhp_105776.html",
+      "company": "Learnfluence Education Limited",
+      "documents": [],
+      "class": "ipo_coming",
+      "label": "IPO coming (draft filed)",
+      "classified_by": "source",
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
     }
   ],
   "events": [
-    {
-      "event_id": "sagar_defence_engineering_limite_ipo_202612",
-      "event_type": "ipo",
-      "company": "Sagar Defence Engineering Limite",
-      "documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797484057446.pdf",
-          "doc_type": "rhp",
-          "note": "Sagar Defence Engineering Limite - RHP",
-          "from_class": "ipo_rhp"
-        }
-      ],
-      "processable": true,
-      "missing": "",
-      "file": "events/auto/sagar_defence_engineering_limite_ipo_202612.json",
-      "items": [
-        "7330feff10c9"
-      ],
-      "status": "unchanged"
-    },
-    {
-      "event_id": "krishna_buildspace_limited_ipo_202612",
-      "event_type": "ipo",
-      "company": "Krishna Buildspace Limited",
-      "documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797404463504.pdf",
-          "doc_type": "rhp",
-          "note": "Krishna Buildspace Limited - RHP",
-          "from_class": "ipo_rhp"
-        }
-      ],
-      "processable": true,
-      "missing": "",
-      "file": "events/auto/krishna_buildspace_limited_ipo_202612.json",
-      "items": [
-        "62bf5f80fd70"
-      ],
-      "status": "unchanged"
-    },
-    {
-      "event_id": "supreet_chemicals_limited_ipo_202612",
-      "event_type": "ipo",
-      "company": "Supreet Chemicals Limited",
-      "documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797404225618.pdf",
-          "doc_type": "rhp",
-          "note": "Supreet Chemicals Limited - RHP",
-          "from_class": "ipo_rhp"
-        }
-      ],
-      "processable": true,
-      "missing": "",
-      "file": "events/auto/supreet_chemicals_limited_ipo_202612.json",
-      "items": [
-        "6bb6d891cde8"
-      ],
-      "status": "unchanged"
-    },
     {
       "event_id": "oswal_cables_limited_ipo_202612",
       "event_type": "ipo",
@@ -3120,6 +3036,26 @@
         "35b5e32c6172"
       ],
       "status": "unchanged"
+    },
+    {
+      "event_id": "appl_containers_limited_ipo_202612",
+      "event_type": "ipo",
+      "company": "APPL Containers Limited",
+      "documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798101677247.pdf",
+          "doc_type": "prospectus",
+          "note": "APPL Containers Limited - Prospectus",
+          "from_class": "ipo_prospectus"
+        }
+      ],
+      "processable": true,
+      "missing": "",
+      "file": "events/auto/appl_containers_limited_ipo_202612.json",
+      "items": [
+        "008d85a093a5"
+      ],
+      "status": "updated"
     }
   ],
   "counts": {
@@ -3139,9 +3075,10 @@
       "outside the window": 53,
       "ipo_coming": 25
     },
-    "events": 8,
+    "events": 6,
     "events_by_status": {
-      "unchanged": 8
+      "unchanged": 5,
+      "updated": 1
     },
     "sources_failed": []
   }
