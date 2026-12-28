@@ -1,7 +1,7 @@
 {
-  "refreshed_at": "2026-12-27T17:29:20+00:00",
+  "refreshed_at": "2026-12-28T10:12:33+00:00",
   "since_days": 7.0,
-  "window_start": "2026-12-20",
+  "window_start": "2026-12-21",
   "sources": [
     {
       "id": "sebi_rhp",
@@ -12,7 +12,7 @@
       "items": 24,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-27T17:29:20+00:00"
+      "checked_at": "2026-12-28T10:12:33+00:00"
     },
     {
       "id": "sebi_prospectus",
@@ -23,7 +23,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-27T17:29:20+00:00"
+      "checked_at": "2026-12-28T10:12:33+00:00"
     },
     {
       "id": "sebi_buyback_tender",
@@ -34,7 +34,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-27T17:29:20+00:00"
+      "checked_at": "2026-12-28T10:12:33+00:00"
     },
     {
       "id": "sebi_takeover_lof",
@@ -45,7 +45,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-27T17:29:20+00:00"
+      "checked_at": "2026-12-28T10:12:33+00:00"
     },
     {
       "id": "sebi_rss",
@@ -56,7 +56,7 @@
       "items": 30,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-27T17:29:20+00:00"
+      "checked_at": "2026-12-28T10:12:33+00:00"
     },
     {
       "id": "nse_rss",
@@ -66,7 +66,7 @@
       "reason": "Off by NSE's Terms of Use: \"User is prohibited to conduct any systematic or automated data collection activities (including scraping, data mining, data extraction and data harvesting) on or in relation to our Website\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-27T17:29:20+00:00"
+      "checked_at": "2026-12-28T10:12:33+00:00"
     },
     {
       "id": "bse_rss",
@@ -76,7 +76,7 @@
       "reason": "Off by BSE's disclaimer: \"Any reproduction, redistribution or transmission, for consideration or otherwise, of any such information contained in the Website is strictly prohibited\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-27T17:29:20+00:00"
+      "checked_at": "2026-12-28T10:12:33+00:00"
     },
     {
       "id": "sebi_drhp",
@@ -87,10 +87,38 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-27T17:29:20+00:00"
+      "checked_at": "2026-12-28T10:12:33+00:00"
     }
   ],
   "items": [
+    {
+      "id": "3b4703c9c627",
+      "source": "sebi_rhp",
+      "source_name": "SEBI · Red herring documents filed with ROC",
+      "title": "Apar Advertisers Limited - Prospectus",
+      "published": "Dec 23, 2026",
+      "published_iso": "2026-12-23",
+      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/apar-advertisers-limited-prospectus_106499.html",
+      "company": "Apar Advertisers Limited",
+      "documents": [
+        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798449331042.pdf"
+      ],
+      "class": "ipo_prospectus",
+      "label": "IPO prospectus",
+      "classified_by": "rule",
+      "event_type": "ipo",
+      "supported": true,
+      "event_id": "apar_advertisers_limited_ipo_202612",
+      "error": null,
+      "event_documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798449331042.pdf",
+          "doc_type": "prospectus",
+          "note": "Apar Advertisers Limited - Prospectus",
+          "from_class": "ipo_prospectus"
+        }
+      ]
+    },
     {
       "id": "35b5e32c6172",
       "source": "sebi_rhp",
@@ -528,22 +556,60 @@
       "error": null
     },
     {
-      "id": "20b1a420bcc0",
-      "source": "sebi_rhp",
-      "source_name": "SEBI · Red herring documents filed with ROC",
-      "title": "Swara Baby Products Limited - RHP",
-      "published": "Nov 29, 2026",
-      "published_iso": "2026-11-29",
-      "link": "https://www.sebi.gov.in/filings/public-issues/nov-2026/swara-baby-products-limited-rhp_103317.html",
-      "company": "Swara Baby Products Limited",
-      "documents": [],
-      "class": "ipo_rhp",
-      "label": "IPO red herring prospectus",
+      "id": "ae21a5ba24a6",
+      "source": "sebi_prospectus",
+      "source_name": "SEBI · Final offer documents filed with ROC",
+      "title": "KRISHNA BUILDSPACE LIMITED - Prospectus",
+      "published": "Dec 28, 2026",
+      "published_iso": "2026-12-28",
+      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/krishna-buildspace-limited-prospectus_106497.html",
+      "company": "KRISHNA BUILDSPACE LIMITED",
+      "documents": [
+        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798436238370.pdf"
+      ],
+      "class": "ipo_prospectus",
+      "label": "IPO prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
-      "event_id": null,
-      "error": null
+      "event_id": "krishna_buildspace_limited_ipo_202612",
+      "error": null,
+      "event_documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798436238370.pdf",
+          "doc_type": "prospectus",
+          "note": "KRISHNA BUILDSPACE LIMITED - Prospectus",
+          "from_class": "ipo_prospectus"
+        }
+      ]
+    },
+    {
+      "id": "7744064f23fb",
+      "source": "sebi_prospectus",
+      "source_name": "SEBI · Final offer documents filed with ROC",
+      "title": "Sagar Defence Engineering Limited - Prospectus",
+      "published": "Dec 24, 2026",
+      "published_iso": "2026-12-24",
+      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/sagar-defence-engineering-limited-prospectus_106491.html",
+      "company": "Sagar Defence Engineering Limited",
+      "documents": [
+        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798431278721.pdf"
+      ],
+      "class": "ipo_prospectus",
+      "label": "IPO prospectus",
+      "classified_by": "rule",
+      "event_type": "ipo",
+      "supported": true,
+      "event_id": "sagar_defence_engineering_limited_ipo_202612",
+      "error": null,
+      "event_documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798431278721.pdf",
+          "doc_type": "prospectus",
+          "note": "Sagar Defence Engineering Limited - Prospectus",
+          "from_class": "ipo_prospectus"
+        }
+      ]
     },
     {
       "id": "008d85a093a5",
@@ -1000,40 +1066,32 @@
       "error": null
     },
     {
-      "id": "8570a37b8067",
-      "source": "sebi_prospectus",
-      "source_name": "SEBI · Final offer documents filed with ROC",
-      "title": "Zetwerk Manufacturing Businesses Limited - Prospectus",
-      "published": "Oct 19, 2026",
-      "published_iso": "2026-10-19",
-      "link": "https://www.sebi.gov.in/filings/public-issues/oct-2026/zetwerk-manufacturing-businesses-limited-prospectus_105493.html",
-      "company": "Zetwerk Manufacturing Businesses Limited",
-      "documents": [],
-      "class": "ipo_prospectus",
-      "label": "IPO prospectus",
-      "classified_by": "rule",
-      "event_type": "ipo",
+      "id": "a1329f1c7b55",
+      "source": "sebi_buyback_tender",
+      "source_name": "SEBI · Buybacks: tender offers",
+      "title": "Vedanta Aluminium Metal Limited",
+      "published": "Dec 24, 2026",
+      "published_iso": "2026-12-24",
+      "link": "https://www.sebi.gov.in/filings/buybacks/dec-2026/vedanta-aluminium-metal-limited_106495.html",
+      "company": "Vedanta Aluminium Metal Limited",
+      "documents": [
+        "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Vedanta%20Aluminium%20Metal%20Limited-pa_p.pdf"
+      ],
+      "class": "buyback_public_announcement",
+      "label": "Buyback public announcement",
+      "classified_by": "documents",
+      "event_type": "buyback",
       "supported": true,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "66c0a4850a9d",
-      "source": "sebi_prospectus",
-      "source_name": "SEBI · Final offer documents filed with ROC",
-      "title": "HD Fire Protect Limited - Prospectus",
-      "published": "Oct 16, 2026",
-      "published_iso": "2026-10-16",
-      "link": "https://www.sebi.gov.in/filings/public-issues/oct-2026/hd-fire-protect-limited-prospectus_105337.html",
-      "company": "HD Fire Protect Limited",
-      "documents": [],
-      "class": "ipo_prospectus",
-      "label": "IPO prospectus",
-      "classified_by": "rule",
-      "event_type": "ipo",
-      "supported": true,
-      "event_id": null,
-      "error": null
+      "event_id": "vedanta_aluminium_metal_limited_buyback_202612",
+      "error": null,
+      "event_documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Vedanta%20Aluminium%20Metal%20Limited-pa_p.pdf",
+          "doc_type": "public_announcement",
+          "note": "Vedanta Aluminium Metal Limited",
+          "from_class": "buyback_public_announcement"
+        }
+      ]
     },
     {
       "id": "b8ecc295602a",
@@ -1458,24 +1516,6 @@
       "published_iso": "2026-06-04",
       "link": "https://www.sebi.gov.in/filings/buybacks/jun-2026/rolex-rings-limited_101827.html",
       "company": "Rolex Rings Limited",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": "pending documents",
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "335ead714cc1",
-      "source": "sebi_buyback_tender",
-      "source_name": "SEBI · Buybacks: tender offers",
-      "title": "Wipro Limited",
-      "published": "May 26, 2026",
-      "published_iso": "2026-05-26",
-      "link": "https://www.sebi.gov.in/filings/buybacks/may-2026/wipro-limited_101677.html",
-      "company": "Wipro Limited",
       "documents": [],
       "class": null,
       "label": null,
@@ -3012,6 +3052,26 @@
       "status": "unchanged"
     },
     {
+      "event_id": "apar_advertisers_limited_ipo_202612",
+      "event_type": "ipo",
+      "company": "Apar Advertisers Limited",
+      "documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798449331042.pdf",
+          "doc_type": "prospectus",
+          "note": "Apar Advertisers Limited - Prospectus",
+          "from_class": "ipo_prospectus"
+        }
+      ],
+      "processable": true,
+      "missing": "",
+      "file": "events/auto/apar_advertisers_limited_ipo_202612.json",
+      "items": [
+        "3b4703c9c627"
+      ],
+      "status": "created"
+    },
+    {
       "event_id": "shriram_food_industry_limited_ipo_202612",
       "event_type": "ipo",
       "company": "Shriram Food Industry Limited",
@@ -3032,6 +3092,26 @@
       "status": "unchanged"
     },
     {
+      "event_id": "sagar_defence_engineering_limited_ipo_202612",
+      "event_type": "ipo",
+      "company": "Sagar Defence Engineering Limited",
+      "documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798431278721.pdf",
+          "doc_type": "prospectus",
+          "note": "Sagar Defence Engineering Limited - Prospectus",
+          "from_class": "ipo_prospectus"
+        }
+      ],
+      "processable": true,
+      "missing": "",
+      "file": "events/auto/sagar_defence_engineering_limited_ipo_202612.json",
+      "items": [
+        "7744064f23fb"
+      ],
+      "status": "created"
+    },
+    {
       "event_id": "appl_containers_limited_ipo_202612",
       "event_type": "ipo",
       "company": "APPL Containers Limited",
@@ -3050,6 +3130,46 @@
         "008d85a093a5"
       ],
       "status": "unchanged"
+    },
+    {
+      "event_id": "vedanta_aluminium_metal_limited_buyback_202612",
+      "event_type": "buyback",
+      "company": "Vedanta Aluminium Metal Limited",
+      "documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Vedanta%20Aluminium%20Metal%20Limited-pa_p.pdf",
+          "doc_type": "public_announcement",
+          "note": "Vedanta Aluminium Metal Limited",
+          "from_class": "buyback_public_announcement"
+        }
+      ],
+      "processable": true,
+      "missing": "from the public announcement until the letter of offer arrives, if it prints buyback_terms, promoter_intention",
+      "file": "events/auto/vedanta_aluminium_metal_limited_buyback_202612.json",
+      "items": [
+        "a1329f1c7b55"
+      ],
+      "status": "created"
+    },
+    {
+      "event_id": "krishna_buildspace_limited_ipo_202612",
+      "event_type": "ipo",
+      "company": "Krishna Buildspace Limited",
+      "documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798436238370.pdf",
+          "doc_type": "prospectus",
+          "note": "KRISHNA BUILDSPACE LIMITED - Prospectus",
+          "from_class": "ipo_prospectus"
+        }
+      ],
+      "processable": true,
+      "missing": "",
+      "file": "events/auto/krishna_buildspace_limited_ipo_202612.json",
+      "items": [
+        "ae21a5ba24a6"
+      ],
+      "status": "updated"
     }
   ],
   "counts": {
@@ -3063,15 +3183,18 @@
       "sebi_drhp": 25
     },
     "per_class": {
-      "ipo_rhp": 21,
-      "ipo_prospectus": 26,
+      "ipo_prospectus": 27,
+      "ipo_rhp": 20,
       "other": 30,
-      "outside the window": 52,
+      "buyback_public_announcement": 1,
+      "outside the window": 51,
       "ipo_coming": 25
     },
-    "events": 6,
+    "events": 10,
     "events_by_status": {
-      "unchanged": 6
+      "unchanged": 6,
+      "created": 3,
+      "updated": 1
     },
     "sources_failed": []
   }
