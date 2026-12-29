@@ -1,126 +1,6 @@
 {
   "entries": [
     {
-      "event_id": "genus_power_infrastructure_limited_buyback_202610",
-      "docs_hash": "a799b74e7271606e",
-      "at": "2026-11-16T01:08:05+00:00",
-      "trigger": "schedule",
-      "auto": true,
-      "cycle": "schedule-20261116T010659Z-0c14",
-      "status": "waiting",
-      "cost_usd": 0.0,
-      "reason": "the public announcement does not show buyback_terms, promoter_intention"
-    },
-    {
-      "event_id": "global_education_limited_buyback_202610",
-      "docs_hash": "c6b8b9087dbcdb4b",
-      "at": "2026-11-16T01:08:05+00:00",
-      "trigger": "schedule",
-      "auto": true,
-      "cycle": "schedule-20261116T010659Z-0c14",
-      "status": "waiting",
-      "cost_usd": 0.0,
-      "reason": "the public announcement does not show buyback_terms, promoter_intention"
-    },
-    {
-      "event_id": "medi_assist_healthcare_services_limited_buyback_202611",
-      "docs_hash": "dd289109b2e01a66",
-      "at": "2026-11-16T01:08:06+00:00",
-      "trigger": "schedule",
-      "auto": true,
-      "cycle": "schedule-20261116T010659Z-0c14",
-      "from": "public announcement",
-      "estimate_usd": 0.002683,
-      "status": "failed",
-      "reason": "the documents were read, but no holder was found in them",
-      "cost_usd": 0.0,
-      "run_id": "auto-medi_assist_healthcare_services_limited_buyback_202611-20261116T010806Z",
-      "seconds": 1.0,
-      "log": "cache/runs/auto-medi_assist_healthcare_services_limited_buyback_202611-20261116T010806Z.log"
-    },
-    {
-      "event_id": "medplus_health_services_limited_buyback_202611",
-      "docs_hash": "79fbfe3cd04d5162",
-      "at": "2026-11-16T01:08:07+00:00",
-      "trigger": "schedule",
-      "auto": true,
-      "cycle": "schedule-20261116T010659Z-0c14",
-      "from": "public announcement",
-      "estimate_usd": 0.002103,
-      "status": "failed",
-      "reason": "the documents were read, but no holder was found in them",
-      "cost_usd": 0.0,
-      "run_id": "auto-medplus_health_services_limited_buyback_202611-20261116T010808Z",
-      "seconds": 0.8,
-      "log": "cache/runs/auto-medplus_health_services_limited_buyback_202611-20261116T010808Z.log"
-    },
-    {
-      "event_id": "mahanadi_coalfields_limited_ipo_202611",
-      "docs_hash": "a345e491b651e220",
-      "at": "2026-11-16T23:29:20+00:00",
-      "status": "failed",
-      "reason": "tools.llm.LLMError: No model. Pass model= or set LLM_MODEL. No request was sent.",
-      "cost_usd": 0,
-      "run_id": "discover-mahanadi_coalfields_limited_ipo_202611-20261116T232920Z",
-      "seconds": 118.1,
-      "log": "cache/runs/discover-mahanadi_coalfields_limited_ipo_202611-20261116T232920Z.log"
-    },
-    {
-      "event_id": "360_one_wam_insider_sale_2026w46",
-      "docs_hash": "68b9a64de691a393",
-      "at": "2026-11-17T11:01:14+00:00",
-      "status": "ok",
-      "reason": "",
-      "cost_usd": 0,
-      "run_id": "discover-360_one_wam_insider_sale_2026w46-20261117T110114Z",
-      "seconds": 1.1,
-      "log": "cache/runs/discover-360_one_wam_insider_sale_2026w46-20261117T110114Z.log"
-    },
-    {
-      "event_id": "aaa_technologies_bulk_deal_2026w46",
-      "docs_hash": "45c31c7686ed8229",
-      "at": "2026-11-17T11:01:15+00:00",
-      "status": "ok",
-      "reason": "",
-      "cost_usd": 0,
-      "run_id": "discover-aaa_technologies_bulk_deal_2026w46-20261117T110115Z",
-      "seconds": 0.6,
-      "log": "cache/runs/discover-aaa_technologies_bulk_deal_2026w46-20261117T110115Z.log"
-    },
-    {
-      "event_id": "avenue_supermarts_insider_sale_2026w46",
-      "docs_hash": "9d377829fe16d78e",
-      "at": "2026-11-17T11:01:15+00:00",
-      "status": "ok",
-      "reason": "",
-      "cost_usd": 0,
-      "run_id": "discover-avenue_supermarts_insider_sale_2026w46-20261117T110115Z",
-      "seconds": 0.6,
-      "log": "cache/runs/discover-avenue_supermarts_insider_sale_2026w46-20261117T110115Z.log"
-    },
-    {
-      "event_id": "bls_polymers_bulk_deal_2026w46",
-      "docs_hash": "0b0734be681d812d",
-      "at": "2026-11-17T11:01:16+00:00",
-      "status": "ok",
-      "reason": "",
-      "cost_usd": 0,
-      "run_id": "discover-bls_polymers_bulk_deal_2026w46-20261117T110116Z",
-      "seconds": 0.6,
-      "log": "cache/runs/discover-bls_polymers_bulk_deal_2026w46-20261117T110116Z.log"
-    },
-    {
-      "event_id": "cohance_lifesciences_block_deal_2026w46",
-      "docs_hash": "41107e03db48b7dc",
-      "at": "2026-11-17T11:01:17+00:00",
-      "status": "ok",
-      "reason": "",
-      "cost_usd": 0,
-      "run_id": "discover-cohance_lifesciences_block_deal_2026w46-20261117T110117Z",
-      "seconds": 0.6,
-      "log": "cache/runs/discover-cohance_lifesciences_block_deal_2026w46-20261117T110117Z.log"
-    },
-    {
       "event_id": "cohance_lifesciences_bulk_deal_2026w46",
       "docs_hash": "678afd5ec8ec9379",
       "at": "2026-11-17T11:01:17+00:00",
@@ -5468,6 +5348,117 @@
       "run_id": "discover-krishna_buildspace_limited_ipo_202612-20261228T214135Z",
       "seconds": 6.5,
       "log": "cache/runs/discover-krishna_buildspace_limited_ipo_202612-20261228T214135Z.log"
+    },
+    {
+      "event_id": "carlsberg_india_limited_ipo_202612",
+      "docs_hash": "f82be692c692d239",
+      "at": "2026-12-29T09:55:37+00:00",
+      "status": "failed",
+      "reason": "tools.llm.LLMError: No model. Pass model= or set LLM_MODEL. No request was sent.",
+      "cost_usd": 0,
+      "run_id": "discover-carlsberg_india_limited_ipo_202612-20261229T095537Z",
+      "seconds": 59.3,
+      "log": "cache/runs/discover-carlsberg_india_limited_ipo_202612-20261229T095537Z.log"
+    },
+    {
+      "event_id": "sillverton_industries_limited_ipo_202612",
+      "docs_hash": "6202062e1f9a8e45",
+      "at": "2026-12-29T09:56:36+00:00",
+      "status": "failed",
+      "reason": "tools.llm.LLMError: No model. Pass model= or set LLM_MODEL. No request was sent.",
+      "cost_usd": 0,
+      "run_id": "discover-sillverton_industries_limited_ipo_202612-20261229T095636Z",
+      "seconds": 45.0,
+      "log": "cache/runs/discover-sillverton_industries_limited_ipo_202612-20261229T095636Z.log"
+    },
+    {
+      "event_id": "oswal_cables_limited_ipo_202612",
+      "docs_hash": "803f1969cf912d89",
+      "at": "2026-12-29T09:57:21+00:00",
+      "status": "failed",
+      "reason": "tools.llm.LLMError: No model. Pass model= or set LLM_MODEL. No request was sent.",
+      "cost_usd": 0,
+      "run_id": "discover-oswal_cables_limited_ipo_202612-20261229T095721Z",
+      "seconds": 6.2,
+      "log": "cache/runs/discover-oswal_cables_limited_ipo_202612-20261229T095721Z.log"
+    },
+    {
+      "event_id": "apar_advertisers_limited_ipo_202612",
+      "docs_hash": "0671ad39d5453b43",
+      "at": "2026-12-29T09:57:27+00:00",
+      "status": "failed",
+      "reason": "tools.llm.LLMError: No model. Pass model= or set LLM_MODEL. No request was sent.",
+      "cost_usd": 0,
+      "run_id": "discover-apar_advertisers_limited_ipo_202612-20261229T095727Z",
+      "seconds": 3.6,
+      "log": "cache/runs/discover-apar_advertisers_limited_ipo_202612-20261229T095727Z.log"
+    },
+    {
+      "event_id": "shriram_food_industry_limited_ipo_202612",
+      "docs_hash": "09908516aacbf86d",
+      "at": "2026-12-29T09:57:31+00:00",
+      "status": "failed",
+      "reason": "tools.llm.LLMError: No model. Pass model= or set LLM_MODEL. No request was sent.",
+      "cost_usd": 0,
+      "run_id": "discover-shriram_food_industry_limited_ipo_202612-20261229T095731Z",
+      "seconds": 5.0,
+      "log": "cache/runs/discover-shriram_food_industry_limited_ipo_202612-20261229T095731Z.log"
+    },
+    {
+      "event_id": "sagar_defence_engineering_limited_ipo_202612",
+      "docs_hash": "8f36c082f22d0cd4",
+      "at": "2026-12-29T09:57:36+00:00",
+      "status": "failed",
+      "reason": "tools.llm.LLMError: No model. Pass model= or set LLM_MODEL. No request was sent.",
+      "cost_usd": 0,
+      "run_id": "discover-sagar_defence_engineering_limited_ipo_202612-20261229T095736Z",
+      "seconds": 6.7,
+      "log": "cache/runs/discover-sagar_defence_engineering_limited_ipo_202612-20261229T095736Z.log"
+    },
+    {
+      "event_id": "appl_containers_limited_ipo_202612",
+      "docs_hash": "7f24a7262fdec9ca",
+      "at": "2026-12-29T09:57:42+00:00",
+      "status": "failed",
+      "reason": "tools.llm.LLMError: No model. Pass model= or set LLM_MODEL. No request was sent.",
+      "cost_usd": 0,
+      "run_id": "discover-appl_containers_limited_ipo_202612-20261229T095742Z",
+      "seconds": 5.4,
+      "log": "cache/runs/discover-appl_containers_limited_ipo_202612-20261229T095742Z.log"
+    },
+    {
+      "event_id": "vedanta_aluminium_metal_limited_buyback_202612",
+      "docs_hash": "a732f5ff3e4f3f8d",
+      "at": "2026-12-29T09:57:48+00:00",
+      "from": "public announcement",
+      "status": "failed",
+      "reason": "tools.llm.LLMError: No model. Pass model= or set LLM_MODEL. No request was sent.",
+      "cost_usd": 0,
+      "run_id": "discover-vedanta_aluminium_metal_limited_buyback_202612-20261229T095749Z",
+      "seconds": 0.5,
+      "log": "cache/runs/discover-vedanta_aluminium_metal_limited_buyback_202612-20261229T095749Z.log"
+    },
+    {
+      "event_id": "krishna_buildspace_limited_ipo_202612",
+      "docs_hash": "934b7af8e34da184",
+      "at": "2026-12-29T09:57:49+00:00",
+      "status": "failed",
+      "reason": "tools.llm.LLMError: No model. Pass model= or set LLM_MODEL. No request was sent.",
+      "cost_usd": 0,
+      "run_id": "discover-krishna_buildspace_limited_ipo_202612-20261229T095749Z",
+      "seconds": 6.5,
+      "log": "cache/runs/discover-krishna_buildspace_limited_ipo_202612-20261229T095749Z.log"
+    },
+    {
+      "event_id": "supreet_chemicals_limited_ipo_202612",
+      "docs_hash": "2570a3ed7bcc32a7",
+      "at": "2026-12-29T09:57:56+00:00",
+      "status": "failed",
+      "reason": "tools.llm.LLMError: No model. Pass model= or set LLM_MODEL. No request was sent.",
+      "cost_usd": 0,
+      "run_id": "discover-supreet_chemicals_limited_ipo_202612-20261229T095756Z",
+      "seconds": 60.6,
+      "log": "cache/runs/discover-supreet_chemicals_limited_ipo_202612-20261229T095756Z.log"
     }
   ]
 }

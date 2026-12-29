@@ -1,7 +1,7 @@
 {
-  "refreshed_at": "2026-12-28T21:40:12+00:00",
+  "refreshed_at": "2026-12-29T09:55:05+00:00",
   "since_days": 7.0,
-  "window_start": "2026-12-21",
+  "window_start": "2026-12-22",
   "sources": [
     {
       "id": "sebi_rhp",
@@ -12,7 +12,7 @@
       "items": 24,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-28T21:40:12+00:00"
+      "checked_at": "2026-12-29T09:55:05+00:00"
     },
     {
       "id": "sebi_prospectus",
@@ -23,7 +23,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-28T21:40:12+00:00"
+      "checked_at": "2026-12-29T09:55:05+00:00"
     },
     {
       "id": "sebi_buyback_tender",
@@ -34,7 +34,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-28T21:40:12+00:00"
+      "checked_at": "2026-12-29T09:55:05+00:00"
     },
     {
       "id": "sebi_takeover_lof",
@@ -45,7 +45,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-28T21:40:12+00:00"
+      "checked_at": "2026-12-29T09:55:05+00:00"
     },
     {
       "id": "sebi_rss",
@@ -56,7 +56,7 @@
       "items": 30,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-28T21:40:12+00:00"
+      "checked_at": "2026-12-29T09:55:05+00:00"
     },
     {
       "id": "nse_rss",
@@ -66,7 +66,7 @@
       "reason": "Off by NSE's Terms of Use: \"User is prohibited to conduct any systematic or automated data collection activities (including scraping, data mining, data extraction and data harvesting) on or in relation to our Website\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-28T21:40:12+00:00"
+      "checked_at": "2026-12-29T09:55:05+00:00"
     },
     {
       "id": "bse_rss",
@@ -76,7 +76,7 @@
       "reason": "Off by BSE's disclaimer: \"Any reproduction, redistribution or transmission, for consideration or otherwise, of any such information contained in the Website is strictly prohibited\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-28T21:40:12+00:00"
+      "checked_at": "2026-12-29T09:55:05+00:00"
     },
     {
       "id": "sebi_drhp",
@@ -87,7 +87,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-28T21:40:12+00:00"
+      "checked_at": "2026-12-29T09:55:05+00:00"
     }
   ],
   "items": [
@@ -204,25 +204,14 @@
       "published_iso": "2026-12-21",
       "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/oswal-cables-limited-rhp_106412.html",
       "company": "Oswal Cables Limited",
-      "documents": [
-        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797933083646.PDF",
-        "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Oswal%20Cables%20IPO%20-%20Abridged%20Prospectus_p.pdf"
-      ],
+      "documents": [],
       "class": "ipo_rhp",
       "label": "IPO red herring prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
-      "event_id": "oswal_cables_limited_ipo_202612",
-      "error": null,
-      "event_documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797933083646.PDF",
-          "doc_type": "rhp",
-          "note": "Oswal Cables Limited- RHP",
-          "from_class": "ipo_rhp"
-        }
-      ]
+      "event_id": null,
+      "error": null
     },
     {
       "id": "7330feff10c9",
@@ -567,6 +556,34 @@
       "error": null
     },
     {
+      "id": "3bb559c34036",
+      "source": "sebi_prospectus",
+      "source_name": "SEBI · Final offer documents filed with ROC",
+      "title": "SUPREET CHEMICALS LIMITED - Prospectus",
+      "published": "Dec 29, 2026",
+      "published_iso": "2026-12-29",
+      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/supreet-chemicals-limited-prospectus_106509.html",
+      "company": "SUPREET CHEMICALS LIMITED",
+      "documents": [
+        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798526567609.pdf"
+      ],
+      "class": "ipo_prospectus",
+      "label": "IPO prospectus",
+      "classified_by": "rule",
+      "event_type": "ipo",
+      "supported": true,
+      "event_id": "supreet_chemicals_limited_ipo_202612",
+      "error": null,
+      "event_documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798526567609.pdf",
+          "doc_type": "prospectus",
+          "note": "SUPREET CHEMICALS LIMITED - Prospectus",
+          "from_class": "ipo_prospectus"
+        }
+      ]
+    },
+    {
       "id": "ae21a5ba24a6",
       "source": "sebi_prospectus",
       "source_name": "SEBI · Final offer documents filed with ROC",
@@ -715,24 +732,14 @@
       "published_iso": "2026-12-21",
       "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/svatantra-microfin-limited-prospectus_106385.html",
       "company": "Svatantra Microfin Limited",
-      "documents": [
-        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797832965375.pdf"
-      ],
+      "documents": [],
       "class": "ipo_prospectus",
       "label": "IPO prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
-      "event_id": "svatantra_microfin_limited_ipo_202612",
-      "error": null,
-      "event_documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797832965375.pdf",
-          "doc_type": "prospectus",
-          "note": "Svatantra Microfin Limited - Prospectus",
-          "from_class": "ipo_prospectus"
-        }
-      ]
+      "event_id": null,
+      "error": null
     },
     {
       "id": "255fe96e078b",
@@ -1049,24 +1056,6 @@
       "published_iso": "2026-10-26",
       "link": "https://www.sebi.gov.in/filings/public-issues/oct-2026/jio-platforms-ltd-prospectus_105427.html",
       "company": "Jio Platforms Ltd",
-      "documents": [],
-      "class": "ipo_prospectus",
-      "label": "IPO prospectus",
-      "classified_by": "rule",
-      "event_type": "ipo",
-      "supported": true,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "6dedad498e5d",
-      "source": "sebi_prospectus",
-      "source_name": "SEBI · Final offer documents filed with ROC",
-      "title": "Tonbo Imaging India Limited – Prospectus",
-      "published": "Oct 22, 2026",
-      "published_iso": "2026-10-22",
-      "link": "https://www.sebi.gov.in/filings/public-issues/oct-2026/tonbo-imaging-india-limited-prospectus_105341.html",
-      "company": "Tonbo Imaging India Limited",
       "documents": [],
       "class": "ipo_prospectus",
       "label": "IPO prospectus",
@@ -2527,6 +2516,25 @@
       "error": null
     },
     {
+      "id": "e8024967ebd3",
+      "source": "sebi_drhp",
+      "source_name": "SEBI · Draft offer documents filed with SEBI",
+      "title": "Battery Smart Limited - DRHP",
+      "published": "Dec 29, 2026",
+      "published_iso": "2026-12-29",
+      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/battery-smart-limited-drhp_106505.html",
+      "company": "Battery Smart Limited",
+      "documents": [],
+      "class": "ipo_coming",
+      "label": "IPO coming (draft filed)",
+      "classified_by": "source",
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null,
+      "event_documents": []
+    },
+    {
       "id": "5d9433bda5eb",
       "source": "sebi_drhp",
       "source_name": "SEBI · Draft offer documents filed with SEBI",
@@ -2580,8 +2588,7 @@
       "event_type": null,
       "supported": false,
       "event_id": null,
-      "error": null,
-      "event_documents": []
+      "error": null
     },
     {
       "id": "d4c7f0907ca7",
@@ -2599,8 +2606,7 @@
       "event_type": null,
       "supported": false,
       "event_id": null,
-      "error": null,
-      "event_documents": []
+      "error": null
     },
     {
       "id": "0d1748f4ccfa",
@@ -2961,74 +2967,9 @@
       "supported": false,
       "event_id": null,
       "error": null
-    },
-    {
-      "id": "03ade104db22",
-      "source": "sebi_drhp",
-      "source_name": "SEBI · Draft offer documents filed with SEBI",
-      "title": "Sitaram Denims India Ltd - DRHP",
-      "published": "Nov 13, 2026",
-      "published_iso": "2026-11-13",
-      "link": "https://www.sebi.gov.in/filings/public-issues/nov-2026/sitaram-denims-india-ltd-drhp_105736.html",
-      "company": "Sitaram Denims India Ltd",
-      "documents": [],
-      "class": "ipo_coming",
-      "label": "IPO coming (draft filed)",
-      "classified_by": "source",
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
     }
   ],
   "events": [
-    {
-      "event_id": "oswal_cables_limited_ipo_202612",
-      "event_type": "ipo",
-      "company": "Oswal Cables Limited",
-      "documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797933083646.PDF",
-          "doc_type": "rhp",
-          "note": "Oswal Cables Limited- RHP",
-          "from_class": "ipo_rhp"
-        },
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798460167906.pdf",
-          "doc_type": "announcement",
-          "note": "Oswal Cables Limited - Price Band Advertisement",
-          "from_class": "price_band_ad"
-        }
-      ],
-      "processable": true,
-      "missing": "",
-      "file": "events/auto/oswal_cables_limited_ipo_202612.json",
-      "items": [
-        "913577dad3fa",
-        "421d937ab9bc"
-      ],
-      "status": "updated"
-    },
-    {
-      "event_id": "svatantra_microfin_limited_ipo_202612",
-      "event_type": "ipo",
-      "company": "Svatantra Microfin Limited",
-      "documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797832965375.pdf",
-          "doc_type": "prospectus",
-          "note": "Svatantra Microfin Limited - Prospectus",
-          "from_class": "ipo_prospectus"
-        }
-      ],
-      "processable": true,
-      "missing": "",
-      "file": "events/auto/svatantra_microfin_limited_ipo_202612.json",
-      "items": [
-        "a02d2f2da5e3"
-      ],
-      "status": "unchanged"
-    },
     {
       "event_id": "carlsberg_india_limited_ipo_202612",
       "event_type": "ipo",
@@ -3066,6 +3007,32 @@
       "file": "events/auto/sillverton_industries_limited_ipo_202612.json",
       "items": [
         "4eeda1b5393e"
+      ],
+      "status": "unchanged"
+    },
+    {
+      "event_id": "oswal_cables_limited_ipo_202612",
+      "event_type": "ipo",
+      "company": "Oswal Cables Limited",
+      "documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797933083646.PDF",
+          "doc_type": "rhp",
+          "note": "Oswal Cables Limited- RHP",
+          "from_class": "ipo_rhp"
+        },
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798460167906.pdf",
+          "doc_type": "announcement",
+          "note": "Oswal Cables Limited - Price Band Advertisement",
+          "from_class": "price_band_ad"
+        }
+      ],
+      "processable": true,
+      "missing": "",
+      "file": "events/auto/oswal_cables_limited_ipo_202612.json",
+      "items": [
+        "421d937ab9bc"
       ],
       "status": "unchanged"
     },
@@ -3188,6 +3155,26 @@
         "ae21a5ba24a6"
       ],
       "status": "unchanged"
+    },
+    {
+      "event_id": "supreet_chemicals_limited_ipo_202612",
+      "event_type": "ipo",
+      "company": "Supreet Chemicals Limited",
+      "documents": [
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798526567609.pdf",
+          "doc_type": "prospectus",
+          "note": "SUPREET CHEMICALS LIMITED - Prospectus",
+          "from_class": "ipo_prospectus"
+        }
+      ],
+      "processable": true,
+      "missing": "",
+      "file": "events/auto/supreet_chemicals_limited_ipo_202612.json",
+      "items": [
+        "3bb559c34036"
+      ],
+      "status": "updated"
     }
   ],
   "counts": {
@@ -3211,8 +3198,8 @@
     },
     "events": 10,
     "events_by_status": {
-      "updated": 1,
-      "unchanged": 9
+      "unchanged": 9,
+      "updated": 1
     },
     "sources_failed": []
   }
