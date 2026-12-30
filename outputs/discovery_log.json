@@ -1,94 +1,6 @@
 {
   "entries": [
     {
-      "event_id": "north_east_carry_corp_bulk_deal_2026w46",
-      "docs_hash": "de4d2169bac87c7f",
-      "at": "2026-11-19T10:41:13+00:00",
-      "status": "ok",
-      "reason": "",
-      "cost_usd": 0,
-      "run_id": "discover-north_east_carry_corp_bulk_deal_2026w46-20261119T104113Z",
-      "seconds": 0.6,
-      "log": "cache/runs/discover-north_east_carry_corp_bulk_deal_2026w46-20261119T104113Z.log"
-    },
-    {
-      "event_id": "v2_retail_bulk_deal_2026w46",
-      "docs_hash": "63fa43d656ff6f7f",
-      "at": "2026-11-19T10:41:13+00:00",
-      "status": "ok",
-      "reason": "",
-      "cost_usd": 0,
-      "run_id": "discover-v2_retail_bulk_deal_2026w46-20261119T104113Z",
-      "seconds": 0.6,
-      "log": "cache/runs/discover-v2_retail_bulk_deal_2026w46-20261119T104113Z.log"
-    },
-    {
-      "event_id": "mahanadi_coalfields_limited_ipo_202611",
-      "docs_hash": "a345e491b651e220",
-      "at": "2026-11-19T10:41:14+00:00",
-      "status": "failed",
-      "reason": "tools.llm.LLMError: No model. Pass model= or set LLM_MODEL. No request was sent.",
-      "cost_usd": 0,
-      "run_id": "discover-mahanadi_coalfields_limited_ipo_202611-20261119T104114Z",
-      "seconds": 7.2,
-      "log": "cache/runs/discover-mahanadi_coalfields_limited_ipo_202611-20261119T104114Z.log"
-    },
-    {
-      "event_id": "mahanadi_coalfields_limited_ipo_202611",
-      "docs_hash": "a345e491b651e220",
-      "at": "2026-11-19T19:36:30+00:00",
-      "status": "failed",
-      "reason": "tools.llm.LLMError: No model. Pass model= or set LLM_MODEL. No request was sent.",
-      "cost_usd": 0,
-      "run_id": "discover-mahanadi_coalfields_limited_ipo_202611-20261119T193630Z",
-      "seconds": 8.2,
-      "log": "cache/runs/discover-mahanadi_coalfields_limited_ipo_202611-20261119T193630Z.log"
-    },
-    {
-      "event_id": "liqvd_digital_india_limited_ipo_202611",
-      "docs_hash": "7c5ccff4ae42f99a",
-      "at": "2026-11-19T19:36:38+00:00",
-      "status": "failed",
-      "reason": "tools.llm.LLMError: No model. Pass model= or set LLM_MODEL. No request was sent.",
-      "cost_usd": 0,
-      "run_id": "discover-liqvd_digital_india_limited_ipo_202611-20261119T193638Z",
-      "seconds": 5.6,
-      "log": "cache/runs/discover-liqvd_digital_india_limited_ipo_202611-20261119T193638Z.log"
-    },
-    {
-      "event_id": "aaa_technologies_bulk_deal_2026w46",
-      "docs_hash": "9bf0f4fea81d56d0",
-      "at": "2026-11-20T10:22:05+00:00",
-      "status": "ok",
-      "reason": "",
-      "cost_usd": 0,
-      "run_id": "discover-aaa_technologies_bulk_deal_2026w46-20261120T102205Z",
-      "seconds": 0.8,
-      "log": "cache/runs/discover-aaa_technologies_bulk_deal_2026w46-20261120T102205Z.log"
-    },
-    {
-      "event_id": "jaro_ins_of_tec_mg_n_re_l_bulk_deal_2026w46",
-      "docs_hash": "b430aa6a2608d292",
-      "at": "2026-11-20T10:22:06+00:00",
-      "status": "ok",
-      "reason": "",
-      "cost_usd": 0,
-      "run_id": "discover-jaro_ins_of_tec_mg_n_re_l_bulk_deal_2026w46-20261120T102206Z",
-      "seconds": 0.7,
-      "log": "cache/runs/discover-jaro_ins_of_tec_mg_n_re_l_bulk_deal_2026w46-20261120T102206Z.log"
-    },
-    {
-      "event_id": "mahanadi_coalfields_limited_ipo_202611",
-      "docs_hash": "a345e491b651e220",
-      "at": "2026-11-20T10:22:07+00:00",
-      "status": "failed",
-      "reason": "tools.llm.LLMError: No model. Pass model= or set LLM_MODEL. No request was sent.",
-      "cost_usd": 0,
-      "run_id": "discover-mahanadi_coalfields_limited_ipo_202611-20261120T102207Z",
-      "seconds": 8.0,
-      "log": "cache/runs/discover-mahanadi_coalfields_limited_ipo_202611-20261120T102207Z.log"
-    },
-    {
       "event_id": "zee_entertainment_enterprises_limited_buyback_202611",
       "docs_hash": "84d383f072ad8af2",
       "at": "2026-11-20T10:22:15+00:00",
@@ -5461,6 +5373,95 @@
       "run_id": "discover-supreet_chemicals_limited_ipo_202612-20261230T094755Z",
       "seconds": 7.0,
       "log": "cache/runs/discover-supreet_chemicals_limited_ipo_202612-20261230T094755Z.log"
+    },
+    {
+      "event_id": "oswal_cables_limited_ipo_202612",
+      "docs_hash": "803f1969cf912d89",
+      "at": "2026-12-30T18:41:09+00:00",
+      "status": "failed",
+      "reason": "tools.llm.LLMError: No model. Pass model= or set LLM_MODEL. No request was sent.",
+      "cost_usd": 0,
+      "run_id": "discover-oswal_cables_limited_ipo_202612-20261230T184109Z",
+      "seconds": 6.4,
+      "log": "cache/runs/discover-oswal_cables_limited_ipo_202612-20261230T184109Z.log"
+    },
+    {
+      "event_id": "apar_advertisers_limited_ipo_202612",
+      "docs_hash": "0671ad39d5453b43",
+      "at": "2026-12-30T18:41:16+00:00",
+      "status": "failed",
+      "reason": "tools.llm.LLMError: No model. Pass model= or set LLM_MODEL. No request was sent.",
+      "cost_usd": 0,
+      "run_id": "discover-apar_advertisers_limited_ipo_202612-20261230T184116Z",
+      "seconds": 3.6,
+      "log": "cache/runs/discover-apar_advertisers_limited_ipo_202612-20261230T184116Z.log"
+    },
+    {
+      "event_id": "shriram_food_industry_limited_ipo_202612",
+      "docs_hash": "09908516aacbf86d",
+      "at": "2026-12-30T18:41:19+00:00",
+      "status": "failed",
+      "reason": "tools.llm.LLMError: No model. Pass model= or set LLM_MODEL. No request was sent.",
+      "cost_usd": 0,
+      "run_id": "discover-shriram_food_industry_limited_ipo_202612-20261230T184119Z",
+      "seconds": 165.9,
+      "log": "cache/runs/discover-shriram_food_industry_limited_ipo_202612-20261230T184119Z.log"
+    },
+    {
+      "event_id": "sagar_defence_engineering_limited_ipo_202612",
+      "docs_hash": "8f36c082f22d0cd4",
+      "at": "2026-12-30T18:44:05+00:00",
+      "status": "failed",
+      "reason": "tools.llm.LLMError: No model. Pass model= or set LLM_MODEL. No request was sent.",
+      "cost_usd": 0,
+      "run_id": "discover-sagar_defence_engineering_limited_ipo_202612-20261230T184405Z",
+      "seconds": 6.7,
+      "log": "cache/runs/discover-sagar_defence_engineering_limited_ipo_202612-20261230T184405Z.log"
+    },
+    {
+      "event_id": "appl_containers_limited_ipo_202612",
+      "docs_hash": "7f24a7262fdec9ca",
+      "at": "2026-12-30T18:44:12+00:00",
+      "status": "failed",
+      "reason": "tools.llm.LLMError: No model. Pass model= or set LLM_MODEL. No request was sent.",
+      "cost_usd": 0,
+      "run_id": "discover-appl_containers_limited_ipo_202612-20261230T184412Z",
+      "seconds": 5.5,
+      "log": "cache/runs/discover-appl_containers_limited_ipo_202612-20261230T184412Z.log"
+    },
+    {
+      "event_id": "vedanta_aluminium_metal_limited_buyback_202612",
+      "docs_hash": "a732f5ff3e4f3f8d",
+      "at": "2026-12-30T18:44:18+00:00",
+      "from": "public announcement",
+      "status": "failed",
+      "reason": "tools.llm.LLMError: No model. Pass model= or set LLM_MODEL. No request was sent.",
+      "cost_usd": 0,
+      "run_id": "discover-vedanta_aluminium_metal_limited_buyback_202612-20261230T184418Z",
+      "seconds": 0.5,
+      "log": "cache/runs/discover-vedanta_aluminium_metal_limited_buyback_202612-20261230T184418Z.log"
+    },
+    {
+      "event_id": "krishna_buildspace_limited_ipo_202612",
+      "docs_hash": "934b7af8e34da184",
+      "at": "2026-12-30T18:44:19+00:00",
+      "status": "failed",
+      "reason": "tools.llm.LLMError: No model. Pass model= or set LLM_MODEL. No request was sent.",
+      "cost_usd": 0,
+      "run_id": "discover-krishna_buildspace_limited_ipo_202612-20261230T184419Z",
+      "seconds": 6.5,
+      "log": "cache/runs/discover-krishna_buildspace_limited_ipo_202612-20261230T184419Z.log"
+    },
+    {
+      "event_id": "supreet_chemicals_limited_ipo_202612",
+      "docs_hash": "2570a3ed7bcc32a7",
+      "at": "2026-12-30T18:44:25+00:00",
+      "status": "failed",
+      "reason": "tools.llm.LLMError: No model. Pass model= or set LLM_MODEL. No request was sent.",
+      "cost_usd": 0,
+      "run_id": "discover-supreet_chemicals_limited_ipo_202612-20261230T184425Z",
+      "seconds": 5.4,
+      "log": "cache/runs/discover-supreet_chemicals_limited_ipo_202612-20261230T184425Z.log"
     }
   ]
 }
