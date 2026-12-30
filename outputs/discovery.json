@@ -1,7 +1,7 @@
 {
-  "refreshed_at": "2026-12-29T19:00:58+00:00",
+  "refreshed_at": "2026-12-30T09:45:29+00:00",
   "since_days": 7.0,
-  "window_start": "2026-12-22",
+  "window_start": "2026-12-23",
   "sources": [
     {
       "id": "sebi_rhp",
@@ -12,7 +12,7 @@
       "items": 24,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-29T19:00:58+00:00"
+      "checked_at": "2026-12-30T09:45:29+00:00"
     },
     {
       "id": "sebi_prospectus",
@@ -23,7 +23,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-29T19:00:58+00:00"
+      "checked_at": "2026-12-30T09:45:29+00:00"
     },
     {
       "id": "sebi_buyback_tender",
@@ -34,7 +34,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-29T19:00:58+00:00"
+      "checked_at": "2026-12-30T09:45:29+00:00"
     },
     {
       "id": "sebi_takeover_lof",
@@ -45,7 +45,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-29T19:00:58+00:00"
+      "checked_at": "2026-12-30T09:45:29+00:00"
     },
     {
       "id": "sebi_rss",
@@ -56,7 +56,7 @@
       "items": 30,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-29T19:00:58+00:00"
+      "checked_at": "2026-12-30T09:45:29+00:00"
     },
     {
       "id": "nse_rss",
@@ -66,7 +66,7 @@
       "reason": "Off by NSE's Terms of Use: \"User is prohibited to conduct any systematic or automated data collection activities (including scraping, data mining, data extraction and data harvesting) on or in relation to our Website\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-29T19:00:58+00:00"
+      "checked_at": "2026-12-30T09:45:29+00:00"
     },
     {
       "id": "bse_rss",
@@ -76,7 +76,7 @@
       "reason": "Off by BSE's disclaimer: \"Any reproduction, redistribution or transmission, for consideration or otherwise, of any such information contained in the Website is strictly prohibited\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-29T19:00:58+00:00"
+      "checked_at": "2026-12-30T09:45:29+00:00"
     },
     {
       "id": "sebi_drhp",
@@ -87,7 +87,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-29T19:00:58+00:00"
+      "checked_at": "2026-12-30T09:45:29+00:00"
     }
   ],
   "items": [
@@ -676,24 +676,14 @@
       "published_iso": "2026-12-22",
       "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/carlsberg-india-limited-prospectus_106410.html",
       "company": "Carlsberg India Limited",
-      "documents": [
-        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797919988560.pdf"
-      ],
+      "documents": [],
       "class": "ipo_prospectus",
       "label": "IPO prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
-      "event_id": "carlsberg_india_limited_ipo_202612",
-      "error": null,
-      "event_documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797919988560.pdf",
-          "doc_type": "prospectus",
-          "note": "Carlsberg India Limited - prospectus",
-          "from_class": "ipo_prospectus"
-        }
-      ]
+      "event_id": null,
+      "error": null
     },
     {
       "id": "4eeda1b5393e",
@@ -704,24 +694,14 @@
       "published_iso": "2026-12-22",
       "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/sillverton-industries-limited-prospectus_106404.html",
       "company": "Sillverton Industries Limited",
-      "documents": [
-        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797915924440.pdf"
-      ],
+      "documents": [],
       "class": "ipo_prospectus",
       "label": "IPO prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
-      "event_id": "sillverton_industries_limited_ipo_202612",
-      "error": null,
-      "event_documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797915924440.pdf",
-          "doc_type": "prospectus",
-          "note": "Sillverton Industries Limited - Prospectus",
-          "from_class": "ipo_prospectus"
-        }
-      ]
+      "event_id": null,
+      "error": null
     },
     {
       "id": "a02d2f2da5e3",
@@ -1976,6 +1956,60 @@
       "error": null
     },
     {
+      "id": "3a689a93df1b",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Securities and Exchange Board of India (Employees' Service) (Third Amendment) Regulations, 2026",
+      "published": "30 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-employees-service-third-amendment-regulations-2026_106531.html",
+      "company": "Securities and Exchange Board of India (Employees' Service) (Third Amendment) Regulations, 2026",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "d71ac782d255",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Securities and Exchange Board of India (Foreign Portfolio Investors) (Second Amendment) Regulations, 2026",
+      "published": "29 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-foreign-portfolio-investors-second-amendment-regulations-2026_106533.html",
+      "company": "Securities and Exchange Board of India (Foreign Portfolio Investors) (Second Amendment) Regulations, 2026",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "c7777084072e",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Securities and Exchange Board of India (Employees' Service) Regulations, 2001 [Last amended on December 29, 2026]",
+      "published": "29 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-employees-service-regulations-2001-last-amended-on-december-29-2026-_106530.html",
+      "company": "Securities and Exchange Board of India (Employees' Service) Regulations, 2001 [Last amended on December 29, 2026]",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
       "id": "a107b751d4a9",
       "source": "sebi_rss",
       "source_name": "SEBI · RSS",
@@ -2462,60 +2496,6 @@
       "error": null
     },
     {
-      "id": "3f7b84d2b125",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "General Remittance dated 21.12.2026 against Rajesh Nath (PAN: EDRPR4810K) and Shubham Rai (PAN: DXSPR9776L) [“Defaulters”] in the matter of Unregistered Investment Advisory under Recovery Certificate No. 7544 of 2024",
-      "published": "21 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-dated-21-12-2026-against-rajesh-nath-pan-edrpr4810k-and-shubham-rai-pan-dxspr9776l-defaulters-in-the-matter-of-unregistered-investment-advisory-under-recovery-certificate-_106395.html",
-      "company": "General Remittance dated 21.12.2026 against Rajesh Nath (PAN: EDRPR4810K) and Shubham Rai (PAN: DXSPR9776L) [“Defaulters”] in the matter of Unregistered Investment Advisory under Recovery Certificate No. 7544 of 2024",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "092aaa34f4a2",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "General Remittance dated 21.12.2026 against Niranjan D Agarwal (PAN: ADFPA1858G) [“Defaulter”] in the matter of Kalahridhaan Trendz Limited under Recovery Certificate No. 9308 of 2026",
-      "published": "21 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-dated-21-12-2026-against-niranjan-d-agarwal-pan-adfpa1858g-defaulter-in-the-matter-of-kalahridhaan-trendz-limited-under-recovery-certificate-no-9308-of-2026_106393.html",
-      "company": "General Remittance dated 21.12.2026 against Niranjan D Agarwal (PAN: ADFPA1858G) [“Defaulter”] in the matter of Kalahridhaan Trendz Limited under Recovery Certificate No. 9308 of 2026",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "5d0cc81ce9b1",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Cautionary Notice to Public regarding unregulated platforms offering fractional ownerships in real estate",
-      "published": "21 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/cautionary-notice-to-public-regarding-unregulated-platforms-offering-fractional-ownerships-in-real-estate_106391.html",
-      "company": "Cautionary Notice to Public regarding unregulated platforms offering fractional ownerships in real estate",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
       "id": "95bb1d780644",
       "source": "sebi_drhp",
       "source_name": "SEBI · Draft offer documents filed with SEBI",
@@ -2543,6 +2523,25 @@
       "published_iso": "2026-12-29",
       "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/battery-smart-limited-drhp_106505.html",
       "company": "Battery Smart Limited",
+      "documents": [],
+      "class": "ipo_coming",
+      "label": "IPO coming (draft filed)",
+      "classified_by": "source",
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null,
+      "event_documents": []
+    },
+    {
+      "id": "f01d3028bc61",
+      "source": "sebi_drhp",
+      "source_name": "SEBI · Draft offer documents filed with SEBI",
+      "title": "FarEye Technologies Limited - DRHP",
+      "published": "Dec 28, 2026",
+      "published_iso": "2026-12-28",
+      "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/fareye-technologies-limited-drhp_106536.html",
+      "company": "FarEye Technologies Limited",
       "documents": [],
       "class": "ipo_coming",
       "label": "IPO coming (draft filed)",
@@ -2588,8 +2587,7 @@
       "event_type": null,
       "supported": false,
       "event_id": null,
-      "error": null,
-      "event_documents": []
+      "error": null
     },
     {
       "id": "8bf097c70ed2",
@@ -2950,67 +2948,9 @@
       "supported": false,
       "event_id": null,
       "error": null
-    },
-    {
-      "id": "da588be1f1b6",
-      "source": "sebi_drhp",
-      "source_name": "SEBI · Draft offer documents filed with SEBI",
-      "title": "IL JIN ELECTRONICS (INDIA) LIMITED - DRHP",
-      "published": "Nov 17, 2026",
-      "published_iso": "2026-11-17",
-      "link": "https://www.sebi.gov.in/filings/public-issues/nov-2026/il-jin-electronics-india-limited-drhp_105795.html",
-      "company": "IL JIN ELECTRONICS (INDIA) LIMITED",
-      "documents": [],
-      "class": "ipo_coming",
-      "label": "IPO coming (draft filed)",
-      "classified_by": "source",
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
     }
   ],
   "events": [
-    {
-      "event_id": "carlsberg_india_limited_ipo_202612",
-      "event_type": "ipo",
-      "company": "Carlsberg India Limited",
-      "documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797919988560.pdf",
-          "doc_type": "prospectus",
-          "note": "Carlsberg India Limited - prospectus",
-          "from_class": "ipo_prospectus"
-        }
-      ],
-      "processable": true,
-      "missing": "",
-      "file": "events/auto/carlsberg_india_limited_ipo_202612.json",
-      "items": [
-        "27024f7e36a3"
-      ],
-      "status": "unchanged"
-    },
-    {
-      "event_id": "sillverton_industries_limited_ipo_202612",
-      "event_type": "ipo",
-      "company": "Sillverton Industries Limited",
-      "documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797915924440.pdf",
-          "doc_type": "prospectus",
-          "note": "Sillverton Industries Limited - Prospectus",
-          "from_class": "ipo_prospectus"
-        }
-      ],
-      "processable": true,
-      "missing": "",
-      "file": "events/auto/sillverton_industries_limited_ipo_202612.json",
-      "items": [
-        "4eeda1b5393e"
-      ],
-      "status": "unchanged"
-    },
     {
       "event_id": "oswal_cables_limited_ipo_202612",
       "event_type": "ipo",
@@ -3197,9 +3137,9 @@
       "outside the window": 50,
       "ipo_coming": 25
     },
-    "events": 10,
+    "events": 8,
     "events_by_status": {
-      "unchanged": 10
+      "unchanged": 8
     },
     "sources_failed": []
   }
