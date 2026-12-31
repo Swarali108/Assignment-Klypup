@@ -1,7 +1,7 @@
 {
-  "refreshed_at": "2026-12-30T18:40:44+00:00",
+  "refreshed_at": "2026-12-31T09:46:10+00:00",
   "since_days": 7.0,
-  "window_start": "2026-12-23",
+  "window_start": "2026-12-24",
   "sources": [
     {
       "id": "sebi_rhp",
@@ -12,7 +12,7 @@
       "items": 24,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-30T18:40:44+00:00"
+      "checked_at": "2026-12-31T09:46:10+00:00"
     },
     {
       "id": "sebi_prospectus",
@@ -23,7 +23,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-30T18:40:44+00:00"
+      "checked_at": "2026-12-31T09:46:10+00:00"
     },
     {
       "id": "sebi_buyback_tender",
@@ -34,7 +34,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-30T18:40:44+00:00"
+      "checked_at": "2026-12-31T09:46:10+00:00"
     },
     {
       "id": "sebi_takeover_lof",
@@ -45,7 +45,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-30T18:40:44+00:00"
+      "checked_at": "2026-12-31T09:46:10+00:00"
     },
     {
       "id": "sebi_rss",
@@ -56,7 +56,7 @@
       "items": 30,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-30T18:40:44+00:00"
+      "checked_at": "2026-12-31T09:46:10+00:00"
     },
     {
       "id": "nse_rss",
@@ -66,7 +66,7 @@
       "reason": "Off by NSE's Terms of Use: \"User is prohibited to conduct any systematic or automated data collection activities (including scraping, data mining, data extraction and data harvesting) on or in relation to our Website\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-30T18:40:44+00:00"
+      "checked_at": "2026-12-31T09:46:10+00:00"
     },
     {
       "id": "bse_rss",
@@ -76,7 +76,7 @@
       "reason": "Off by BSE's disclaimer: \"Any reproduction, redistribution or transmission, for consideration or otherwise, of any such information contained in the Website is strictly prohibited\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-30T18:40:44+00:00"
+      "checked_at": "2026-12-31T09:46:10+00:00"
     },
     {
       "id": "sebi_drhp",
@@ -87,7 +87,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-30T18:40:44+00:00"
+      "checked_at": "2026-12-31T09:46:10+00:00"
     }
   ],
   "items": [
@@ -119,24 +119,14 @@
       "published_iso": "2026-12-23",
       "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/oswal-cables-limited-price-band-advertisement_106503.html",
       "company": "Oswal Cables Limited",
-      "documents": [
-        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798460167906.pdf"
-      ],
+      "documents": [],
       "class": "price_band_ad",
       "label": "Price band",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
-      "event_id": "oswal_cables_limited_ipo_202612",
-      "error": null,
-      "event_documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798460167906.pdf",
-          "doc_type": "announcement",
-          "note": "Oswal Cables Limited - Price Band Advertisement",
-          "from_class": "price_band_ad"
-        }
-      ]
+      "event_id": null,
+      "error": null
     },
     {
       "id": "3b4703c9c627",
@@ -147,24 +137,14 @@
       "published_iso": "2026-12-23",
       "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/apar-advertisers-limited-prospectus_106499.html",
       "company": "Apar Advertisers Limited",
-      "documents": [
-        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798449331042.pdf"
-      ],
+      "documents": [],
       "class": "ipo_prospectus",
       "label": "IPO prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
-      "event_id": "apar_advertisers_limited_ipo_202612",
-      "error": null,
-      "event_documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798449331042.pdf",
-          "doc_type": "prospectus",
-          "note": "Apar Advertisers Limited - Prospectus",
-          "from_class": "ipo_prospectus"
-        }
-      ]
+      "event_id": null,
+      "error": null
     },
     {
       "id": "35b5e32c6172",
@@ -175,25 +155,14 @@
       "published_iso": "2026-12-23",
       "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/shriram-food-industry-limited-red-herring-prospectus_106436.html",
       "company": "Shriram Food Industry Limited",
-      "documents": [
-        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798007452585.pdf",
-        "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Shriram%20Food%20Industry%20Limited%20%20-%20AP_p.pdf"
-      ],
+      "documents": [],
       "class": "ipo_rhp",
       "label": "IPO red herring prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
-      "event_id": "shriram_food_industry_limited_ipo_202612",
-      "error": null,
-      "event_documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798007452585.pdf",
-          "doc_type": "rhp",
-          "note": "Shriram Food Industry Limited - Red Herring Prospectus",
-          "from_class": "ipo_rhp"
-        }
-      ]
+      "event_id": null,
+      "error": null
     },
     {
       "id": "913577dad3fa",
@@ -1956,6 +1925,114 @@
       "error": null
     },
     {
+      "id": "d3d157fde2a6",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Securities and Exchange Board of India (Issue of Capital and Disclosure Requirements) (Second Amendment) Regulations, 2026",
+      "published": "31 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-issue-of-capital-and-disclosure-requirements-second-amendment-regulations-2026_106564.html",
+      "company": "Securities and Exchange Board of India (Issue of Capital and Disclosure Requirements) (Second Amendment) Regulations, 2026",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "740309f83d40",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) (Fourth Amendment) Regulations, 2026",
+      "published": "31 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-listing-obligations-and-disclosure-requirements-fourth-amendment-regulations-2026_106562.html",
+      "company": "Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) (Fourth Amendment) Regulations, 2026",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "558856e3d432",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Securities and Exchange Board of India (Alternative Investment Funds) (Fourth Amendment) Regulations, 2026",
+      "published": "31 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-alternative-investment-funds-fourth-amendment-regulations-2026_106555.html",
+      "company": "Securities and Exchange Board of India (Alternative Investment Funds) (Fourth Amendment) Regulations, 2026",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "8bb8905071a4",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Securities Contracts (Regulation) (Stock Exchanges and Clearing Corporations) (Amendment) Regulations, 2026",
+      "published": "31 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-contracts-regulation-stock-exchanges-and-clearing-corporations-amendment-regulations-2026_106553.html",
+      "company": "Securities Contracts (Regulation) (Stock Exchanges and Clearing Corporations) (Amendment) Regulations, 2026",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "ea77002f4d1e",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Securities and Exchange Board of India (Custodian) (Second Amendment) Regulations, 2026",
+      "published": "31 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-custodian-second-amendment-regulations-2026_106551.html",
+      "company": "Securities and Exchange Board of India (Custodian) (Second Amendment) Regulations, 2026",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "e9ebed159e0f",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Securities and Exchange Board of India (Depositories and Participants) (Amendment) Regulations, 2026​",
+      "published": "31 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-depositories-and-participants-amendment-regulations-2026-_106550.html",
+      "company": "Securities and Exchange Board of India (Depositories and Participants) (Amendment) Regulations, 2026​",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
       "id": "35c9ea4eb02c",
       "source": "sebi_rss",
       "source_name": "SEBI · RSS",
@@ -2378,114 +2455,6 @@
       "published_iso": null,
       "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/ex-parte-interim-order-in-the-matter-of-infinity-software-solution-and-others_106449.html",
       "company": "Ex-Parte Interim Order in the matter of Infinity Software Solution and others",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "1e85572a789d",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Release Order dated 22.12.2026 issued in RC No. 9324 of 2026 against Rushabh Shroff (PAN: ATZPS8741C)",
-      "published": "22 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-22-12-2026-issued-in-rc-no-9324-of-2026-against-rushabh-shroff-pan-atzps8741c-_106444.html",
-      "company": "Release Order dated 22.12.2026 issued in RC No. 9324 of 2026 against Rushabh Shroff (PAN: ATZPS8741C)",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "9b0f3636f48b",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Notice of Completion of Recovery Certificate dated 22.12.2026 issued in RC No. 9324 of 2026 against Rushabh Shroff (PAN: ATZPS8741C)",
-      "published": "22 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-completion-of-recovery-certificate-dated-22-12-2026-issued-in-rc-no-9324-of-2026-against-rushabh-shroff-pan-atzps8741c-_106442.html",
-      "company": "Notice of Completion of Recovery Certificate dated 22.12.2026 issued in RC No. 9324 of 2026 against Rushabh Shroff (PAN: ATZPS8741C)",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "91d25da88c28",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "SEBI order for compliance - Release Order dated December 22, 2026 issued under RC No. 4048 of 2021 drawn against Shankeshwar Metals Private Limited in the matter of Presha Metallurgical Limited",
-      "published": "22 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-dated-december-22-2026-issued-under-rc-no-4048-of-2021-drawn-against-shankeshwar-metals-private-limited-in-the-matter-of-presha-metallurgical-limited_106427.html",
-      "company": "SEBI order for compliance",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "a170719567bc",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "SEBI Order for Compliance – Completion Order for Recovery Certificate No.7752 of 2024 against Mr. Sandeep Tiwari in the matter of Unregistered Investment Advisory Services.",
-      "published": "22 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-7752-of-2024-against-mr-sandeep-tiwari-in-the-matter-of-unregistered-investment-advisory-services-_106425.html",
-      "company": "SEBI Order for Compliance",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "090f4850a6d1",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "SEBI Order for Compliance – Completion Order for Recovery Certificate No. 4048 of 2021 against Shankeshwar Metals Pvt. Ltd.in the matter of Presha Metallurgical Limited.",
-      "published": "22 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-4048-of-2021-against-shankeshwar-metals-pvt-ltd-in-the-matter-of-presha-metallurgical-limited-_106423.html",
-      "company": "SEBI Order for Compliance",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "714ee652cea6",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Key decisions taken in the SEBI Board Meeting dated 22nd December, 2026",
-      "published": "22 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/key-decisions-taken-in-the-sebi-board-meeting-dated-22nd-december-2026_106422.html",
-      "company": "Key decisions taken in the SEBI Board Meeting dated 22nd December, 2026",
       "documents": [],
       "class": null,
       "label": null,
@@ -2953,72 +2922,6 @@
   ],
   "events": [
     {
-      "event_id": "oswal_cables_limited_ipo_202612",
-      "event_type": "ipo",
-      "company": "Oswal Cables Limited",
-      "documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797933083646.PDF",
-          "doc_type": "rhp",
-          "note": "Oswal Cables Limited- RHP",
-          "from_class": "ipo_rhp"
-        },
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798460167906.pdf",
-          "doc_type": "announcement",
-          "note": "Oswal Cables Limited - Price Band Advertisement",
-          "from_class": "price_band_ad"
-        }
-      ],
-      "processable": true,
-      "missing": "",
-      "file": "events/auto/oswal_cables_limited_ipo_202612.json",
-      "items": [
-        "421d937ab9bc"
-      ],
-      "status": "unchanged"
-    },
-    {
-      "event_id": "apar_advertisers_limited_ipo_202612",
-      "event_type": "ipo",
-      "company": "Apar Advertisers Limited",
-      "documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798449331042.pdf",
-          "doc_type": "prospectus",
-          "note": "Apar Advertisers Limited - Prospectus",
-          "from_class": "ipo_prospectus"
-        }
-      ],
-      "processable": true,
-      "missing": "",
-      "file": "events/auto/apar_advertisers_limited_ipo_202612.json",
-      "items": [
-        "3b4703c9c627"
-      ],
-      "status": "unchanged"
-    },
-    {
-      "event_id": "shriram_food_industry_limited_ipo_202612",
-      "event_type": "ipo",
-      "company": "Shriram Food Industry Limited",
-      "documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798007452585.pdf",
-          "doc_type": "rhp",
-          "note": "Shriram Food Industry Limited - Red Herring Prospectus",
-          "from_class": "ipo_rhp"
-        }
-      ],
-      "processable": true,
-      "missing": "",
-      "file": "events/auto/shriram_food_industry_limited_ipo_202612.json",
-      "items": [
-        "35b5e32c6172"
-      ],
-      "status": "unchanged"
-    },
-    {
       "event_id": "sagar_defence_engineering_limited_ipo_202612",
       "event_type": "ipo",
       "company": "Sagar Defence Engineering Limited",
@@ -3138,9 +3041,9 @@
       "outside the window": 51,
       "ipo_coming": 25
     },
-    "events": 8,
+    "events": 5,
     "events_by_status": {
-      "unchanged": 8
+      "unchanged": 5
     },
     "sources_failed": []
   }
