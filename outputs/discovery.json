@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2027-01-01T10:05:12+00:00",
+  "refreshed_at": "2027-01-01T18:59:00+00:00",
   "since_days": 7.0,
   "window_start": "2026-12-25",
   "sources": [
@@ -12,7 +12,7 @@
       "items": 24,
       "status": "ok",
       "note": "",
-      "checked_at": "2027-01-01T10:05:12+00:00"
+      "checked_at": "2027-01-01T18:59:00+00:00"
     },
     {
       "id": "sebi_prospectus",
@@ -23,7 +23,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2027-01-01T10:05:12+00:00"
+      "checked_at": "2027-01-01T18:59:00+00:00"
     },
     {
       "id": "sebi_buyback_tender",
@@ -34,7 +34,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2027-01-01T10:05:12+00:00"
+      "checked_at": "2027-01-01T18:59:00+00:00"
     },
     {
       "id": "sebi_takeover_lof",
@@ -45,7 +45,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2027-01-01T10:05:12+00:00"
+      "checked_at": "2027-01-01T18:59:00+00:00"
     },
     {
       "id": "sebi_rss",
@@ -56,7 +56,7 @@
       "items": 30,
       "status": "ok",
       "note": "",
-      "checked_at": "2027-01-01T10:05:12+00:00"
+      "checked_at": "2027-01-01T18:59:00+00:00"
     },
     {
       "id": "nse_rss",
@@ -66,7 +66,7 @@
       "reason": "Off by NSE's Terms of Use: \"User is prohibited to conduct any systematic or automated data collection activities (including scraping, data mining, data extraction and data harvesting) on or in relation to our Website\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2027-01-01T10:05:12+00:00"
+      "checked_at": "2027-01-01T18:59:00+00:00"
     },
     {
       "id": "bse_rss",
@@ -76,7 +76,7 @@
       "reason": "Off by BSE's disclaimer: \"Any reproduction, redistribution or transmission, for consideration or otherwise, of any such information contained in the Website is strictly prohibited\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2027-01-01T10:05:12+00:00"
+      "checked_at": "2027-01-01T18:59:00+00:00"
     },
     {
       "id": "sebi_drhp",
@@ -87,7 +87,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2027-01-01T10:05:12+00:00"
+      "checked_at": "2027-01-01T18:59:00+00:00"
     }
   ],
   "items": [
@@ -1905,6 +1905,96 @@
       "error": null
     },
     {
+      "id": "a604f93b21a2",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Conviction by the Special Court in the prosecution cases",
+      "published": "01 Jan, 2027 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/media-and-notifications/press-releases/jan-2027/conviction-by-the-special-court-in-the-prosecution-cases_106615.html",
+      "company": "Conviction by the Special Court in the prosecution cases",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "c25c3c7841c5",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Removal of Additional Disclosure Framework",
+      "published": "01 Jan, 2027 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/legal/circulars/jan-2027/removal-of-additional-disclosure-framework_106609.html",
+      "company": "Removal of Additional Disclosure Framework",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "3131114b7645",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Settlement Order in the matter of delay in intimation change by FPI QSF",
+      "published": "01 Jan, 2027 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/orders/jan-2027/settlement-order-in-the-matter-of-delay-in-intimation-change-by-fpi-qsf_106605.html",
+      "company": "Settlement Order in the matter of delay in intimation change by FPI QSF",
+      "documents": [],
+      "class": "other",
+      "label": "regulator's circular or order",
+      "classified_by": "rule",
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "c0aee11880a4",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Adjudication Order in the matter of Thematic Inspection of Finvasia Securities Private Limited",
+      "published": "01 Jan, 2027 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/orders/jan-2027/adjudication-order-in-the-matter-of-thematic-inspection-of-finvasia-securities-private-limited_106603.html",
+      "company": "Adjudication Order in the matter of Thematic Inspection of Finvasia Securities Private Limited",
+      "documents": [],
+      "class": "other",
+      "label": "regulator's circular or order",
+      "classified_by": "rule",
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "2f636102b021",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "Appeal No. 7215 of 2026 filed by Dhiraj Pal",
+      "published": "31 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7215-of-2026-filed-by-dhiraj-pal_106600.html",
+      "company": "Appeal No. 7215 of 2026 filed by Dhiraj Pal",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
       "id": "3f4d0c64bdc9",
       "source": "sebi_rss",
       "source_name": "SEBI · RSS",
@@ -2301,6 +2391,42 @@
       "error": null
     },
     {
+      "id": "bf396c18e252",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "SEBI order for compliance - Release Order dated December 30, 2026 issued under RC No. 7754 of 2024 drawn against Mr. Sandeep Tiwari in the matter of Unregistered Investment Advisory Services.",
+      "published": "30 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-dated-december-30-2026-issued-under-rc-no-7754-of-2024-drawn-against-mr-sandeep-tiwari-in-the-matter-of-unregistered-investment-advisory-services-_106607.html",
+      "company": "SEBI order for compliance",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
+      "id": "b5944d8b48b8",
+      "source": "sebi_rss",
+      "source_name": "SEBI · RSS",
+      "title": "SEBI Order for Compliance – Completion Order for Recovery Certificate No.7754 of 2024 against Mr. Sandeep Tiwari in the matter of Unregistered Investment Advisory Services.",
+      "published": "30 Dec, 2026 +0530",
+      "published_iso": null,
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-7754-of-2024-against-mr-sandeep-tiwari-in-the-matter-of-unregistered-investment-advisory-services-_106601.html",
+      "company": "SEBI Order for Compliance",
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": null,
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
+    },
+    {
       "id": "35c9ea4eb02c",
       "source": "sebi_rss",
       "source_name": "SEBI · RSS",
@@ -2319,130 +2445,42 @@
       "error": null
     },
     {
-      "id": "b5c445af7077",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "SEBI Order for Compliance -  Release Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matter of Dealing in Illiquid Stock Options at BSE.",
-      "published": "30 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-for-recovery-certificate-no-7981-of-2024-against-shivkhori-mercantile-private-limited-in-the-matter-of-dealing-in-illiquid-stock-options-at-bse-_106547.html",
-      "company": "SEBI Order for Compliance",
+      "id": "435463130b8f",
+      "source": "sebi_drhp",
+      "source_name": "SEBI · Draft offer documents filed with SEBI",
+      "title": "Aggcon Equipments Limited - DRHP",
+      "published": "Jan 01, 2027",
+      "published_iso": "2027-01-01",
+      "link": "https://www.sebi.gov.in/filings/public-issues/jan-2027/aggcon-equipments-limited-drhp_106613.html",
+      "company": "Aggcon Equipments Limited",
       "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
+      "class": "ipo_coming",
+      "label": "IPO coming (draft filed)",
+      "classified_by": "source",
       "event_type": null,
       "supported": false,
       "event_id": null,
-      "error": null
+      "error": null,
+      "event_documents": []
     },
     {
-      "id": "f553db49e3bd",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Order in Respect of Wealth Factor Proprietor Mr. Snehil Sharma",
-      "published": "30 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/order-in-respect-of-wealth-factor-proprietor-mr-snehil-sharma_106538.html",
-      "company": "Order in Respect of Wealth Factor Proprietor Mr. Snehil Sharma",
+      "id": "6aae7e2957ef",
+      "source": "sebi_drhp",
+      "source_name": "SEBI · Draft offer documents filed with SEBI",
+      "title": "Zepto Limited- Addendum to UDRHP-I",
+      "published": "Jan 01, 2027",
+      "published_iso": "2027-01-01",
+      "link": "https://www.sebi.gov.in/filings/public-issues/jan-2027/zepto-limited-addendum-to-udrhp-i_106611.html",
+      "company": "Zepto Limited",
       "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
+      "class": "ipo_coming",
+      "label": "IPO coming (draft filed)",
+      "classified_by": "source",
       "event_type": null,
       "supported": false,
       "event_id": null,
-      "error": null
-    },
-    {
-      "id": "3a689a93df1b",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Securities and Exchange Board of India (Employees' Service) (Third Amendment) Regulations, 2026",
-      "published": "30 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-employees-service-third-amendment-regulations-2026_106531.html",
-      "company": "Securities and Exchange Board of India (Employees' Service) (Third Amendment) Regulations, 2026",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "c09a43e9f24d",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Notice of Attachment of Demat Accounts with AP No. 15944 issued under RC No. 9335 of 2026 drawn against-- Shares Bazaar Private Limited (ABECS9026N) [Defaulter] in the matter of- Shares Bazaar Pvt. Ltd.- Research Analyst",
-      "published": "29 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-demat-accounts-with-ap-no-15944-issued-under-rc-no-9335-of-2026-drawn-against-shares-bazaar-private-limited-abecs9026n-defaulter-in-the-matter-of-shares-bazaar-pvt-lt-_106593.html",
-      "company": "Notice of Attachment of Demat Accounts with AP No. 15944 issued under RC No. 9335 of 2026 drawn against- - Shares Bazaar Private Limited (ABECS9026N) [Defaulter] in the matter of - Shares Bazaar Pvt. Ltd",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "2c9864f52e05",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Notice of Attachment of Bank Accounts and Post-Office Accounts with AP No. 15943 issued under RC No. 9335 of 2026 drawn against-- Shares Bazaar Private Limited (ABECS9026N) [Defaulter] in the matter of- Shares Bazaar Pvt. Ltd.- Research Analyst",
-      "published": "29 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-accounts-and-post-office-accounts-with-ap-no-15943-issued-under-rc-no-9335-of-2026-drawn-against-shares-bazaar-private-limited-abecs9026n-defaulter-in-the-matter-o-_106591.html",
-      "company": "Notice of Attachment of Bank Accounts and Post-Office Accounts with AP No. 15943 issued under RC No. 9335 of 2026 drawn against- - Shares Bazaar Private Limited (ABECS9026N) [Defaulter] in the matter of - Shares Bazaar Pvt. Ltd",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "7d577216ea09",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Securities and Exchange Board of India (Foreign Portfolio Investors) Regulations, 2019 [Last amended on December 29, 2026]",
-      "published": "29 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-foreign-portfolio-investors-regulations-2019-last-amended-on-december-29-2026-_106543.html",
-      "company": "Securities and Exchange Board of India (Foreign Portfolio Investors) Regulations, 2019 [Last amended on December 29, 2026]",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "d71ac782d255",
-      "source": "sebi_rss",
-      "source_name": "SEBI · RSS",
-      "title": "Securities and Exchange Board of India (Foreign Portfolio Investors) (Second Amendment) Regulations, 2026",
-      "published": "29 Dec, 2026 +0530",
-      "published_iso": null,
-      "link": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-foreign-portfolio-investors-second-amendment-regulations-2026_106533.html",
-      "company": "Securities and Exchange Board of India (Foreign Portfolio Investors) (Second Amendment) Regulations, 2026",
-      "documents": [],
-      "class": null,
-      "label": null,
-      "classified_by": null,
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
+      "error": null,
+      "event_documents": []
     },
     {
       "id": "c67810b1388d",
@@ -2861,42 +2899,6 @@
       "supported": false,
       "event_id": null,
       "error": null
-    },
-    {
-      "id": "53bb93082aed",
-      "source": "sebi_drhp",
-      "source_name": "SEBI · Draft offer documents filed with SEBI",
-      "title": "Chartered Speed Limited_Addendum to the DRHP",
-      "published": "Nov 19, 2026",
-      "published_iso": "2026-11-19",
-      "link": "https://www.sebi.gov.in/filings/public-issues/nov-2026/chartered-speed-limited-addendum-to-the-drhp_105815.html",
-      "company": "Chartered Speed Limited_Addendum to the DRHP",
-      "documents": [],
-      "class": "ipo_coming",
-      "label": "IPO coming (draft filed)",
-      "classified_by": "source",
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "b44aa1f04d05",
-      "source": "sebi_drhp",
-      "source_name": "SEBI · Draft offer documents filed with SEBI",
-      "title": "Eldorado Agritech Limited - Addendum to the DRHP",
-      "published": "Nov 19, 2026",
-      "published_iso": "2026-11-19",
-      "link": "https://www.sebi.gov.in/filings/public-issues/nov-2026/eldorado-agritech-limited-addendum-to-the-drhp_105811.html",
-      "company": "Eldorado Agritech Limited",
-      "documents": [],
-      "class": "ipo_coming",
-      "label": "IPO coming (draft filed)",
-      "classified_by": "source",
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
     }
   ],
   "events": [
@@ -2972,12 +2974,12 @@
       "sebi_drhp": 25
     },
     "per_class": {
-      "other": 31,
+      "other": 33,
       "price_band_ad": 1,
       "ipo_prospectus": 27,
       "ipo_rhp": 18,
       "buyback_public_announcement": 1,
-      "outside the window": 51,
+      "outside the window": 49,
       "ipo_coming": 25
     },
     "events": 3,
