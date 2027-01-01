@@ -1,7 +1,7 @@
 {
-  "refreshed_at": "2026-12-31T18:56:49+00:00",
+  "refreshed_at": "2027-01-01T10:05:12+00:00",
   "since_days": 7.0,
-  "window_start": "2026-12-24",
+  "window_start": "2026-12-25",
   "sources": [
     {
       "id": "sebi_rhp",
@@ -12,7 +12,7 @@
       "items": 24,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-31T18:56:49+00:00"
+      "checked_at": "2027-01-01T10:05:12+00:00"
     },
     {
       "id": "sebi_prospectus",
@@ -23,7 +23,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-31T18:56:49+00:00"
+      "checked_at": "2027-01-01T10:05:12+00:00"
     },
     {
       "id": "sebi_buyback_tender",
@@ -34,7 +34,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-31T18:56:49+00:00"
+      "checked_at": "2027-01-01T10:05:12+00:00"
     },
     {
       "id": "sebi_takeover_lof",
@@ -45,7 +45,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-31T18:56:49+00:00"
+      "checked_at": "2027-01-01T10:05:12+00:00"
     },
     {
       "id": "sebi_rss",
@@ -56,7 +56,7 @@
       "items": 30,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-31T18:56:49+00:00"
+      "checked_at": "2027-01-01T10:05:12+00:00"
     },
     {
       "id": "nse_rss",
@@ -66,7 +66,7 @@
       "reason": "Off by NSE's Terms of Use: \"User is prohibited to conduct any systematic or automated data collection activities (including scraping, data mining, data extraction and data harvesting) on or in relation to our Website\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-31T18:56:49+00:00"
+      "checked_at": "2027-01-01T10:05:12+00:00"
     },
     {
       "id": "bse_rss",
@@ -76,7 +76,7 @@
       "reason": "Off by BSE's disclaimer: \"Any reproduction, redistribution or transmission, for consideration or otherwise, of any such information contained in the Website is strictly prohibited\".",
       "items": 0,
       "status": "disabled",
-      "checked_at": "2026-12-31T18:56:49+00:00"
+      "checked_at": "2027-01-01T10:05:12+00:00"
     },
     {
       "id": "sebi_drhp",
@@ -87,7 +87,7 @@
       "items": 25,
       "status": "ok",
       "note": "",
-      "checked_at": "2026-12-31T18:56:49+00:00"
+      "checked_at": "2027-01-01T10:05:12+00:00"
     }
   ],
   "items": [
@@ -107,8 +107,7 @@
       "event_type": null,
       "supported": false,
       "event_id": null,
-      "error": null,
-      "event_documents": []
+      "error": null
     },
     {
       "id": "421d937ab9bc",
@@ -589,24 +588,14 @@
       "published_iso": "2026-12-24",
       "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/sagar-defence-engineering-limited-prospectus_106491.html",
       "company": "Sagar Defence Engineering Limited",
-      "documents": [
-        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798431278721.pdf"
-      ],
+      "documents": [],
       "class": "ipo_prospectus",
       "label": "IPO prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
-      "event_id": "sagar_defence_engineering_limited_ipo_202612",
-      "error": null,
-      "event_documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798431278721.pdf",
-          "doc_type": "prospectus",
-          "note": "Sagar Defence Engineering Limited - Prospectus",
-          "from_class": "ipo_prospectus"
-        }
-      ]
+      "event_id": null,
+      "error": null
     },
     {
       "id": "008d85a093a5",
@@ -617,24 +606,14 @@
       "published_iso": "2026-12-24",
       "link": "https://www.sebi.gov.in/filings/public-issues/dec-2026/appl-containers-limited-prospectus_106472.html",
       "company": "APPL Containers Limited",
-      "documents": [
-        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798101677247.pdf"
-      ],
+      "documents": [],
       "class": "ipo_prospectus",
       "label": "IPO prospectus",
       "classified_by": "rule",
       "event_type": "ipo",
       "supported": true,
-      "event_id": "appl_containers_limited_ipo_202612",
-      "error": null,
-      "event_documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798101677247.pdf",
-          "doc_type": "prospectus",
-          "note": "APPL Containers Limited - Prospectus",
-          "from_class": "ipo_prospectus"
-        }
-      ]
+      "event_id": null,
+      "error": null
     },
     {
       "id": "27024f7e36a3",
@@ -1051,24 +1030,14 @@
       "published_iso": "2026-12-24",
       "link": "https://www.sebi.gov.in/filings/buybacks/dec-2026/vedanta-aluminium-metal-limited_106495.html",
       "company": "Vedanta Aluminium Metal Limited",
-      "documents": [
-        "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Vedanta%20Aluminium%20Metal%20Limited-pa_p.pdf"
-      ],
-      "class": "buyback_public_announcement",
-      "label": "Buyback public announcement",
-      "classified_by": "documents",
-      "event_type": "buyback",
-      "supported": true,
-      "event_id": "vedanta_aluminium_metal_limited_buyback_202612",
-      "error": null,
-      "event_documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Vedanta%20Aluminium%20Metal%20Limited-pa_p.pdf",
-          "doc_type": "public_announcement",
-          "note": "Vedanta Aluminium Metal Limited",
-          "from_class": "buyback_public_announcement"
-        }
-      ]
+      "documents": [],
+      "class": null,
+      "label": null,
+      "classified_by": "pending documents",
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null
     },
     {
       "id": "b8ecc295602a",
@@ -1483,6 +1452,25 @@
       "supported": false,
       "event_id": null,
       "error": null
+    },
+    {
+      "id": "6dc9e5821544",
+      "source": "sebi_takeover_lof",
+      "source_name": "SEBI · Takeovers: letters of offer",
+      "title": "Yes Bank Limited",
+      "published": "Dec 30, 2026",
+      "published_iso": "2026-12-30",
+      "link": "https://www.sebi.gov.in/filings/takeovers/dec-2026/yes-bank-limited_106598.html",
+      "company": "Yes Bank Limited",
+      "documents": [],
+      "class": "other",
+      "label": "takeover open offer",
+      "classified_by": "source",
+      "event_type": null,
+      "supported": false,
+      "event_id": null,
+      "error": null,
+      "event_documents": []
     },
     {
       "id": "2a39dbbf5231",
@@ -1907,24 +1895,6 @@
       "published_iso": "2026-10-29",
       "link": "https://www.sebi.gov.in/filings/takeovers/oct-2026/natura-hue-chem-limited_105490.html",
       "company": "Natura Hue-Chem Limited",
-      "documents": [],
-      "class": "other",
-      "label": "takeover open offer",
-      "classified_by": "source",
-      "event_type": null,
-      "supported": false,
-      "event_id": null,
-      "error": null
-    },
-    {
-      "id": "544397948da2",
-      "source": "sebi_takeover_lof",
-      "source_name": "SEBI · Takeovers: letters of offer",
-      "title": "Hittco Tools Limited",
-      "published": "Oct 26, 2026",
-      "published_iso": "2026-10-26",
-      "link": "https://www.sebi.gov.in/filings/takeovers/oct-2026/hittco-tools-limited_105442.html",
-      "company": "Hittco Tools Limited",
       "documents": [],
       "class": "other",
       "label": "takeover open offer",
@@ -2566,8 +2536,7 @@
       "event_type": null,
       "supported": false,
       "event_id": null,
-      "error": null,
-      "event_documents": []
+      "error": null
     },
     {
       "id": "fef5c5b973b9",
@@ -2932,66 +2901,6 @@
   ],
   "events": [
     {
-      "event_id": "sagar_defence_engineering_limited_ipo_202612",
-      "event_type": "ipo",
-      "company": "Sagar Defence Engineering Limited",
-      "documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798431278721.pdf",
-          "doc_type": "prospectus",
-          "note": "Sagar Defence Engineering Limited - Prospectus",
-          "from_class": "ipo_prospectus"
-        }
-      ],
-      "processable": true,
-      "missing": "",
-      "file": "events/auto/sagar_defence_engineering_limited_ipo_202612.json",
-      "items": [
-        "7744064f23fb"
-      ],
-      "status": "unchanged"
-    },
-    {
-      "event_id": "appl_containers_limited_ipo_202612",
-      "event_type": "ipo",
-      "company": "APPL Containers Limited",
-      "documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798101677247.pdf",
-          "doc_type": "prospectus",
-          "note": "APPL Containers Limited - Prospectus",
-          "from_class": "ipo_prospectus"
-        }
-      ],
-      "processable": true,
-      "missing": "",
-      "file": "events/auto/appl_containers_limited_ipo_202612.json",
-      "items": [
-        "008d85a093a5"
-      ],
-      "status": "unchanged"
-    },
-    {
-      "event_id": "vedanta_aluminium_metal_limited_buyback_202612",
-      "event_type": "buyback",
-      "company": "Vedanta Aluminium Metal Limited",
-      "documents": [
-        {
-          "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Vedanta%20Aluminium%20Metal%20Limited-pa_p.pdf",
-          "doc_type": "public_announcement",
-          "note": "Vedanta Aluminium Metal Limited",
-          "from_class": "buyback_public_announcement"
-        }
-      ],
-      "processable": true,
-      "missing": "from the public announcement until the letter of offer arrives, if it prints buyback_terms, promoter_intention",
-      "file": "events/auto/vedanta_aluminium_metal_limited_buyback_202612.json",
-      "items": [
-        "a1329f1c7b55"
-      ],
-      "status": "unchanged"
-    },
-    {
       "event_id": "krishna_buildspace_limited_ipo_202612",
       "event_type": "ipo",
       "company": "Krishna Buildspace Limited",
@@ -3029,7 +2938,7 @@
       "items": [
         "bff4ebb84e51"
       ],
-      "status": "created"
+      "status": "unchanged"
     },
     {
       "event_id": "supreet_chemicals_limited_ipo_202612",
@@ -3067,14 +2976,13 @@
       "price_band_ad": 1,
       "ipo_prospectus": 27,
       "ipo_rhp": 18,
-      "buyback_public_announcement": 2,
-      "outside the window": 50,
+      "buyback_public_announcement": 1,
+      "outside the window": 51,
       "ipo_coming": 25
     },
-    "events": 6,
+    "events": 3,
     "events_by_status": {
-      "unchanged": 5,
-      "created": 1
+      "unchanged": 3
     },
     "sources_failed": []
   }
